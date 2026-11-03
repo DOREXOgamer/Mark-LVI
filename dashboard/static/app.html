@@ -257,7 +257,19 @@
       if (m.type === 'wake')          sys('Wake word detected — connecting…');
       if (m.type === 'sys')           sys(m.text);
       if (m.type === 'file_received') _onFileReceived(m);
+      if (m.type === 'image')         showImage(m);
     };
+
+    // Security guard photos (core/presence.py) — only data: URLs are accepted.
+    function showImage(m) {
+      if (typeof m.data !== 'string' || !m.data.startsWith('data:image/')) return;
+      sys(m.text || 'Imagem');
+      const img = document.createElement('img');
+      img.src = m.data; img.alt = m.text || '';
+      img.style.cssText = 'max-width:100%;border-radius:8px;margin:6px 0;';
+      feed.appendChild(img); feed.scrollTop = feed.scrollHeight;
+      if (navigator.vibrate) navigator.vibrate(300);
+    }
 
     function setStatus(s) {
       if (s === 'active') {

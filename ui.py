@@ -4597,6 +4597,13 @@ class MainWindow(QMainWindow):
         t.start()
 
     def _cam_loop(self) -> None:
+        # core/presence.py may be holding the webcam; ask it to let go first.
+        try:
+            from core import presence as _presence
+            if _presence.running() and not _presence.hud_camera(True):
+                print("[Camera] presence mode did not release the webcam in time")
+        except Exception:
+            _presence = None
         try:
             import cv2
             # Reuse camera index detected by screen_processor (cached in api_keys.json)
@@ -4622,6 +4629,10 @@ class MainWindow(QMainWindow):
             while not self._cam_stop.wait(0.033) and cap.isOpened():
                 ret, frame = cap.read()
                 if ret and frame is not None:
+                    # Kept for actions/face_id.py, which cannot open the same
+                    # webcam a second time while this view holds it.
+                    self._cam_last_frame = frame
+                    self._cam_last_at = time.monotonic()
                     _, buf = cv2.imencode(".jpg", frame, [cv2.IMWRITE_JPEG_QUALITY, 65])
                     self._cam_frame_sig.emit(buf.tobytes())
             cap.release()
@@ -4629,6 +4640,8 @@ class MainWindow(QMainWindow):
             print(f"[Camera] Stream error: {e}")
         finally:
             self._cam_stream_sig.emit(False)
+            if _presence is not None:
+                _presence.hud_camera(False)
 
     def stop_camera_stream(self) -> None:
         self._cam_stop.set()

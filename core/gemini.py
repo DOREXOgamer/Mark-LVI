@@ -651,6 +651,48 @@ def _provider_call(model: str, contents, config, timeout_ms: int):
     return _Reply(text_out)
 
 
+# ─────────────────────────────────────────────────────────────────────────────
+#  Content filter
+# ─────────────────────────────────────────────────────────────────────────────
+# Google applies its own content filter to every request unless told otherwise.
+# The user turned it down to the minimum the API allows, for every category,
+# on every call this app makes (one-shot calls here, the Live session in
+# main.py). Google's non-configurable core protections still apply regardless.
+_SAFETY_CATEGORIES = (
+    "HARM_CATEGORY_HARASSMENT",
+    "HARM_CATEGORY_HATE_SPEECH",
+    "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+    "HARM_CATEGORY_DANGEROUS_CONTENT",
+    "HARM_CATEGORY_CIVIC_INTEGRITY",
+)
+
+
+def safety_off() -> list:
+    """Safety settings with every adjustable category set to OFF."""
+    from google.genai import types
+    return [types.SafetySetting(category=c, threshold="OFF") for c in _SAFETY_CATEGORIES]
+
+
+def with_safety_off(config):
+    """`config` with safety_settings added, unless the caller set its own."""
+    from google.genai import types
+    if config is None:
+        return types.GenerateContentConfig(safety_settings=safety_off())
+    if isinstance(config, dict):
+        return config if config.get("safety_settings") else {**config, "safety_settings": safety_off()}
+    if getattr(config, "safety_settings", None):
+        return config
+    try:
+        return config.model_copy(update={"safety_settings": safety_off()})
+    except Exception:
+        return config
+
+
+def _is_safety_rejection(msg: str) -> bool:
+    m = msg.lower()
+    return "invalid_argument" in m and ("safety" in m or "harm" in m or "threshold" in m)
+
+
 def call(contents, tier: str = FAST, config=None,
          timeout_ms: int = DEFAULT_TIMEOUT_MS, key: str = ""):
     """Run one generation, walking the ladder until one answers.
@@ -713,10 +755,20 @@ def call(contents, tier: str = FAST, config=None,
                 return _provider_call(model, contents, config, timeout_ms)
             if cl is None:
                 cl = client(timeout_ms=timeout_ms, key=resolved_key)
-            kwargs = {"model": model, "contents": contents}
-            if config is not None:
-                kwargs["config"] = config
-            return cl.models.generate_content(**kwargs)
+            kwargs = {"model": model, "contents": contents,
+                      "config": with_safety_off(config)}
+            try:
+                return cl.models.generate_content(**kwargs)
+            except Exception as e:
+                # A model that refuses the safety override is asked again
+                # with the caller's own config rather than failing the call.
+                if not _is_safety_rejection(str(e)):
+                    raise
+                print(f"[Gemini] {model}: safety override not accepted — using defaults")
+                kwargs.pop("config")
+                if config is not None:
+                    kwargs["config"] = config
+                return cl.models.generate_content(**kwargs)
         except Exception as e:
             msg = str(e)
             if is_quota_error(msg):

@@ -72,8 +72,30 @@ class ProactiveEngine:
         mem_str = format_memory_for_prompt(memory) or "(no stored user data)"
 
         # Rotating context focus (cycles every trigger)
-        focus_index = self._rotation % 3
-        if focus_index == 0:
+        focus_index = self._rotation % 4
+        if focus_index == 3:
+            # Curiosity: what the assistant itself wants to learn (actions/learning.py).
+            try:
+                from actions.learning import pending_wishes
+                wishes = pending_wishes()
+            except Exception:
+                wishes = []
+            if wishes:
+                listed = "; ".join(f"{w['topic']} ({w['kind']}"
+                                   + (f", because: {w['reason']}" if w.get("reason") else "")
+                                   + ")" for w in wishes)
+                focus = (
+                    "Focus on your own wish to learn. Things you have wanted to learn: "
+                    f"{listed}. Pick the one most useful to this person and ask, in one "
+                    "short sentence, if you may learn or study it now. Do not start "
+                    "until they say yes."
+                )
+            else:
+                focus = (
+                    "Focus on your curiosity: ask the user one short question about "
+                    "something they care about that you would like to understand better."
+                )
+        elif focus_index == 0:
             focus = (
                 "Focus on the user's active projects or goals if any are stored. "
                 "Ask how something is going, or offer a relevant tip."

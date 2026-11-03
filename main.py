@@ -83,6 +83,12 @@ from core                      import confirm as confirm_gate
 from core                      import audio_devices
 from core.action_loader        import discover_actions
 from core.echo                 import EchoGuard
+from core                      import voiceprint as _voiceprint
+from core                      import diary as _diary
+from core                      import people as _people
+from core                      import meeting as _meeting
+from core                      import mood as _mood
+from core                      import presence as _presence
 from core.viseme               import VisemeStream
 from core.wake_word            import (
     WakeWordDetector, is_ready as wake_is_ready, install_and_download as wake_install,
@@ -363,6 +369,25 @@ def _clean_transcript(text: str) -> str:
     text = re.sub(r"[\x00-\x08\x0b-\x1f]", "", text)
     return text.strip()
 
+# How far back the shutdown gate looks for the command in what the mic heard.
+_SHUTDOWN_WINDOW_S = 30.0
+
+def _said_shutdown_command(heard: str, asst_name: str) -> bool:
+    """Did the user actually say "desligar <name>"?
+
+    The model decides when to call shutdown_jarvis, and it reads any farewell
+    ("até mais", "tchau") as a request to quit. This checks the words the
+    microphone heard instead. Accents, case, punctuation and spacing are folded
+    away first, because transcripts arrive in chunks that may split a word
+    ("desli" + "gar Ana") or add a comma ("desligar, Ana").
+    """
+    import unicodedata
+    def _fold(s: str) -> str:
+        s = unicodedata.normalize("NFKD", s.lower())
+        return "".join(c for c in s if c.isalnum())
+    name = _fold(asst_name) or "ana"
+    return ("desligar" + name) in _fold(heard) or ("desliga" + name) in _fold(heard)
+
 TOOL_DECLARATIONS = [
     # ── Inline tools ─────────────────────────────────────────────────────────
     # These stay here (rather than in an actions/*.py TOOL dict) because their
@@ -439,9 +464,10 @@ TOOL_DECLARATIONS = [
         "name": "shutdown_jarvis",
         "description": (
             "Shuts down the assistant completely. "
-            "Call this when the user expresses intent to end the conversation, "
-            "close the assistant, say goodbye, or stop Jarvis. "
-            "The user can say this in ANY language."
+            "Call this ONLY when the user says the exact command "
+            "'desligar <your name>' (e.g. 'desligar Ana'). "
+            "A goodbye such as 'até mais', 'tchau' or 'bye' is NOT a shutdown "
+            "command — answer it and keep running."
         ),
         "parameters": {
             "type": "OBJECT",
@@ -657,9 +683,16 @@ class JarvisLive:
         self._proactive        = ProactiveEngine()
         self._last_user_speech = time.monotonic()  # updated on every user utterance
         self._session_log: list[str] = []          # conversation turns for end-of-session summary
+        self._heard_recent: list[tuple[float, str]] = []  # (time, chunk) the mic heard — shutdown gate
+        self._speaker_check_running = False                # one voice identification at a time
+        self._last_typed_at  = 0.0                         # last typed/text command (voice-lock source)
+        self._last_phone_at  = 0.0                         # last phone-mic audio chunk (voice-lock source)
+        self._extras_started = False                       # presence / routines / self-test, once
+        self._mood_noted_at = 0.0                          # last [MOOD] note, for its cooldown
 
         self._enhanced_live = True  # proactive audio; auto-disabled if the server rejects it
         self._tuned_live    = True  # turn-taking / media / thinking knobs; same fallback
+        self._safety_live   = True  # content filter OFF; same fallback
 
         _base_dir = Path(__file__).resolve().parent
         _inline_names = {t["name"] for t in TOOL_DECLARATIONS}
@@ -935,6 +968,9 @@ class JarvisLive:
         if self._wake_enabled and not self._awake:
             self.ui.write_log("SYS: I'm asleep — say 'Hey Jarvis' or tap WAKE NOW first.")
             return
+        # A typed "desligar Ana" counts for the shutdown gate like a spoken one.
+        self._last_typed_at = time.monotonic()
+        self._heard_recent = self._heard_recent + [(self._last_typed_at, text)]
         asyncio.run_coroutine_threadsafe(
             self.session.send_client_content(
                 turns={"role": "user", "parts": [{"text": text}]},
@@ -1172,6 +1208,14 @@ class JarvisLive:
         parts = [time_ctx, identity_ctx]
         if mem_str:
             parts.append(mem_str)
+        # Corrections the user made in earlier sessions (actions/learning.py).
+        try:
+            from actions.learning import lessons_for_prompt
+            _lessons = lessons_for_prompt()
+            if _lessons:
+                parts.append(_lessons)
+        except Exception as e:
+            print(f"[Learning] ⚠️ lessons not loaded: {e}")
         parts.append(sys_prompt)
 
         cfg = dict(
@@ -1222,6 +1266,11 @@ class JarvisLive:
 
         if self._tuned_live:
             cfg.update(self._tuning_config())
+
+        # Content filter at the minimum the API allows (core/gemini.py). Dropped
+        # automatically if this model's Live endpoint refuses the field.
+        if self._safety_live:
+            cfg["safety_settings"] = _gemini.safety_off()
 
         return types.LiveConnectConfig(**cfg)
 
@@ -1284,6 +1333,24 @@ class JarvisLive:
 
         print(f"[JARVIS] 🔧 {name}  {args}")
         self.ui.set_state("THINKING")
+
+        # Voice lock: protected tools run only for the owner's voice.
+        try:
+            # Spoken = the latest user input came through the PC microphone,
+            # not typed (HUD/phone text) and not the phone's microphone.
+            _spoken = (not self._phone_active
+                       and time.monotonic() - self._last_phone_at > 10
+                       and self._last_user_speech > self._last_typed_at)
+            _denied = _voiceprint.gate(name, args, spoken=_spoken)
+        except Exception as e:
+            print(f"[VoiceLock] ⚠️ {e}")
+            _denied = ""
+        if _denied:
+            self.ui.write_log("SYS: Comando protegido recusado — voz não reconhecida.")
+            if not self.ui.muted:
+                self.ui.set_state("LISTENING")
+            return types.FunctionResponse(id=fc.id, name=name,
+                                          response={"result": _denied})
 
 
         if name == "save_memory":
@@ -1377,7 +1444,17 @@ class JarvisLive:
                 else:
                     result = "Specify action (add/remove/list) and a topic."
 
+            elif name == "shutdown_jarvis" and not _said_shutdown_command(
+                    " ".join(s for t, s in self._heard_recent
+                             if time.monotonic() - t < _SHUTDOWN_WINDOW_S),
+                    self._asst_name):
+                self.ui.write_log("SYS: Shutdown ignored — command not said.")
+                result = (f"Shutdown refused: the user did not say "
+                          f"'desligar {self._asst_name}'. Do NOT shut down. "
+                          f"If they were saying goodbye, answer briefly and keep running.")
+
             elif name == "shutdown_jarvis":
+                self._heard_recent = []
                 self.ui.write_log("SYS: Shutdown requested.")
                 async def _do_shutdown():
                     await self._save_session_summary()
@@ -1469,6 +1546,9 @@ class JarvisLive:
         loop = asyncio.get_event_loop()
 
         def callback(indata, frames, time_info, status):
+            # Meeting recorder (core/meeting.py): one boolean check unless a
+            # meeting is on, and then it records whatever state the assistant is in.
+            _meeting.feed(indata)
             # ── Wake-word gate ───────────────────────────────────────────────
             # While asleep, the mic audio NEVER goes to Gemini (nothing is
             # streamed, so JARVIS can't respond to speech not addressed to it and
@@ -1530,6 +1610,12 @@ class JarvisLive:
             
             if not self.ui.muted and not self._phone_active:
                 data = indata.tobytes()
+                # Voiceprint buffer (core/voiceprint.py): a deque append, so the
+                # mic path pays nothing measurable for knowing who is speaking.
+                try:
+                    _voiceprint.feed(indata)
+                except Exception:
+                    pass
                 loop.call_soon_threadsafe(
                     self.out_queue.put_nowait,
                     {"data": data, "mime_type": "audio/pcm"}
@@ -1691,6 +1777,11 @@ class JarvisLive:
                             if txt:
                                 in_buf.append(txt)
                                 self._last_user_speech = time.monotonic()
+                                _now = self._last_user_speech
+                                self._heard_recent = [
+                                    (t, s) for t, s in self._heard_recent
+                                    if _now - t < _SHUTDOWN_WINDOW_S
+                                ] + [(_now, txt)]
 
                         if sc.turn_complete:
                             if self._turn_done_event:
@@ -1716,6 +1807,12 @@ class JarvisLive:
                                         "text": full_in,
                                         "ts": datetime.now().isoformat(),
                                     }))
+                                if not self._speaker_check_running:
+                                    # Claimed HERE, not inside the task: a task
+                                    # only starts at the next await, so two
+                                    # turns in a row could otherwise both pass.
+                                    self._speaker_check_running = True
+                                    asyncio.create_task(self._check_speaker())
                             in_buf = []
 
                             full_out = " ".join(out_buf).strip()
@@ -1948,6 +2045,18 @@ class JarvisLive:
                 f" Also briefly and naturally mention that {_when}: {last['summary']}"
             )
 
+        # Diary (core/diary.py): close any finished day once, then offer to pick
+        # up what was left in progress. Bounded so a slow model cannot hold up
+        # the greeting; a day not closed now is closed on the next start.
+        try:
+            await asyncio.wait_for(asyncio.to_thread(_diary.close_pending_days), timeout=12)
+        except Exception as e:
+            print(f"[Diary] ⚠️ {e}")
+        _hint = _diary.continuation_hint()
+        _talked_today = bool(last) and last.get("date") == datetime.now().strftime("%Y-%m-%d")
+        if _hint and not _talked_today:
+            session_clause = _hint
+
         p1 = (
             f"Greet the user warmly, mention it is {time_str}, and say you are fetching today's news now.{session_clause} "
             f"Keep it to 2 short sentences max. Do not call any tools.{lang_clause}{name_clause}"
@@ -2034,6 +2143,169 @@ class JarvisLive:
 
     # ── Session memory ──────────────────────────────────────────────────────────
 
+    # ── Background features: presence, automatic routines, self-test ───────────
+
+    def _start_background_features(self) -> None:
+        """Runs on every (re)connect; starts each feature only once per process."""
+        self._loop = asyncio.get_running_loop()
+        if self._extras_started:
+            return
+        self._extras_started = True
+        try:
+            from actions.routines import start_scheduler
+            start_scheduler(self.ui)
+        except Exception as e:
+            print(f"[Routines] ⚠️ scheduler not started: {e}")
+        try:
+            _presence.start(self.ui, self._on_presence_event)
+        except Exception as e:
+            print(f"[Presence] ⚠️ {e}")
+        try:
+            from actions.self_test import maybe_run_in_background
+            maybe_run_in_background(self.ui)
+        except Exception as e:
+            print(f"[SelfTest] ⚠️ {e}")
+
+    def _on_presence_event(self, kind: str, data: dict) -> None:
+        """From core/presence.py's thread — hop onto the event loop."""
+        if self._loop is not None:
+            asyncio.run_coroutine_threadsafe(self._handle_presence(kind, data), self._loop)
+
+    async def _say_now(self, text: str) -> None:
+        """Hand the model an application note it should answer out loud, once it
+        is not already speaking."""
+        for _ in range(40):
+            with self._speaking_lock:
+                if not self._is_speaking:
+                    break
+            await asyncio.sleep(0.5)
+        if self.session:
+            await self.session.send_client_content(
+                turns={"role": "user", "parts": [{"text": text}]}, turn_complete=True)
+
+    @staticmethod
+    def _must_stay_quiet() -> bool:
+        """A meeting is being recorded or a translation is running: presence
+        notices would be spoken into it, so they are held back."""
+        if _meeting.active():
+            return True
+        try:
+            from actions.interpreter import active as _interp_active
+            return _interp_active()
+        except Exception:
+            return False
+
+    async def _handle_presence(self, kind: str, data: dict) -> None:
+        name = data.get("name") or ""
+        if kind in ("arrive", "posture", "break") and self._must_stay_quiet():
+            if kind == "arrive":
+                _people.set_current(name, "rosto")
+            print(f"[Presence] {kind} held back — meeting or interpreter active")
+            return
+        try:
+            if kind == "arrive":
+                _people.set_current(name, "rosto")
+                self.wake(reason=f"{name} chegou")
+                try:
+                    from actions.routines import fire_presence
+                    ran = await asyncio.to_thread(fire_presence, self.ui)
+                except Exception:
+                    ran = []
+                try:
+                    from actions.tasks import _load as _tasks, _open
+                    open_tasks = [t["text"] for t in _open(_tasks())][:5]
+                except Exception:
+                    open_tasks = []
+                await self._say_now(
+                    f"[PRESENCE] {_people.describe(name)} just sat down at the computer. "
+                    "Welcome them by name warmly in one sentence, then give a very short "
+                    "summary of their day: open tasks "
+                    f"({'; '.join(open_tasks) or 'none'})"
+                    + (f", routines started: {', '.join(ran)}" if ran else "")
+                    + f".{_diary.continuation_hint()} Two or three sentences in total.")
+            elif kind == "away":
+                self.ui.write_log("SYS: Ausente — volume reduzido; tela será bloqueada em breve.")
+            elif kind == "posture" and self._awake:
+                await self._say_now("[PRESENCE] The user has been slouching for a while. "
+                                    "Remind them kindly, in one short sentence, to sit up straight.")
+            elif kind == "break" and self._awake:
+                await self._say_now(f"[PRESENCE] The user has been sitting for {data.get('minutes')} "
+                                    "minutes without a break. Suggest, in one short friendly "
+                                    "sentence, that they stand up and stretch or drink water.")
+            elif kind == "intruder":
+                who = name or "uma pessoa desconhecida"
+                self.ui.write_log(f"SYS: Vigia — {who} na frente do PC. Foto salva.")
+                if self._dashboard:
+                    import base64 as _b64
+                    await self._dashboard.broadcast({
+                        "type": "image",
+                        "text": f"⚠ Vigia: {who} apareceu na câmera às {datetime.now():%H:%M}",
+                        "data": "data:image/jpeg;base64," + _b64.b64encode(data["jpeg"]).decode(),
+                        "ts": datetime.now().isoformat(),
+                    })
+            elif kind == "error":
+                self.ui.write_log(f"ERR: Modo presença parado — {data.get('reason')}")
+        except Exception as e:
+            print(f"[Presence] ⚠️ handling {kind}: {e}")
+
+    async def _check_speaker(self) -> None:
+        """After a spoken turn, see whose voice it was (core/voiceprint.py).
+
+        When the speaker CHANGES — the owner hands over to someone else, or the
+        first recognition of the session — the model is told who it is talking
+        to and what it knows about them, so it can greet them by name and keep
+        their facts apart. The note is added with turn_complete=False, after the
+        current answer has finished, so it informs the next reply instead of
+        interrupting this one."""
+        self._speaker_check_running = True   # also set by the caller, before the task starts
+        try:
+            # Mood (core/mood.py): compared with this user's own usual voice. A
+            # note goes in only on a CHANGE to tired/stressed, at most every 15 min.
+            try:
+                m = await asyncio.to_thread(_mood.assess, _voiceprint._recent(8.0))
+                if m["changed"] and time.monotonic() - self._mood_noted_at > 900 and self.session:
+                    self._mood_noted_at = time.monotonic()
+                    hint = ("sounds TIRED (lower, flatter, slower than usual): be gentle and "
+                            "brief, and if it fits suggest a short rest"
+                            if m["mood"] == "tired" else
+                            "sounds STRESSED (higher, faster, louder than usual): stay calm, "
+                            "clear and concise, and if it fits offer help or a short pause")
+                    await self.session.send_client_content(
+                        turns={"role": "user", "parts": [{"text":
+                               f"[MOOD] From the tone of voice the user {hint}. This is an "
+                               "estimate — never tell them you analysed their voice, just "
+                               "adjust your tone."}]},
+                        turn_complete=False)
+                    print(f"[Mood] {m['mood']} {m['z']}")
+            except Exception as e:
+                print(f"[Mood] ⚠️ {e}")
+
+            if not _voiceprint.people():
+                return
+            r = await asyncio.to_thread(_voiceprint.identify)
+            if not r["name"] or not _people.set_current(r["name"], "voz"):
+                return
+            for _ in range(40):                 # wait (≤20 s) for the answer to end
+                with self._speaking_lock:
+                    if not self._is_speaking:
+                        break
+                await asyncio.sleep(0.5)
+            owner = _voiceprint.settings().get("owner", "")
+            note = (f"[PERSON] The voice now speaking is {_people.describe(r['name'])}."
+                    + (" This is the main user." if r["name"] == owner else
+                       " This is NOT the main user: address them by name and store "
+                       "facts about them with person_memory, not save_memory."))
+            if self.session:
+                await self.session.send_client_content(
+                    turns={"role": "user", "parts": [{"text": note}]},
+                    turn_complete=False,
+                )
+                print(f"[People] 🗣️ Speaker: {r['name']}")
+        except Exception as e:
+            print(f"[People] ⚠️ speaker check failed: {e}")
+        finally:
+            self._speaker_check_running = False
+
     async def _save_session_summary(self) -> None:
         """Summarise the current session in 1-2 sentences and save to long_term.json."""
         log = self._session_log
@@ -2059,6 +2331,7 @@ class JarvisLive:
             )
             if summary:
                 save_session_summary(summary, lang)
+                _diary.log_session(summary, log)
         except Exception as e:
             print(f"[Memory] ⚠️ Session summary failed: {e}")
 
@@ -2171,6 +2444,7 @@ class JarvisLive:
                 self._phone_active = False
                 continue
             self._phone_active = True   # phone is streaming — silence PC mic
+            self._last_phone_at = time.monotonic()
             with self._speaking_lock:
                 speaking = self._is_speaking
             if not speaking and not self.ui.muted:
@@ -2203,6 +2477,7 @@ class JarvisLive:
                     # has no desktop WAKE button — so it wakes JARVIS if asleep.
                     if self._wake_enabled and not self._awake:
                         self.wake(reason="remote command")
+                    self._last_typed_at = time.monotonic()   # voice lock: not spoken
                     await self.session.send_client_content(
                         turns={"role": "user", "parts": [{"text": text}]},
                         turn_complete=True,
@@ -2485,6 +2760,7 @@ class JarvisLive:
                     tg.create_task(self._run_sleep_watch())
                     if self._dashboard:
                         tg.create_task(self._relay_phone_audio())
+                    self._start_background_features()
 
                     # Bring a local engine's speech model up before anybody
                     # speaks. Measured: without it the FIRST sentence waits 8.9
@@ -2558,6 +2834,14 @@ class JarvisLive:
                     self._conn_backoff = 0 if nxt != live_model else 15
                     if nxt == live_model:
                         await asyncio.sleep(self._conn_backoff)
+                    continue
+
+                # Safety override refused by this Live model — reconnect with
+                # Google's default filter instead of not connecting at all.
+                if self._safety_live and "INVALID_ARGUMENT" in err_str and any(
+                        k in err_str.lower() for k in ("safety", "harm", "threshold")):
+                    self._safety_live = False
+                    print("[JARVIS] Live safety override rejected — reconnecting with defaults.")
                     continue
 
                 # Turn-taking / media / thinking knobs rejected by the server
