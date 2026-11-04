@@ -9,26 +9,18 @@ monthly summary groups "mercado" and "supermercado" together.
 
 from __future__ import annotations
 
-import json
 import re
-import sys
 import threading
 import time
 from collections import defaultdict
 from datetime import date
-from pathlib import Path
 
 from core import outcome
 from core.undo import push_undo
+from core.storage import base_dir, read_json, write_json
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-FINANCE_FILE = _base_dir() / "memory" / "finance.json"
+FINANCE_FILE = base_dir() / "memory" / "finance.json"
 _lock = threading.Lock()
 
 _CATEGORIES = {
@@ -57,18 +49,11 @@ def _category(text: str) -> str:
 
 
 def _load() -> list[dict]:
-    try:
-        d = json.loads(FINANCE_FILE.read_text(encoding="utf-8"))
-        return d if isinstance(d, list) else []
-    except Exception:
-        return []
+    return read_json(FINANCE_FILE, [])
 
 
 def _save(items: list[dict]) -> None:
-    FINANCE_FILE.parent.mkdir(parents=True, exist_ok=True)
-    tmp = FINANCE_FILE.with_suffix(".tmp")
-    tmp.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(FINANCE_FILE)
+    write_json(FINANCE_FILE, items)
 
 
 def _month(text: str) -> str:

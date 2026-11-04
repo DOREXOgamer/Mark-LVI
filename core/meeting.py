@@ -13,22 +13,16 @@ of a call only when it plays through speakers rather than headphones.
 from __future__ import annotations
 
 import queue
-import sys
 import threading
 import time
 import wave
 from pathlib import Path
 
 import numpy as np
+from core.storage import base_dir
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-MEETINGS_DIR = _base_dir() / "memory" / "meetings"
+MEETINGS_DIR = base_dir() / "memory" / "meetings"
 SR = 16000
 MAX_SECONDS = 3 * 60 * 60
 

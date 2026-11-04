@@ -13,41 +13,26 @@ answered with a question rather than a guess.
 
 from __future__ import annotations
 
-import json
 import re
-import sys
 import threading
 import time
 from datetime import datetime
-from pathlib import Path
 
 from core import outcome
 from core.undo import push_undo
+from core.storage import base_dir, read_json, write_json
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-TASKS_FILE = _base_dir() / "memory" / "tasks.json"
+TASKS_FILE = base_dir() / "memory" / "tasks.json"
 _lock = threading.Lock()
 
 
 def _load() -> list[dict]:
-    try:
-        data = json.loads(TASKS_FILE.read_text(encoding="utf-8"))
-        return data if isinstance(data, list) else []
-    except Exception:
-        return []
+    return read_json(TASKS_FILE, [])
 
 
 def _save(tasks: list[dict]) -> None:
-    TASKS_FILE.parent.mkdir(parents=True, exist_ok=True)
-    tmp = TASKS_FILE.with_suffix(".tmp")
-    tmp.write_text(json.dumps(tasks, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(TASKS_FILE)
+    write_json(TASKS_FILE, tasks)
 
 
 def _open(tasks: list[dict]) -> list[dict]:

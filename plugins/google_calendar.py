@@ -14,24 +14,18 @@ SETUP (once):
 
 from __future__ import annotations
 
-import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 
 from core import outcome
 from memory.config_manager import get_plugin_config
+from core.storage import base_dir
 
 _NS = "google_calendar"
 _SCOPES = ["https://www.googleapis.com/auth/calendar.events"]
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-TOKEN_FILE = _base_dir() / "config" / "token_calendar.json"
+TOKEN_FILE = base_dir() / "config" / "token_calendar.json"
 
 
 def _service():

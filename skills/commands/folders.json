@@ -1,0 +1,682 @@
+[
+ {
+  "id": "folder.downloads",
+  "name": "Downloads",
+  "category": "folder",
+  "description": "Abre a pasta Downloads.",
+  "triggers": [
+   "abra a pasta downloads",
+   "abrir pasta downloads",
+   "mostrar downloads"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Downloads"
+   }
+  ]
+ },
+ {
+  "id": "folder.documentos",
+  "name": "Documentos",
+  "category": "folder",
+  "description": "Abre a pasta Documentos.",
+  "triggers": [
+   "abra a pasta documentos",
+   "abrir pasta documentos",
+   "mostrar documentos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Personal"
+   }
+  ]
+ },
+ {
+  "id": "folder.imagens",
+  "name": "Imagens",
+  "category": "folder",
+  "description": "Abre a pasta Imagens.",
+  "triggers": [
+   "abra a pasta imagens",
+   "abrir pasta imagens",
+   "mostrar imagens"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:My Pictures"
+   }
+  ]
+ },
+ {
+  "id": "folder.musicas",
+  "name": "Músicas",
+  "category": "folder",
+  "description": "Abre a pasta Músicas.",
+  "triggers": [
+   "abra a pasta músicas",
+   "abrir pasta músicas",
+   "mostrar músicas"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:My Music"
+   }
+  ]
+ },
+ {
+  "id": "folder.videos",
+  "name": "Vídeos",
+  "category": "folder",
+  "description": "Abre a pasta Vídeos.",
+  "triggers": [
+   "abra a pasta vídeos",
+   "abrir pasta vídeos",
+   "mostrar vídeos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:My Video"
+   }
+  ]
+ },
+ {
+  "id": "folder.area_de_trabalho",
+  "name": "Área de trabalho",
+  "category": "folder",
+  "description": "Abre a pasta Área de trabalho.",
+  "triggers": [
+   "abra a pasta área de trabalho",
+   "abrir pasta área de trabalho",
+   "mostrar área de trabalho"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Desktop"
+   }
+  ]
+ },
+ {
+  "id": "folder.pasta_do_usuario",
+  "name": "Pasta do usuário",
+  "category": "folder",
+  "description": "Abre a pasta Pasta do usuário.",
+  "triggers": [
+   "abra a pasta pasta do usuário",
+   "abrir pasta pasta do usuário",
+   "mostrar pasta do usuário"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Profile"
+   }
+  ]
+ },
+ {
+  "id": "folder.lixeira",
+  "name": "Lixeira",
+  "category": "folder",
+  "description": "Abre a pasta Lixeira.",
+  "triggers": [
+   "abra a pasta lixeira",
+   "abrir pasta lixeira",
+   "mostrar lixeira"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:RecycleBinFolder"
+   }
+  ]
+ },
+ {
+  "id": "folder.este_computador",
+  "name": "Este computador",
+  "category": "folder",
+  "description": "Abre a pasta Este computador.",
+  "triggers": [
+   "abra a pasta este computador",
+   "abrir pasta este computador",
+   "mostrar este computador"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:MyComputerFolder"
+   }
+  ]
+ },
+ {
+  "id": "folder.rede",
+  "name": "Rede",
+  "category": "folder",
+  "description": "Abre a pasta Rede.",
+  "triggers": [
+   "abra a pasta rede",
+   "abrir pasta rede",
+   "mostrar rede"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:NetworkPlacesFolder"
+   }
+  ]
+ },
+ {
+  "id": "folder.capturas_de_tela",
+  "name": "Capturas de tela",
+  "category": "folder",
+  "description": "Abre a pasta Capturas de tela.",
+  "triggers": [
+   "abra a pasta capturas de tela",
+   "abrir pasta capturas de tela",
+   "mostrar capturas de tela"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Screenshots"
+   }
+  ]
+ },
+ {
+  "id": "folder.rolo_da_camera",
+  "name": "Rolo da câmera",
+  "category": "folder",
+  "description": "Abre a pasta Rolo da câmera.",
+  "triggers": [
+   "abra a pasta rolo da câmera",
+   "abrir pasta rolo da câmera",
+   "mostrar rolo da câmera"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Camera Roll"
+   }
+  ]
+ },
+ {
+  "id": "folder.favoritos",
+  "name": "Favoritos",
+  "category": "folder",
+  "description": "Abre a pasta Favoritos.",
+  "triggers": [
+   "abra a pasta favoritos",
+   "abrir pasta favoritos",
+   "mostrar favoritos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Favorites"
+   }
+  ]
+ },
+ {
+  "id": "folder.fontes_instaladas",
+  "name": "Fontes instaladas",
+  "category": "folder",
+  "description": "Abre a pasta Fontes instaladas.",
+  "triggers": [
+   "abra a pasta fontes instaladas",
+   "abrir pasta fontes instaladas",
+   "mostrar fontes instaladas"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Fonts"
+   }
+  ]
+ },
+ {
+  "id": "folder.inicializacao",
+  "name": "Inicialização",
+  "category": "folder",
+  "description": "Abre a pasta Inicialização.",
+  "triggers": [
+   "abra a pasta inicialização",
+   "abrir pasta inicialização",
+   "mostrar inicialização"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Startup"
+   }
+  ]
+ },
+ {
+  "id": "folder.menu_iniciar",
+  "name": "Menu Iniciar",
+  "category": "folder",
+  "description": "Abre a pasta Menu Iniciar.",
+  "triggers": [
+   "abra a pasta menu iniciar",
+   "abrir pasta menu iniciar",
+   "mostrar menu iniciar"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Start Menu"
+   }
+  ]
+ },
+ {
+  "id": "folder.programas",
+  "name": "Programas",
+  "category": "folder",
+  "description": "Abre a pasta Programas.",
+  "triggers": [
+   "abra a pasta programas",
+   "abrir pasta programas",
+   "mostrar programas"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Programs"
+   }
+  ]
+ },
+ {
+  "id": "folder.appdata",
+  "name": "AppData",
+  "category": "folder",
+  "description": "Abre a pasta AppData.",
+  "triggers": [
+   "abra a pasta appdata",
+   "abrir pasta appdata",
+   "mostrar appdata"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:AppData"
+   }
+  ]
+ },
+ {
+  "id": "folder.appdata_local",
+  "name": "AppData Local",
+  "category": "folder",
+  "description": "Abre a pasta AppData Local.",
+  "triggers": [
+   "abra a pasta appdata local",
+   "abrir pasta appdata local",
+   "mostrar appdata local"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Local AppData"
+   }
+  ]
+ },
+ {
+  "id": "folder.arquivos_temporarios",
+  "name": "Arquivos temporários",
+  "category": "folder",
+  "description": "Abre a pasta Arquivos temporários.",
+  "triggers": [
+   "abra a pasta arquivos temporários",
+   "abrir pasta arquivos temporários",
+   "mostrar arquivos temporários"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Cache"
+   }
+  ]
+ },
+ {
+  "id": "folder.arquivos_de_programas",
+  "name": "Arquivos de programas",
+  "category": "folder",
+  "description": "Abre a pasta Arquivos de programas.",
+  "triggers": [
+   "abra a pasta arquivos de programas",
+   "abrir pasta arquivos de programas",
+   "mostrar arquivos de programas"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:ProgramFiles"
+   }
+  ]
+ },
+ {
+  "id": "folder.windows",
+  "name": "Windows",
+  "category": "folder",
+  "description": "Abre a pasta Windows.",
+  "triggers": [
+   "abra a pasta windows",
+   "abrir pasta windows",
+   "mostrar windows"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Windows"
+   }
+  ]
+ },
+ {
+  "id": "folder.system32",
+  "name": "System32",
+  "category": "folder",
+  "description": "Abre a pasta System32.",
+  "triggers": [
+   "abra a pasta system32",
+   "abrir pasta system32",
+   "mostrar system32"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:System"
+   }
+  ]
+ },
+ {
+  "id": "folder.recentes",
+  "name": "Recentes",
+  "category": "folder",
+  "description": "Abre a pasta Recentes.",
+  "triggers": [
+   "abra a pasta recentes",
+   "abrir pasta recentes",
+   "mostrar recentes"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Recent"
+   }
+  ]
+ },
+ {
+  "id": "folder.enviar_para",
+  "name": "Enviar para",
+  "category": "folder",
+  "description": "Abre a pasta Enviar para.",
+  "triggers": [
+   "abra a pasta enviar para",
+   "abrir pasta enviar para",
+   "mostrar enviar para"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:SendTo"
+   }
+  ]
+ },
+ {
+  "id": "folder.modelos",
+  "name": "Modelos",
+  "category": "folder",
+  "description": "Abre a pasta Modelos.",
+  "triggers": [
+   "abra a pasta modelos",
+   "abrir pasta modelos",
+   "mostrar modelos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Templates"
+   }
+  ]
+ },
+ {
+  "id": "folder.jogos_salvos",
+  "name": "Jogos salvos",
+  "category": "folder",
+  "description": "Abre a pasta Jogos salvos.",
+  "triggers": [
+   "abra a pasta jogos salvos",
+   "abrir pasta jogos salvos",
+   "mostrar jogos salvos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:SavedGames"
+   }
+  ]
+ },
+ {
+  "id": "folder.contatos",
+  "name": "Contatos",
+  "category": "folder",
+  "description": "Abre a pasta Contatos.",
+  "triggers": [
+   "abra a pasta contatos",
+   "abrir pasta contatos",
+   "mostrar contatos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Contacts"
+   }
+  ]
+ },
+ {
+  "id": "folder.links",
+  "name": "Links",
+  "category": "folder",
+  "description": "Abre a pasta Links.",
+  "triggers": [
+   "abra a pasta links",
+   "abrir pasta links",
+   "mostrar links"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Links"
+   }
+  ]
+ },
+ {
+  "id": "folder.onedrive",
+  "name": "OneDrive",
+  "category": "folder",
+  "description": "Abre a pasta OneDrive.",
+  "triggers": [
+   "abra a pasta onedrive",
+   "abrir pasta onedrive",
+   "mostrar onedrive"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:OneDrive"
+   }
+  ]
+ },
+ {
+  "id": "folder.painel_de_controle_classico",
+  "name": "Painel de controle clássico",
+  "category": "folder",
+  "description": "Abre a pasta Painel de controle clássico.",
+  "triggers": [
+   "abra a pasta painel de controle clássico",
+   "abrir pasta painel de controle clássico",
+   "mostrar painel de controle clássico"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:ControlPanelFolder"
+   }
+  ]
+ },
+ {
+  "id": "folder.programas_e_recursos",
+  "name": "Programas e recursos",
+  "category": "folder",
+  "description": "Abre a pasta Programas e recursos.",
+  "triggers": [
+   "abra a pasta programas e recursos",
+   "abrir pasta programas e recursos",
+   "mostrar programas e recursos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:ChangeRemoveProgramsFolder"
+   }
+  ]
+ },
+ {
+  "id": "folder.conexoes_de_rede",
+  "name": "Conexões de rede",
+  "category": "folder",
+  "description": "Abre a pasta Conexões de rede.",
+  "triggers": [
+   "abra a pasta conexões de rede",
+   "abrir pasta conexões de rede",
+   "mostrar conexões de rede"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:ConnectionsFolder"
+   }
+  ]
+ },
+ {
+  "id": "folder.impressoras_classico",
+  "name": "Impressoras clássico",
+  "category": "folder",
+  "description": "Abre a pasta Impressoras clássico.",
+  "triggers": [
+   "abra a pasta impressoras clássico",
+   "abrir pasta impressoras clássico",
+   "mostrar impressoras clássico"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:PrintersFolder"
+   }
+  ]
+ },
+ {
+  "id": "folder.ferramentas_administrativas",
+  "name": "Ferramentas administrativas",
+  "category": "folder",
+  "description": "Abre a pasta Ferramentas administrativas.",
+  "triggers": [
+   "abra a pasta ferramentas administrativas",
+   "abrir pasta ferramentas administrativas",
+   "mostrar ferramentas administrativas"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Administrative Tools"
+   }
+  ]
+ },
+ {
+  "id": "folder.bibliotecas",
+  "name": "Bibliotecas",
+  "category": "folder",
+  "description": "Abre a pasta Bibliotecas.",
+  "triggers": [
+   "abra a pasta bibliotecas",
+   "abrir pasta bibliotecas",
+   "mostrar bibliotecas"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Libraries"
+   }
+  ]
+ },
+ {
+  "id": "folder.pasta_publica",
+  "name": "Pasta pública",
+  "category": "folder",
+  "description": "Abre a pasta Pasta pública.",
+  "triggers": [
+   "abra a pasta pasta pública",
+   "abrir pasta pasta pública",
+   "mostrar pasta pública"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Public"
+   }
+  ]
+ },
+ {
+  "id": "folder.downloads_publicos",
+  "name": "Downloads públicos",
+  "category": "folder",
+  "description": "Abre a pasta Downloads públicos.",
+  "triggers": [
+   "abra a pasta downloads públicos",
+   "abrir pasta downloads públicos",
+   "mostrar downloads públicos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:CommonDownloads"
+   }
+  ]
+ },
+ {
+  "id": "folder.musica_publica",
+  "name": "Música pública",
+  "category": "folder",
+  "description": "Abre a pasta Música pública.",
+  "triggers": [
+   "abra a pasta música pública",
+   "abrir pasta música pública",
+   "mostrar música pública"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:CommonMusic"
+   }
+  ]
+ },
+ {
+  "id": "folder.gravacoes_de_voz",
+  "name": "Gravações de voz",
+  "category": "folder",
+  "description": "Abre a pasta Gravações de voz.",
+  "triggers": [
+   "abra a pasta gravações de voz",
+   "abrir pasta gravações de voz",
+   "mostrar gravações de voz"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "shell:Voice Recorder"
+   }
+  ]
+ }
+]

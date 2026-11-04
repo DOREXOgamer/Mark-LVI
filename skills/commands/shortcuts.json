@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "keys.copiar",
+  "name": "Copiar",
+  "category": "keys",
+  "description": "Aperta ctrl+c.",
+  "triggers": [
+   "atalho copiar",
+   "copiar",
+   "faça copiar"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+c"
+   }
+  ]
+ },
+ {
+  "id": "keys.colar",
+  "name": "Colar",
+  "category": "keys",
+  "description": "Aperta ctrl+v.",
+  "triggers": [
+   "atalho colar",
+   "colar",
+   "faça colar"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+v"
+   }
+  ]
+ },
+ {
+  "id": "keys.recortar",
+  "name": "Recortar",
+  "category": "keys",
+  "description": "Aperta ctrl+x.",
+  "triggers": [
+   "atalho recortar",
+   "faça recortar",
+   "recortar"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+x"
+   }
+  ]
+ },
+ {
+  "id": "keys.desfazer",
+  "name": "Desfazer",
+  "category": "keys",
+  "description": "Aperta ctrl+z.",
+  "triggers": [
+   "atalho desfazer",
+   "desfazer",
+   "faça desfazer"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+z"
+   }
+  ]
+ },
+ {
+  "id": "keys.refazer",
+  "name": "Refazer",
+  "category": "keys",
+  "description": "Aperta ctrl+y.",
+  "triggers": [
+   "atalho refazer",
+   "faça refazer",
+   "refazer"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+y"
+   }
+  ]
+ },
+ {
+  "id": "keys.selecionar_tudo",
+  "name": "Selecionar tudo",
+  "category": "keys",
+  "description": "Aperta ctrl+a.",
+  "triggers": [
+   "atalho selecionar tudo",
+   "faça selecionar tudo",
+   "selecionar tudo"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+a"
+   }
+  ]
+ },
+ {
+  "id": "keys.salvar",
+  "name": "Salvar",
+  "category": "keys",
+  "description": "Aperta ctrl+s.",
+  "triggers": [
+   "atalho salvar",
+   "faça salvar",
+   "salvar"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+s"
+   }
+  ]
+ },
+ {
+  "id": "keys.salvar_como",
+  "name": "Salvar como",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+s.",
+  "triggers": [
+   "atalho salvar como",
+   "faça salvar como",
+   "salvar como"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+s"
+   }
+  ]
+ },
+ {
+  "id": "keys.imprimir",
+  "name": "Imprimir",
+  "category": "keys",
+  "description": "Aperta ctrl+p.",
+  "triggers": [
+   "atalho imprimir",
+   "faça imprimir",
+   "imprimir"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+p"
+   }
+  ]
+ },
+ {
+  "id": "keys.abrir_arquivo",
+  "name": "Abrir arquivo",
+  "category": "keys",
+  "description": "Aperta ctrl+o.",
+  "triggers": [
+   "abrir arquivo",
+   "atalho abrir arquivo",
+   "faça abrir arquivo"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+o"
+   }
+  ]
+ },
+ {
+  "id": "keys.novo_arquivo",
+  "name": "Novo arquivo",
+  "category": "keys",
+  "description": "Aperta ctrl+n.",
+  "triggers": [
+   "atalho novo arquivo",
+   "faça novo arquivo",
+   "novo arquivo"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+n"
+   }
+  ]
+ },
+ {
+  "id": "keys.localizar",
+  "name": "Localizar",
+  "category": "keys",
+  "description": "Aperta ctrl+f.",
+  "triggers": [
+   "atalho localizar",
+   "faça localizar",
+   "localizar"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+f"
+   }
+  ]
+ },
+ {
+  "id": "keys.substituir",
+  "name": "Substituir",
+  "category": "keys",
+  "description": "Aperta ctrl+h.",
+  "triggers": [
+   "atalho substituir",
+   "faça substituir",
+   "substituir"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+h"
+   }
+  ]
+ },
+ {
+  "id": "keys.negrito",
+  "name": "Negrito",
+  "category": "keys",
+  "description": "Aperta ctrl+b.",
+  "triggers": [
+   "atalho negrito",
+   "faça negrito",
+   "negrito"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+b"
+   }
+  ]
+ },
+ {
+  "id": "keys.italico",
+  "name": "Itálico",
+  "category": "keys",
+  "description": "Aperta ctrl+i.",
+  "triggers": [
+   "atalho itálico",
+   "faça itálico",
+   "itálico"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+i"
+   }
+  ]
+ },
+ {
+  "id": "keys.sublinhado",
+  "name": "Sublinhado",
+  "category": "keys",
+  "description": "Aperta ctrl+u.",
+  "triggers": [
+   "atalho sublinhado",
+   "faça sublinhado",
+   "sublinhado"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+u"
+   }
+  ]
+ },
+ {
+  "id": "keys.aumentar_fonte",
+  "name": "Aumentar fonte",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+..",
+  "triggers": [
+   "atalho aumentar fonte",
+   "aumentar fonte",
+   "faça aumentar fonte"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+."
+   }
+  ]
+ },
+ {
+  "id": "keys.diminuir_fonte",
+  "name": "Diminuir fonte",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+,.",
+  "triggers": [
+   "atalho diminuir fonte",
+   "diminuir fonte",
+   "faça diminuir fonte"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+,"
+   }
+  ]
+ },
+ {
+  "id": "keys.centralizar_texto",
+  "name": "Centralizar texto",
+  "category": "keys",
+  "description": "Aperta ctrl+e.",
+  "triggers": [
+   "atalho centralizar texto",
+   "centralizar texto",
+   "faça centralizar texto"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+e"
+   }
+  ]
+ },
+ {
+  "id": "keys.alinhar_a_esquerda",
+  "name": "Alinhar à esquerda",
+  "category": "keys",
+  "description": "Aperta ctrl+l.",
+  "triggers": [
+   "alinhar à esquerda",
+   "atalho alinhar à esquerda",
+   "faça alinhar à esquerda"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+l"
+   }
+  ]
+ },
+ {
+  "id": "keys.alinhar_a_direita",
+  "name": "Alinhar à direita",
+  "category": "keys",
+  "description": "Aperta ctrl+r.",
+  "triggers": [
+   "alinhar à direita",
+   "atalho alinhar à direita",
+   "faça alinhar à direita"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+r"
+   }
+  ]
+ },
+ {
+  "id": "keys.justificar",
+  "name": "Justificar",
+  "category": "keys",
+  "description": "Aperta ctrl+j.",
+  "triggers": [
+   "atalho justificar",
+   "faça justificar",
+   "justificar"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+j"
+   }
+  ]
+ },
+ {
+  "id": "keys.nova_aba",
+  "name": "Nova aba",
+  "category": "keys",
+  "description": "Aperta ctrl+t.",
+  "triggers": [
+   "atalho nova aba",
+   "faça nova aba",
+   "nova aba"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+t"
+   }
+  ]
+ },
+ {
+  "id": "keys.fechar_aba",
+  "name": "Fechar aba",
+  "category": "keys",
+  "description": "Aperta ctrl+w.",
+  "triggers": [
+   "atalho fechar aba",
+   "faça fechar aba",
+   "fechar aba"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+w"
+   }
+  ]
+ },
+ {
+  "id": "keys.reabrir_aba_fechada",
+  "name": "Reabrir aba fechada",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+t.",
+  "triggers": [
+   "atalho reabrir aba fechada",
+   "faça reabrir aba fechada",
+   "reabrir aba fechada"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+t"
+   }
+  ]
+ },
+ {
+  "id": "keys.proxima_aba",
+  "name": "Próxima aba",
+  "category": "keys",
+  "description": "Aperta ctrl+tab.",
+  "triggers": [
+   "atalho próxima aba",
+   "faça próxima aba",
+   "próxima aba"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+tab"
+   }
+  ]
+ },
+ {
+  "id": "keys.aba_anterior",
+  "name": "Aba anterior",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+tab.",
+  "triggers": [
+   "aba anterior",
+   "atalho aba anterior",
+   "faça aba anterior"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+tab"
+   }
+  ]
+ },
+ {
+  "id": "keys.nova_janela",
+  "name": "Nova janela",
+  "category": "keys",
+  "description": "Aperta ctrl+n.",
+  "triggers": [
+   "atalho nova janela",
+   "faça nova janela",
+   "nova janela"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+n"
+   }
+  ]
+ },
+ {
+  "id": "keys.janela_anonima",
+  "name": "Janela anônima",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+n.",
+  "triggers": [
+   "atalho janela anônima",
+   "faça janela anônima",
+   "janela anônima"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+n"
+   }
+  ]
+ },
+ {
+  "id": "keys.atualizar_pagina",
+  "name": "Atualizar página",
+  "category": "keys",
+  "description": "Aperta f5.",
+  "triggers": [
+   "atalho atualizar página",
+   "atualizar página",
+   "faça atualizar página"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "f5"
+   }
+  ]
+ },
+ {
+  "id": "keys.forcar_atualizacao",
+  "name": "Forçar atualização",
+  "category": "keys",
+  "description": "Aperta ctrl+f5.",
+  "triggers": [
+   "atalho forçar atualização",
+   "faça forçar atualização",
+   "forçar atualização"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+f5"
+   }
+  ]
+ },
+ {
+  "id": "keys.barra_de_endereco",
+  "name": "Barra de endereço",
+  "category": "keys",
+  "description": "Aperta ctrl+l.",
+  "triggers": [
+   "atalho barra de endereço",
+   "barra de endereço",
+   "faça barra de endereço"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+l"
+   }
+  ]
+ },
+ {
+  "id": "keys.favoritar_pagina",
+  "name": "Favoritar página",
+  "category": "keys",
+  "description": "Aperta ctrl+d.",
+  "triggers": [
+   "atalho favoritar página",
+   "favoritar página",
+   "faça favoritar página"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+d"
+   }
+  ]
+ },
+ {
+  "id": "keys.historico_do_navegador",
+  "name": "Histórico do navegador",
+  "category": "keys",
+  "description": "Aperta ctrl+h.",
+  "triggers": [
+   "atalho histórico do navegador",
+   "faça histórico do navegador",
+   "histórico do navegador"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+h"
+   }
+  ]
+ },
+ {
+  "id": "keys.downloads_do_navegador",
+  "name": "Downloads do navegador",
+  "category": "keys",
+  "description": "Aperta ctrl+j.",
+  "triggers": [
+   "atalho downloads do navegador",
+   "downloads do navegador",
+   "faça downloads do navegador"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+j"
+   }
+  ]
+ },
+ {
+  "id": "keys.ferramentas_de_desenvolvedor",
+  "name": "Ferramentas de desenvolvedor",
+  "category": "keys",
+  "description": "Aperta f12.",
+  "triggers": [
+   "atalho ferramentas de desenvolvedor",
+   "faça ferramentas de desenvolvedor",
+   "ferramentas de desenvolvedor"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "f12"
+   }
+  ]
+ },
+ {
+  "id": "keys.zoom_mais",
+  "name": "Zoom mais",
+  "category": "keys",
+  "description": "Aperta ctrl+=.",
+  "triggers": [
+   "atalho zoom mais",
+   "faça zoom mais",
+   "zoom mais"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+="
+   }
+  ]
+ },
+ {
+  "id": "keys.zoom_menos",
+  "name": "Zoom menos",
+  "category": "keys",
+  "description": "Aperta ctrl+-.",
+  "triggers": [
+   "atalho zoom menos",
+   "faça zoom menos",
+   "zoom menos"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+-"
+   }
+  ]
+ },
+ {
+  "id": "keys.zoom_normal",
+  "name": "Zoom normal",
+  "category": "keys",
+  "description": "Aperta ctrl+0.",
+  "triggers": [
+   "atalho zoom normal",
+   "faça zoom normal",
+   "zoom normal"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+0"
+   }
+  ]
+ },
+ {
+  "id": "keys.tela_cheia",
+  "name": "Tela cheia",
+  "category": "keys",
+  "description": "Aperta f11.",
+  "triggers": [
+   "atalho tela cheia",
+   "faça tela cheia",
+   "tela cheia"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "f11"
+   }
+  ]
+ },
+ {
+  "id": "keys.voltar_pagina",
+  "name": "Voltar página",
+  "category": "keys",
+  "description": "Aperta alt+left.",
+  "triggers": [
+   "atalho voltar página",
+   "faça voltar página",
+   "voltar página"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+left"
+   }
+  ]
+ },
+ {
+  "id": "keys.avancar_pagina",
+  "name": "Avançar página",
+  "category": "keys",
+  "description": "Aperta alt+right.",
+  "triggers": [
+   "atalho avançar página",
+   "avançar página",
+   "faça avançar página"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+right"
+   }
+  ]
+ },
+ {
+  "id": "keys.pagina_inicial_do_navegador",
+  "name": "Página inicial do navegador",
+  "category": "keys",
+  "description": "Aperta alt+home.",
+  "triggers": [
+   "atalho página inicial do navegador",
+   "faça página inicial do navegador",
+   "página inicial do navegador"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+home"
+   }
+  ]
+ },
+ {
+  "id": "keys.fechar_janela",
+  "name": "Fechar janela",
+  "category": "keys",
+  "description": "Aperta alt+f4.",
+  "triggers": [
+   "atalho fechar janela",
+   "faça fechar janela",
+   "fechar janela"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+f4"
+   }
+  ]
+ },
+ {
+  "id": "keys.trocar_de_janela",
+  "name": "Trocar de janela",
+  "category": "keys",
+  "description": "Aperta alt+tab.",
+  "triggers": [
+   "atalho trocar de janela",
+   "faça trocar de janela",
+   "trocar de janela"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+tab"
+   }
+  ]
+ },
+ {
+  "id": "keys.minimizar_tudo",
+  "name": "Minimizar tudo",
+  "category": "keys",
+  "description": "Aperta win+m.",
+  "triggers": [
+   "atalho minimizar tudo",
+   "faça minimizar tudo",
+   "minimizar tudo"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+m"
+   }
+  ]
+ },
+ {
+  "id": "keys.mostrar_area_de_trabalho",
+  "name": "Mostrar área de trabalho",
+  "category": "keys",
+  "description": "Aperta win+d.",
+  "triggers": [
+   "atalho mostrar área de trabalho",
+   "faça mostrar área de trabalho",
+   "mostrar área de trabalho"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+d"
+   }
+  ]
+ },
+ {
+  "id": "keys.bloquear_computador",
+  "name": "Bloquear computador",
+  "category": "keys",
+  "description": "Aperta win+l.",
+  "triggers": [
+   "atalho bloquear computador",
+   "bloquear computador",
+   "faça bloquear computador"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+l"
+   }
+  ]
+ },
+ {
+  "id": "keys.explorador",
+  "name": "Explorador",
+  "category": "keys",
+  "description": "Aperta win+e.",
+  "triggers": [
+   "atalho explorador",
+   "explorador",
+   "faça explorador"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+e"
+   }
+  ]
+ },
+ {
+  "id": "keys.executar",
+  "name": "Executar",
+  "category": "keys",
+  "description": "Aperta win+r.",
+  "triggers": [
+   "atalho executar",
+   "executar",
+   "faça executar"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+r"
+   }
+  ]
+ },
+ {
+  "id": "keys.configuracoes_do_windows",
+  "name": "Configurações do Windows",
+  "category": "keys",
+  "description": "Aperta win+i.",
+  "triggers": [
+   "atalho configurações do windows",
+   "configurações do windows",
+   "faça configurações do windows"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+i"
+   }
+  ]
+ },
+ {
+  "id": "keys.central_de_acoes",
+  "name": "Central de ações",
+  "category": "keys",
+  "description": "Aperta win+a.",
+  "triggers": [
+   "atalho central de ações",
+   "central de ações",
+   "faça central de ações"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+a"
+   }
+  ]
+ },
+ {
+  "id": "keys.notificacoes_do_windows",
+  "name": "Notificações do Windows",
+  "category": "keys",
+  "description": "Aperta win+n.",
+  "triggers": [
+   "atalho notificações do windows",
+   "faça notificações do windows",
+   "notificações do windows"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+n"
+   }
+  ]
+ },
+ {
+  "id": "keys.pesquisa_do_windows",
+  "name": "Pesquisa do Windows",
+  "category": "keys",
+  "description": "Aperta win+s.",
+  "triggers": [
+   "atalho pesquisa do windows",
+   "faça pesquisa do windows",
+   "pesquisa do windows"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+s"
+   }
+  ]
+ },
+ {
+  "id": "keys.captura_de_tela_recortada",
+  "name": "Captura de tela recortada",
+  "category": "keys",
+  "description": "Aperta win+shift+s.",
+  "triggers": [
+   "atalho captura de tela recortada",
+   "captura de tela recortada",
+   "faça captura de tela recortada"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+shift+s"
+   }
+  ]
+ },
+ {
+  "id": "keys.print_da_tela_inteira",
+  "name": "Print da tela inteira",
+  "category": "keys",
+  "description": "Aperta win+printscreen.",
+  "triggers": [
+   "atalho print da tela inteira",
+   "faça print da tela inteira",
+   "print da tela inteira"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+printscreen"
+   }
+  ]
+ },
+ {
+  "id": "keys.gravacao_de_tela",
+  "name": "Gravação de tela",
+  "category": "keys",
+  "description": "Aperta win+alt+r.",
+  "triggers": [
+   "atalho gravação de tela",
+   "faça gravação de tela",
+   "gravação de tela"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+alt+r"
+   }
+  ]
+ },
+ {
+  "id": "keys.game_bar",
+  "name": "Game Bar",
+  "category": "keys",
+  "description": "Aperta win+g.",
+  "triggers": [
+   "atalho game bar",
+   "faça game bar",
+   "game bar"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+g"
+   }
+  ]
+ },
+ {
+  "id": "keys.emojis",
+  "name": "Emojis",
+  "category": "keys",
+  "description": "Aperta win+..",
+  "triggers": [
+   "atalho emojis",
+   "emojis",
+   "faça emojis"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+."
+   }
+  ]
+ },
+ {
+  "id": "keys.historico_da_area_de_transferencia",
+  "name": "Histórico da área de transferência",
+  "category": "keys",
+  "description": "Aperta win+v.",
+  "triggers": [
+   "atalho histórico da área de transferência",
+   "faça histórico da área de transferência",
+   "histórico da área de transferência"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+v"
+   }
+  ]
+ },
+ {
+  "id": "keys.ditado_do_windows",
+  "name": "Ditado do Windows",
+  "category": "keys",
+  "description": "Aperta win+h.",
+  "triggers": [
+   "atalho ditado do windows",
+   "ditado do windows",
+   "faça ditado do windows"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+h"
+   }
+  ]
+ },
+ {
+  "id": "keys.projetar_tela",
+  "name": "Projetar tela",
+  "category": "keys",
+  "description": "Aperta win+p.",
+  "triggers": [
+   "atalho projetar tela",
+   "faça projetar tela",
+   "projetar tela"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+p"
+   }
+  ]
+ },
+ {
+  "id": "keys.conectar_dispositivos",
+  "name": "Conectar dispositivos",
+  "category": "keys",
+  "description": "Aperta win+k.",
+  "triggers": [
+   "atalho conectar dispositivos",
+   "conectar dispositivos",
+   "faça conectar dispositivos"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+k"
+   }
+  ]
+ },
+ {
+  "id": "keys.menu_de_link_rapido",
+  "name": "Menu de link rápido",
+  "category": "keys",
+  "description": "Aperta win+x.",
+  "triggers": [
+   "atalho menu de link rápido",
+   "faça menu de link rápido",
+   "menu de link rápido"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+x"
+   }
+  ]
+ },
+ {
+  "id": "keys.visao_de_tarefas",
+  "name": "Visão de tarefas",
+  "category": "keys",
+  "description": "Aperta win+tab.",
+  "triggers": [
+   "atalho visão de tarefas",
+   "faça visão de tarefas",
+   "visão de tarefas"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+tab"
+   }
+  ]
+ },
+ {
+  "id": "keys.nova_area_de_trabalho_virtual",
+  "name": "Nova área de trabalho virtual",
+  "category": "keys",
+  "description": "Aperta win+ctrl+d.",
+  "triggers": [
+   "atalho nova área de trabalho virtual",
+   "faça nova área de trabalho virtual",
+   "nova área de trabalho virtual"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+ctrl+d"
+   }
+  ]
+ },
+ {
+  "id": "keys.fechar_area_de_trabalho_virtual",
+  "name": "Fechar área de trabalho virtual",
+  "category": "keys",
+  "description": "Aperta win+ctrl+f4.",
+  "triggers": [
+   "atalho fechar área de trabalho virtual",
+   "faça fechar área de trabalho virtual",
+   "fechar área de trabalho virtual"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+ctrl+f4"
+   }
+  ]
+ },
+ {
+  "id": "keys.proxima_area_de_trabalho",
+  "name": "Próxima área de trabalho",
+  "category": "keys",
+  "description": "Aperta win+ctrl+right.",
+  "triggers": [
+   "atalho próxima área de trabalho",
+   "faça próxima área de trabalho",
+   "próxima área de trabalho"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+ctrl+right"
+   }
+  ]
+ },
+ {
+  "id": "keys.area_de_trabalho_anterior",
+  "name": "Área de trabalho anterior",
+  "category": "keys",
+  "description": "Aperta win+ctrl+left.",
+  "triggers": [
+   "atalho área de trabalho anterior",
+   "faça área de trabalho anterior",
+   "área de trabalho anterior"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+ctrl+left"
+   }
+  ]
+ },
+ {
+  "id": "keys.lupa_ligar",
+  "name": "Lupa ligar",
+  "category": "keys",
+  "description": "Aperta win+=.",
+  "triggers": [
+   "atalho lupa ligar",
+   "faça lupa ligar",
+   "lupa ligar"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+="
+   }
+  ]
+ },
+ {
+  "id": "keys.lupa_desligar",
+  "name": "Lupa desligar",
+  "category": "keys",
+  "description": "Aperta win+esc.",
+  "triggers": [
+   "atalho lupa desligar",
+   "faça lupa desligar",
+   "lupa desligar"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+esc"
+   }
+  ]
+ },
+ {
+  "id": "keys.narrador_ligar",
+  "name": "Narrador ligar",
+  "category": "keys",
+  "description": "Aperta win+ctrl+enter.",
+  "triggers": [
+   "atalho narrador ligar",
+   "faça narrador ligar",
+   "narrador ligar"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+ctrl+enter"
+   }
+  ]
+ },
+ {
+  "id": "keys.teclado_virtual_atalho",
+  "name": "Teclado virtual atalho",
+  "category": "keys",
+  "description": "Aperta win+ctrl+o.",
+  "triggers": [
+   "atalho teclado virtual atalho",
+   "faça teclado virtual atalho",
+   "teclado virtual atalho"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+ctrl+o"
+   }
+  ]
+ },
+ {
+  "id": "keys.janela_a_esquerda",
+  "name": "Janela à esquerda",
+  "category": "keys",
+  "description": "Aperta win+left.",
+  "triggers": [
+   "atalho janela à esquerda",
+   "faça janela à esquerda",
+   "janela à esquerda"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+left"
+   }
+  ]
+ },
+ {
+  "id": "keys.janela_a_direita",
+  "name": "Janela à direita",
+  "category": "keys",
+  "description": "Aperta win+right.",
+  "triggers": [
+   "atalho janela à direita",
+   "faça janela à direita",
+   "janela à direita"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+right"
+   }
+  ]
+ },
+ {
+  "id": "keys.maximizar_janela",
+  "name": "Maximizar janela",
+  "category": "keys",
+  "description": "Aperta win+up.",
+  "triggers": [
+   "atalho maximizar janela",
+   "faça maximizar janela",
+   "maximizar janela"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+up"
+   }
+  ]
+ },
+ {
+  "id": "keys.minimizar_janela",
+  "name": "Minimizar janela",
+  "category": "keys",
+  "description": "Aperta win+down.",
+  "triggers": [
+   "atalho minimizar janela",
+   "faça minimizar janela",
+   "minimizar janela"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+down"
+   }
+  ]
+ },
+ {
+  "id": "keys.mover_janela_para_outro_monitor",
+  "name": "Mover janela para outro monitor",
+  "category": "keys",
+  "description": "Aperta win+shift+right.",
+  "triggers": [
+   "atalho mover janela para outro monitor",
+   "faça mover janela para outro monitor",
+   "mover janela para outro monitor"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+shift+right"
+   }
+  ]
+ },
+ {
+  "id": "keys.layouts_de_janela",
+  "name": "Layouts de janela",
+  "category": "keys",
+  "description": "Aperta win+z.",
+  "triggers": [
+   "atalho layouts de janela",
+   "faça layouts de janela",
+   "layouts de janela"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+z"
+   }
+  ]
+ },
+ {
+  "id": "keys.widgets",
+  "name": "Widgets",
+  "category": "keys",
+  "description": "Aperta win+w.",
+  "triggers": [
+   "atalho widgets",
+   "faça widgets",
+   "widgets"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "win+w"
+   }
+  ]
+ },
+ {
+  "id": "keys.gerenciador_de_tarefas_atalho",
+  "name": "Gerenciador de tarefas atalho",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+esc.",
+  "triggers": [
+   "atalho gerenciador de tarefas atalho",
+   "faça gerenciador de tarefas atalho",
+   "gerenciador de tarefas atalho"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+esc"
+   }
+  ]
+ },
+ {
+  "id": "keys.renomear",
+  "name": "Renomear",
+  "category": "keys",
+  "description": "Aperta f2.",
+  "triggers": [
+   "atalho renomear",
+   "faça renomear",
+   "renomear"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "f2"
+   }
+  ]
+ },
+ {
+  "id": "keys.propriedades_do_arquivo",
+  "name": "Propriedades do arquivo",
+  "category": "keys",
+  "description": "Aperta alt+enter.",
+  "triggers": [
+   "atalho propriedades do arquivo",
+   "faça propriedades do arquivo",
+   "propriedades do arquivo"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+enter"
+   }
+  ]
+ },
+ {
+  "id": "keys.nova_pasta",
+  "name": "Nova pasta",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+n.",
+  "triggers": [
+   "atalho nova pasta",
+   "faça nova pasta",
+   "nova pasta"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+n"
+   }
+  ]
+ },
+ {
+  "id": "keys.excluir",
+  "name": "Excluir",
+  "category": "keys",
+  "description": "Aperta delete.",
+  "triggers": [
+   "atalho excluir",
+   "excluir",
+   "faça excluir"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "delete"
+   }
+  ]
+ },
+ {
+  "id": "keys.excluir_permanentemente",
+  "name": "Excluir permanentemente",
+  "category": "keys",
+  "description": "Aperta shift+delete.",
+  "triggers": [
+   "atalho excluir permanentemente",
+   "excluir permanentemente",
+   "faça excluir permanentemente"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "shift+delete"
+   }
+  ]
+ },
+ {
+  "id": "keys.pasta_acima",
+  "name": "Pasta acima",
+  "category": "keys",
+  "description": "Aperta alt+up.",
+  "triggers": [
+   "atalho pasta acima",
+   "faça pasta acima",
+   "pasta acima"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+up"
+   }
+  ]
+ },
+ {
+  "id": "keys.mostrar_menu",
+  "name": "Mostrar menu",
+  "category": "keys",
+  "description": "Aperta alt.",
+  "triggers": [
+   "atalho mostrar menu",
+   "faça mostrar menu",
+   "mostrar menu"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt"
+   }
+  ]
+ },
+ {
+  "id": "keys.menu_de_contexto",
+  "name": "Menu de contexto",
+  "category": "keys",
+  "description": "Aperta shift+f10.",
+  "triggers": [
+   "atalho menu de contexto",
+   "faça menu de contexto",
+   "menu de contexto"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "shift+f10"
+   }
+  ]
+ },
+ {
+  "id": "keys.ajuda",
+  "name": "Ajuda",
+  "category": "keys",
+  "description": "Aperta f1.",
+  "triggers": [
+   "ajuda",
+   "atalho ajuda",
+   "faça ajuda"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "f1"
+   }
+  ]
+ },
+ {
+  "id": "keys.comentar_linha_no_codigo",
+  "name": "Comentar linha no código",
+  "category": "keys",
+  "description": "Aperta ctrl+/.",
+  "triggers": [
+   "atalho comentar linha no código",
+   "comentar linha no código",
+   "faça comentar linha no código"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+/"
+   }
+  ]
+ },
+ {
+  "id": "keys.paleta_de_comandos",
+  "name": "Paleta de comandos",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+p.",
+  "triggers": [
+   "atalho paleta de comandos",
+   "faça paleta de comandos",
+   "paleta de comandos"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+p"
+   }
+  ]
+ },
+ {
+  "id": "keys.abrir_arquivo_rapido",
+  "name": "Abrir arquivo rápido",
+  "category": "keys",
+  "description": "Aperta ctrl+p.",
+  "triggers": [
+   "abrir arquivo rápido",
+   "atalho abrir arquivo rápido",
+   "faça abrir arquivo rápido"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+p"
+   }
+  ]
+ },
+ {
+  "id": "keys.terminal_do_vs_code",
+  "name": "Terminal do VS Code",
+  "category": "keys",
+  "description": "Aperta ctrl+`.",
+  "triggers": [
+   "atalho terminal do vs code",
+   "faça terminal do vs code",
+   "terminal do vs code"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+`"
+   }
+  ]
+ },
+ {
+  "id": "keys.formatar_documento",
+  "name": "Formatar documento",
+  "category": "keys",
+  "description": "Aperta shift+alt+f.",
+  "triggers": [
+   "atalho formatar documento",
+   "faça formatar documento",
+   "formatar documento"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "shift+alt+f"
+   }
+  ]
+ },
+ {
+  "id": "keys.duplicar_linha",
+  "name": "Duplicar linha",
+  "category": "keys",
+  "description": "Aperta shift+alt+down.",
+  "triggers": [
+   "atalho duplicar linha",
+   "duplicar linha",
+   "faça duplicar linha"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "shift+alt+down"
+   }
+  ]
+ },
+ {
+  "id": "keys.mover_linha_para_cima",
+  "name": "Mover linha para cima",
+  "category": "keys",
+  "description": "Aperta alt+up.",
+  "triggers": [
+   "atalho mover linha para cima",
+   "faça mover linha para cima",
+   "mover linha para cima"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+up"
+   }
+  ]
+ },
+ {
+  "id": "keys.mover_linha_para_baixo",
+  "name": "Mover linha para baixo",
+  "category": "keys",
+  "description": "Aperta alt+down.",
+  "triggers": [
+   "atalho mover linha para baixo",
+   "faça mover linha para baixo",
+   "mover linha para baixo"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+down"
+   }
+  ]
+ },
+ {
+  "id": "keys.ir_para_linha",
+  "name": "Ir para linha",
+  "category": "keys",
+  "description": "Aperta ctrl+g.",
+  "triggers": [
+   "atalho ir para linha",
+   "faça ir para linha",
+   "ir para linha"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+g"
+   }
+  ]
+ },
+ {
+  "id": "keys.multicursor",
+  "name": "Multicursor",
+  "category": "keys",
+  "description": "Aperta ctrl+alt+down.",
+  "triggers": [
+   "atalho multicursor",
+   "faça multicursor",
+   "multicursor"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+alt+down"
+   }
+  ]
+ },
+ {
+  "id": "keys.pausar_video_do_youtube",
+  "name": "Pausar vídeo do YouTube",
+  "category": "keys",
+  "description": "Aperta k.",
+  "triggers": [
+   "atalho pausar vídeo do youtube",
+   "faça pausar vídeo do youtube",
+   "pausar vídeo do youtube"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "k"
+   }
+  ]
+ },
+ {
+  "id": "keys.avancar_10_segundos",
+  "name": "Avançar 10 segundos",
+  "category": "keys",
+  "description": "Aperta l.",
+  "triggers": [
+   "atalho avançar 10 segundos",
+   "avançar 10 segundos",
+   "faça avançar 10 segundos"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "l"
+   }
+  ]
+ },
+ {
+  "id": "keys.voltar_10_segundos",
+  "name": "Voltar 10 segundos",
+  "category": "keys",
+  "description": "Aperta j.",
+  "triggers": [
+   "atalho voltar 10 segundos",
+   "faça voltar 10 segundos",
+   "voltar 10 segundos"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "j"
+   }
+  ]
+ },
+ {
+  "id": "keys.mudo_no_youtube",
+  "name": "Mudo no YouTube",
+  "category": "keys",
+  "description": "Aperta m.",
+  "triggers": [
+   "atalho mudo no youtube",
+   "faça mudo no youtube",
+   "mudo no youtube"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "m"
+   }
+  ]
+ },
+ {
+  "id": "keys.legendas_do_youtube",
+  "name": "Legendas do YouTube",
+  "category": "keys",
+  "description": "Aperta c.",
+  "triggers": [
+   "atalho legendas do youtube",
+   "faça legendas do youtube",
+   "legendas do youtube"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "c"
+   }
+  ]
+ },
+ {
+  "id": "keys.tela_cheia_do_youtube",
+  "name": "Tela cheia do YouTube",
+  "category": "keys",
+  "description": "Aperta f.",
+  "triggers": [
+   "atalho tela cheia do youtube",
+   "faça tela cheia do youtube",
+   "tela cheia do youtube"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "f"
+   }
+  ]
+ },
+ {
+  "id": "keys.modo_cinema",
+  "name": "Modo cinema",
+  "category": "keys",
+  "description": "Aperta t.",
+  "triggers": [
+   "atalho modo cinema",
+   "faça modo cinema",
+   "modo cinema"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "t"
+   }
+  ]
+ },
+ {
+  "id": "keys.proximo_video",
+  "name": "Próximo vídeo",
+  "category": "keys",
+  "description": "Aperta shift+n.",
+  "triggers": [
+   "atalho próximo vídeo",
+   "faça próximo vídeo",
+   "próximo vídeo"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "shift+n"
+   }
+  ]
+ },
+ {
+  "id": "keys.video_mais_rapido",
+  "name": "Vídeo mais rápido",
+  "category": "keys",
+  "description": "Aperta shift+..",
+  "triggers": [
+   "atalho vídeo mais rápido",
+   "faça vídeo mais rápido",
+   "vídeo mais rápido"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "shift+."
+   }
+  ]
+ },
+ {
+  "id": "keys.video_mais_lento",
+  "name": "Vídeo mais lento",
+  "category": "keys",
+  "description": "Aperta shift+,.",
+  "triggers": [
+   "atalho vídeo mais lento",
+   "faça vídeo mais lento",
+   "vídeo mais lento"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "shift+,"
+   }
+  ]
+ },
+ {
+  "id": "keys.mudo_no_meet",
+  "name": "Mudo no Meet",
+  "category": "keys",
+  "description": "Aperta ctrl+d.",
+  "triggers": [
+   "atalho mudo no meet",
+   "faça mudo no meet",
+   "mudo no meet"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+d"
+   }
+  ]
+ },
+ {
+  "id": "keys.camera_no_meet",
+  "name": "Câmera no Meet",
+  "category": "keys",
+  "description": "Aperta ctrl+e.",
+  "triggers": [
+   "atalho câmera no meet",
+   "câmera no meet",
+   "faça câmera no meet"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+e"
+   }
+  ]
+ },
+ {
+  "id": "keys.mudo_no_zoom",
+  "name": "Mudo no Zoom",
+  "category": "keys",
+  "description": "Aperta alt+a.",
+  "triggers": [
+   "atalho mudo no zoom",
+   "faça mudo no zoom",
+   "mudo no zoom"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+a"
+   }
+  ]
+ },
+ {
+  "id": "keys.camera_no_zoom",
+  "name": "Câmera no Zoom",
+  "category": "keys",
+  "description": "Aperta alt+v.",
+  "triggers": [
+   "atalho câmera no zoom",
+   "câmera no zoom",
+   "faça câmera no zoom"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+v"
+   }
+  ]
+ },
+ {
+  "id": "keys.compartilhar_tela_no_zoom",
+  "name": "Compartilhar tela no Zoom",
+  "category": "keys",
+  "description": "Aperta alt+s.",
+  "triggers": [
+   "atalho compartilhar tela no zoom",
+   "compartilhar tela no zoom",
+   "faça compartilhar tela no zoom"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+s"
+   }
+  ]
+ },
+ {
+  "id": "keys.mudo_no_teams",
+  "name": "Mudo no Teams",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+m.",
+  "triggers": [
+   "atalho mudo no teams",
+   "faça mudo no teams",
+   "mudo no teams"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+m"
+   }
+  ]
+ },
+ {
+  "id": "keys.camera_no_teams",
+  "name": "Câmera no Teams",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+o.",
+  "triggers": [
+   "atalho câmera no teams",
+   "câmera no teams",
+   "faça câmera no teams"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+o"
+   }
+  ]
+ },
+ {
+  "id": "keys.mudo_no_discord",
+  "name": "Mudo no Discord",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+m.",
+  "triggers": [
+   "atalho mudo no discord",
+   "faça mudo no discord",
+   "mudo no discord"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+m"
+   }
+  ]
+ },
+ {
+  "id": "keys.ensurdecer_no_discord",
+  "name": "Ensurdecer no Discord",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+d.",
+  "triggers": [
+   "atalho ensurdecer no discord",
+   "ensurdecer no discord",
+   "faça ensurdecer no discord"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+d"
+   }
+  ]
+ },
+ {
+  "id": "keys.levantar_a_mao_no_teams",
+  "name": "Levantar a mão no Teams",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+k.",
+  "triggers": [
+   "atalho levantar a mão no teams",
+   "faça levantar a mão no teams",
+   "levantar a mão no teams"
+  ],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+k"
+   }
+  ]
+ }
+]

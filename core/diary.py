@@ -24,35 +24,18 @@ Files: memory/diary/YYYY-MM-DD.sessions.json and YYYY-MM-DD.json (git-ignored).
 from __future__ import annotations
 
 import json
-import sys
 import threading
 from datetime import date, datetime, timedelta
-from pathlib import Path
+from core.storage import base_dir, read_json, write_json
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-DIARY_DIR = _base_dir() / "memory" / "diary"
-_MEM_DIR  = _base_dir() / "memory"
+DIARY_DIR = base_dir() / "memory" / "diary"
+_MEM_DIR  = base_dir() / "memory"
 _lock = threading.Lock()
 
 
-def _read(path: Path, default):
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
-        return default
-
-
-def _write(path: Path, data) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(path)
+_read  = read_json
+_write = write_json
 
 
 def log_session(summary: str, turns: list[str] | None = None) -> None:

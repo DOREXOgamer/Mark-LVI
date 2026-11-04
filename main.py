@@ -306,9 +306,11 @@ def _describe_limits(has_vision: bool, has_mic: bool) -> str:
 
     if has_vision:
         out.append(
-            "- Your sight is not continuous. You see nothing until you call a "
-            "vision tool, and then only that single frame at that moment — you "
-            "cannot watch, monitor or notice something changing on screen.")
+            "- Your sight is not continuous by default. You see nothing until you "
+            "call a vision tool: screen_process gives one frame at that moment; "
+            "screen_live, while it is on, streams about one screen frame per "
+            "second, and only then can you watch or notice changes on screen. "
+            "Never claim to be watching when screen_live is off.")
     else:
         out.append("- You have no sight at all in this build.")
     if has_mic:
@@ -424,6 +426,28 @@ TOOL_DECLARATIONS = [
                 "text":  {"type": "STRING", "description": "The question or instruction about the captured image"}
             },
             "required": ["text"]
+        }
+    },
+    {
+        "name": "screen_live",
+        "description": (
+            "Turns LIVE screen vision on or off: while on, you receive about one "
+            "frame per second of the user's screen and can follow what they do. "
+            "action='start' when the user asks you to watch the screen in real "
+            "time ('olhe minha tela em tempo real', 'acompanhe minha tela', 'fique "
+            "vendo a tela', 'me ajuda enquanto eu jogo/programo'); action='stop' "
+            "when they ask you to stop ('pare de olhar a tela', 'desliga a visão'); "
+            "action='status' to check. For ONE look at the screen use "
+            "screen_process instead. It switches itself off after `minutes`."
+        ),
+        "parameters": {
+            "type": "OBJECT",
+            "properties": {
+                "action":  {"type": "STRING", "description": "start | stop | status"},
+                "minutes": {"type": "NUMBER", "description": "How long to keep watching, 1-60. Default 10."},
+                "goal":    {"type": "STRING", "description": "What to watch for or help with, if the user said (e.g. 'avise quando o download terminar')."},
+            },
+            "required": ["action"],
         }
     },
     {
@@ -615,6 +639,9 @@ class JarvisLive:
         self._vision_close_pending = False   # True after vision injected; next turn_complete closes camera
         self._vision_last_time     = 0.0     # monotonic time of last screen_process call (cooldown guard)
         self._vision_busy          = False   # True while a vision capture/inject cycle is in flight
+        self._screen_live_until    = 0.0     # monotonic deadline of live screen vision; 0 = off
+        self._screen_live_goal     = ""      # what the user asked the live view to watch for
+        self._screen_live_noted    = None    # session object already told that live vision is on
         self._interrupted          = False   # True while draining audio after user interrupt
         # Which engine is holding the conversation, and what it can do.
         # None means Gemini Live — the default and, unless somebody has gone to
@@ -1180,7 +1207,8 @@ class JarvisLive:
         # declaration list is byte-for-byte what it has always been.
         if self._engine_caps is not None:
             _caps = self._engine_caps
-            _blocked = set()
+            # Live screen vision streams video frames, which only Gemini Live takes.
+            _blocked = {"screen_live"}
             if not _caps.get("vision"):
                 _blocked |= {"screen_process", "close_camera"}
             if not _caps.get("tools"):
@@ -1422,6 +1450,9 @@ class JarvisLive:
                         f"is arriving with this result. Reply once, from what you actually see "
                         f"in it."
                     )
+
+            elif name == "screen_live":
+                result = self._screen_live_tool(args)
 
             elif name == "close_camera":
                 self.ui.stop_camera_stream()
@@ -1669,6 +1700,116 @@ class JarvisLive:
         except Exception as e:
             print(f"[JARVIS] ❌ Mic: {e}")
             raise
+
+    # ── Live screen vision ────────────────────────────────────────────────────
+    # Gemini Live takes video frames on the same realtime channel as the mic.
+    # While on, the screen is sent at about 1 fps — and only when it CHANGED,
+    # since each frame is tokenised into the session's context: a still screen
+    # costs one frame, not sixty a minute. It never runs while the assistant is
+    # asleep, and it turns itself off at its deadline.
+
+    _SCREEN_LIVE_INTERVAL = 1.0     # seconds between captures
+    _SCREEN_LIVE_CHANGE   = 2.0     # mean grey-level change (0-255) that counts as "moved"
+    _SCREEN_LIVE_REFRESH  = 30.0    # resend an unchanged screen after this long anyway
+
+    def _screen_live_on(self) -> bool:
+        return time.monotonic() < self._screen_live_until
+
+    def _screen_live_tool(self, args: dict) -> str:
+        action = str(args.get("action") or "status").strip().lower()
+        if self._engine is not None:
+            return ("Live screen vision needs the Gemini Live engine; the current "
+                    "engine cannot receive video. Use screen_process for a single look.")
+        if action == "stop":
+            was_on = self._screen_live_on()
+            self._screen_live_until, self._screen_live_goal = 0.0, ""
+            if was_on:
+                self.ui.write_log("SYS: Visão da tela ao vivo desligada.")
+            return ("Live screen vision is now OFF. You no longer see the screen; "
+                    "confirm briefly." if was_on else "Live screen vision was already off.")
+        if action == "start":
+            try:
+                minutes = float(args.get("minutes") or 10)
+            except (TypeError, ValueError):
+                minutes = 10.0
+            minutes = max(1.0, min(60.0, minutes))
+            self._screen_live_until = time.monotonic() + minutes * 60
+            self._screen_live_goal = str(args.get("goal") or "").strip()[:200]
+            self._screen_live_noted = self.session     # this session hears it from this result
+            self.ui.write_log(f"SYS: Visão da tela ao vivo ligada por {minutes:.0f} min.")
+            goal = (f" The user asked you to watch for / help with: {self._screen_live_goal}. "
+                    "Speak up on your own as soon as you see it."
+                    if self._screen_live_goal else
+                    " Do not narrate every frame: stay quiet unless the user asks "
+                    "or something clearly needs their attention.")
+            return (f"Live screen vision is ON for {minutes:.0f} minutes: frames of the "
+                    "user's screen (about one per second, only when it changes) now "
+                    "arrive in this conversation. Confirm in one short sentence." + goal)
+        left = self._screen_live_until - time.monotonic()
+        return (f"Live screen vision is on, {left / 60:.0f} more minutes."
+                if left > 0 else "Live screen vision is off.")
+
+    async def _run_screen_live(self) -> None:
+        """Stream the screen into the current session while live vision is on."""
+        from actions.screen_processor import capture_screen_live
+        last_sig, last_sent, errors, was_on = None, 0.0, 0, False
+        while True:
+            await asyncio.sleep(self._SCREEN_LIVE_INTERVAL)
+            on = self._screen_live_on()
+            if was_on and not on and self._screen_live_until:
+                # Ran out of time (a manual stop sets the deadline to 0).
+                self._screen_live_until = 0.0
+                self.ui.write_log("SYS: Visão da tela ao vivo desligada (tempo esgotado).")
+                await self._say_now("[SCREEN_LIVE] Live screen vision just switched off "
+                                    "because its time ran out. Tell the user in one short "
+                                    "sentence, and that they can ask you to turn it on again.")
+            was_on = on
+            if not on:
+                last_sig = None
+                continue
+            if not self.session or (self._wake_enabled and not self._awake):
+                continue
+
+            # A new session after a reconnect does not know live vision is on.
+            if self._screen_live_noted is not self.session:
+                self._screen_live_noted = self.session
+                last_sig = None
+                try:
+                    await self.session.send_client_content(
+                        turns={"role": "user", "parts": [{"text":
+                               "[SCREEN_LIVE] Live screen vision is still ON: frames of "
+                               "the user's screen keep arriving. "
+                               + (f"Keep watching for: {self._screen_live_goal}."
+                                  if self._screen_live_goal else "")}]},
+                        turn_complete=False)
+                except Exception as e:
+                    print(f"[ScreenLive] ⚠️ note: {e}")
+
+            try:
+                jpeg, sig = await asyncio.to_thread(capture_screen_live)
+            except Exception as e:
+                errors += 1
+                print(f"[ScreenLive] ⚠️ capture: {e}")
+                if errors >= 5:
+                    self._screen_live_until = 0.0
+                    self.ui.write_log(f"ERR: Visão ao vivo parada — captura falhou: {e}")
+                continue
+
+            now = time.monotonic()
+            moved = (last_sig is None
+                     or float(np.mean(np.abs(sig - last_sig))) >= self._SCREEN_LIVE_CHANGE)
+            if not moved and now - last_sent < self._SCREEN_LIVE_REFRESH:
+                continue
+            try:
+                await self.session.send_realtime_input(
+                    video=types.Blob(data=jpeg, mime_type="image/jpeg"))
+                last_sig, last_sent, errors = sig, now, 0
+            except Exception as e:
+                errors += 1
+                print(f"[ScreenLive] ⚠️ send: {e}")
+                if errors >= 5:
+                    self._screen_live_until = 0.0
+                    self.ui.write_log(f"ERR: Visão ao vivo parada — envio falhou: {e}")
 
     async def _flush_pending_vision(self) -> bool:
         """Send a captured frame immediately after its tool response.
@@ -2758,6 +2899,8 @@ class JarvisLive:
                     tg.create_task(self._run_background_monitor())
                     tg.create_task(self._run_proactive_mode())
                     tg.create_task(self._run_sleep_watch())
+                    if self._engine is None:
+                        tg.create_task(self._run_screen_live())
                     if self._dashboard:
                         tg.create_task(self._relay_phone_audio())
                     self._start_background_features()

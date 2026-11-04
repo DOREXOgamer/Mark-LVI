@@ -51,7 +51,10 @@ PRESETS: dict[str, str] = {
     "llama.cpp server":     "http://127.0.0.1:8080/v1",
     "vLLM":                 "http://127.0.0.1:8000/v1",
     "Jan":                  "http://127.0.0.1:1337/v1",
-    "OpenAI":               "https://api.openai.com/v1",
+    # Its bundled llama.cpp server (lu-llama-server.exe). It asks for the API
+    # key shown in the app's own settings; /v1/models answers without one.
+    "Locally Uncensored":   "http://127.0.0.1:8127/v1",
+    "OpenAI":              "https://api.openai.com/v1",
     "Groq":                 "https://api.groq.com/openai/v1",
     "DeepSeek":             "https://api.deepseek.com/v1",
     "Mistral":              "https://api.mistral.ai/v1",
@@ -115,6 +118,9 @@ CATALOG = (
     {"id": "jan",        "label": "Jan",
      "note": "on this computer · free", "local": True,
      "values": {"base_url": PRESETS["Jan"], **_LOCAL_BUDGET}},
+    {"id": "locallyuncensored", "label": "Locally Uncensored",
+     "note": "on this computer · free · needs its API key", "local": True,
+     "values": {"base_url": PRESETS["Locally Uncensored"], **_LOCAL_BUDGET}},
     {"id": "groq",       "label": "Groq",
      "note": "cloud · very fast · free tier", "local": False,
      "values": {"base_url": PRESETS["Groq"]}},

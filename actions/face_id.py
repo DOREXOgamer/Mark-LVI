@@ -27,8 +27,6 @@ THE CAMERA MAY ALREADY BE OPEN
 
 from __future__ import annotations
 
-import json
-import sys
 import threading
 import time
 import urllib.request
@@ -37,15 +35,10 @@ from pathlib import Path
 import numpy as np
 
 from core import outcome
+from core.storage import base_dir, read_json, write_json
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-BASE_DIR   = _base_dir()
+BASE_DIR   = base_dir()
 MODELS_DIR = BASE_DIR / "models"
 FACES_FILE = BASE_DIR / "memory" / "faces.json"
 
@@ -157,18 +150,11 @@ def _embedding(frame, face, rec) -> np.ndarray:
 # ─────────────────────────────────────────────────────────────────────────────
 
 def _load() -> dict:
-    try:
-        data = json.loads(FACES_FILE.read_text(encoding="utf-8"))
-        return data if isinstance(data, dict) else {}
-    except Exception:
-        return {}
+    return read_json(FACES_FILE, {})
 
 
 def _save(data: dict) -> None:
-    FACES_FILE.parent.mkdir(parents=True, exist_ok=True)
-    tmp = FACES_FILE.with_suffix(".tmp")
-    tmp.write_text(json.dumps(data), encoding="utf-8")
-    tmp.replace(FACES_FILE)
+    write_json(FACES_FILE, data, indent=None)
 
 
 def _best_match(emb: np.ndarray, people: dict) -> tuple[str, float]:

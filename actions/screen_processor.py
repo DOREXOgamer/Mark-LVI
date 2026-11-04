@@ -103,6 +103,33 @@ def _capture_screen() -> tuple[bytes, str]:
     return _compress(png, "PNG")
 
 
+_LIVE_MAX_W = 1024     # live frames: smaller than a one-off capture, sent every second
+_LIVE_JPEG_Q = 70
+_SIG_W, _SIG_H = 48, 27   # thumbnail used only to tell whether the screen changed
+
+
+def capture_screen_live() -> tuple[bytes, np.ndarray]:
+    """One frame for the live screen stream: (jpeg bytes, change signature).
+
+    The signature is a tiny grayscale thumbnail; comparing two of them says
+    whether anything on screen moved, so identical frames need not be sent.
+    Uses mss + PIL only, like _capture_screen."""
+    if not _MSS:
+        raise RuntimeError("mss is not installed. Run: pip install mss")
+    if not _PIL:
+        raise RuntimeError("Pillow is not installed. Run: pip install pillow")
+    with mss.mss() as sct:
+        monitors = sct.monitors
+        shot = sct.grab(monitors[1] if len(monitors) > 1 else monitors[0])
+    img = PIL.Image.frombytes("RGB", shot.size, shot.rgb)
+    sig = np.asarray(img.convert("L").resize((_SIG_W, _SIG_H), PIL.Image.BILINEAR),
+                     dtype=np.int16)
+    img.thumbnail((_LIVE_MAX_W, _LIVE_MAX_W), PIL.Image.BILINEAR)
+    buf = io.BytesIO()
+    img.save(buf, format="JPEG", quality=_LIVE_JPEG_Q)
+    return buf.getvalue(), sig
+
+
 def _cv2_backend() -> int:
     """Return the best OpenCV camera backend for the current OS."""
     if not _CV2:

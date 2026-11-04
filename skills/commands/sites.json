@@ -1,0 +1,5222 @@
+[
+ {
+  "id": "site.youtube",
+  "name": "YouTube",
+  "category": "site",
+  "description": "Abre https://www.youtube.com.",
+  "triggers": [
+   "abra o site youtube",
+   "abrir youtube",
+   "entrar no youtube",
+   "ir para o youtube"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.youtube.com"
+   }
+  ]
+ },
+ {
+  "id": "site.gmail",
+  "name": "Gmail",
+  "category": "site",
+  "description": "Abre https://mail.google.com.",
+  "triggers": [
+   "abra o site gmail",
+   "abrir gmail",
+   "entrar no gmail",
+   "ir para o gmail"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://mail.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google",
+  "name": "Google",
+  "category": "site",
+  "description": "Abre https://www.google.com.",
+  "triggers": [
+   "abra o site google",
+   "abrir google",
+   "entrar no google",
+   "ir para o google"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_drive",
+  "name": "Google Drive",
+  "category": "site",
+  "description": "Abre https://drive.google.com.",
+  "triggers": [
+   "abra o site google drive",
+   "abrir google drive",
+   "entrar no google drive",
+   "ir para o google drive"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://drive.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_docs",
+  "name": "Google Docs",
+  "category": "site",
+  "description": "Abre https://docs.google.com.",
+  "triggers": [
+   "abra o site google docs",
+   "abrir google docs",
+   "entrar no google docs",
+   "ir para o google docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://docs.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_planilhas",
+  "name": "Google Planilhas",
+  "category": "site",
+  "description": "Abre https://sheets.google.com.",
+  "triggers": [
+   "abra o site google planilhas",
+   "abrir google planilhas",
+   "entrar no google planilhas",
+   "ir para o google planilhas"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://sheets.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_slides",
+  "name": "Google Slides",
+  "category": "site",
+  "description": "Abre https://slides.google.com.",
+  "triggers": [
+   "abra o site google slides",
+   "abrir google slides",
+   "entrar no google slides",
+   "ir para o google slides"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://slides.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_agenda",
+  "name": "Google Agenda",
+  "category": "site",
+  "description": "Abre https://calendar.google.com.",
+  "triggers": [
+   "abra o site google agenda",
+   "abrir google agenda",
+   "entrar no google agenda",
+   "ir para o google agenda"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://calendar.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_maps",
+  "name": "Google Maps",
+  "category": "site",
+  "description": "Abre https://maps.google.com.",
+  "triggers": [
+   "abra o site google maps",
+   "abrir google maps",
+   "entrar no google maps",
+   "ir para o google maps"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://maps.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_fotos",
+  "name": "Google Fotos",
+  "category": "site",
+  "description": "Abre https://photos.google.com.",
+  "triggers": [
+   "abra o site google fotos",
+   "abrir google fotos",
+   "entrar no google fotos",
+   "ir para o google fotos"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://photos.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_tradutor",
+  "name": "Google Tradutor",
+  "category": "site",
+  "description": "Abre https://translate.google.com.",
+  "triggers": [
+   "abra o site google tradutor",
+   "abrir google tradutor",
+   "entrar no google tradutor",
+   "ir para o google tradutor"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://translate.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_keep",
+  "name": "Google Keep",
+  "category": "site",
+  "description": "Abre https://keep.google.com.",
+  "triggers": [
+   "abra o site google keep",
+   "abrir google keep",
+   "entrar no google keep",
+   "ir para o google keep"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://keep.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_meet",
+  "name": "Google Meet",
+  "category": "site",
+  "description": "Abre https://meet.google.com.",
+  "triggers": [
+   "abra o site google meet",
+   "abrir google meet",
+   "entrar no google meet",
+   "ir para o google meet"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://meet.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_noticias",
+  "name": "Google Notícias",
+  "category": "site",
+  "description": "Abre https://news.google.com.",
+  "triggers": [
+   "abra o site google notícias",
+   "abrir google notícias",
+   "entrar no google notícias",
+   "ir para o google notícias"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://news.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_earth",
+  "name": "Google Earth",
+  "category": "site",
+  "description": "Abre https://earth.google.com/web.",
+  "triggers": [
+   "abra o site google earth",
+   "abrir google earth",
+   "entrar no google earth",
+   "ir para o google earth"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://earth.google.com/web"
+   }
+  ]
+ },
+ {
+  "id": "site.google_classroom",
+  "name": "Google Classroom",
+  "category": "site",
+  "description": "Abre https://classroom.google.com.",
+  "triggers": [
+   "abra o site google classroom",
+   "abrir google classroom",
+   "entrar no google classroom",
+   "ir para o google classroom"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://classroom.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_forms",
+  "name": "Google Forms",
+  "category": "site",
+  "description": "Abre https://forms.google.com.",
+  "triggers": [
+   "abra o site google forms",
+   "abrir google forms",
+   "entrar no google forms",
+   "ir para o google forms"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://forms.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_analytics",
+  "name": "Google Analytics",
+  "category": "site",
+  "description": "Abre https://analytics.google.com.",
+  "triggers": [
+   "abra o site google analytics",
+   "abrir google analytics",
+   "entrar no google analytics",
+   "ir para o google analytics"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://analytics.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_play",
+  "name": "Google Play",
+  "category": "site",
+  "description": "Abre https://play.google.com.",
+  "triggers": [
+   "abra o site google play",
+   "abrir google play",
+   "entrar no google play",
+   "ir para o google play"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://play.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_scholar",
+  "name": "Google Scholar",
+  "category": "site",
+  "description": "Abre https://scholar.google.com.",
+  "triggers": [
+   "abra o site google scholar",
+   "abrir google scholar",
+   "entrar no google scholar",
+   "ir para o google scholar"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://scholar.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.outlook_web",
+  "name": "Outlook Web",
+  "category": "site",
+  "description": "Abre https://outlook.live.com.",
+  "triggers": [
+   "abra o site outlook web",
+   "abrir outlook web",
+   "entrar no outlook web",
+   "ir para o outlook web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://outlook.live.com"
+   }
+  ]
+ },
+ {
+  "id": "site.onedrive_web",
+  "name": "OneDrive Web",
+  "category": "site",
+  "description": "Abre https://onedrive.live.com.",
+  "triggers": [
+   "abra o site onedrive web",
+   "abrir onedrive web",
+   "entrar no onedrive web",
+   "ir para o onedrive web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://onedrive.live.com"
+   }
+  ]
+ },
+ {
+  "id": "site.office_online",
+  "name": "Office Online",
+  "category": "site",
+  "description": "Abre https://www.office.com.",
+  "triggers": [
+   "abra o site office online",
+   "abrir office online",
+   "entrar no office online",
+   "ir para o office online"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.office.com"
+   }
+  ]
+ },
+ {
+  "id": "site.microsoft_365",
+  "name": "Microsoft 365",
+  "category": "site",
+  "description": "Abre https://www.microsoft365.com.",
+  "triggers": [
+   "abra o site microsoft 365",
+   "abrir microsoft 365",
+   "entrar no microsoft 365",
+   "ir para o microsoft 365"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.microsoft365.com"
+   }
+  ]
+ },
+ {
+  "id": "site.bing",
+  "name": "Bing",
+  "category": "site",
+  "description": "Abre https://www.bing.com.",
+  "triggers": [
+   "abra o site bing",
+   "abrir bing",
+   "entrar no bing",
+   "ir para o bing"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.bing.com"
+   }
+  ]
+ },
+ {
+  "id": "site.facebook",
+  "name": "Facebook",
+  "category": "site",
+  "description": "Abre https://www.facebook.com.",
+  "triggers": [
+   "abra o site facebook",
+   "abrir facebook",
+   "entrar no facebook",
+   "ir para o facebook"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.facebook.com"
+   }
+  ]
+ },
+ {
+  "id": "site.instagram",
+  "name": "Instagram",
+  "category": "site",
+  "description": "Abre https://www.instagram.com.",
+  "triggers": [
+   "abra o site instagram",
+   "abrir instagram",
+   "entrar no instagram",
+   "ir para o instagram"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.instagram.com"
+   }
+  ]
+ },
+ {
+  "id": "site.x_twitter",
+  "name": "X Twitter",
+  "category": "site",
+  "description": "Abre https://x.com.",
+  "triggers": [
+   "abra o site x twitter",
+   "abrir x twitter",
+   "entrar no x twitter",
+   "ir para o x twitter"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://x.com"
+   }
+  ]
+ },
+ {
+  "id": "site.tiktok",
+  "name": "TikTok",
+  "category": "site",
+  "description": "Abre https://www.tiktok.com.",
+  "triggers": [
+   "abra o site tiktok",
+   "abrir tiktok",
+   "entrar no tiktok",
+   "ir para o tiktok"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.tiktok.com"
+   }
+  ]
+ },
+ {
+  "id": "site.linkedin",
+  "name": "LinkedIn",
+  "category": "site",
+  "description": "Abre https://www.linkedin.com.",
+  "triggers": [
+   "abra o site linkedin",
+   "abrir linkedin",
+   "entrar no linkedin",
+   "ir para o linkedin"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.linkedin.com"
+   }
+  ]
+ },
+ {
+  "id": "site.reddit",
+  "name": "Reddit",
+  "category": "site",
+  "description": "Abre https://www.reddit.com.",
+  "triggers": [
+   "abra o site reddit",
+   "abrir reddit",
+   "entrar no reddit",
+   "ir para o reddit"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.reddit.com"
+   }
+  ]
+ },
+ {
+  "id": "site.pinterest",
+  "name": "Pinterest",
+  "category": "site",
+  "description": "Abre https://www.pinterest.com.",
+  "triggers": [
+   "abra o site pinterest",
+   "abrir pinterest",
+   "entrar no pinterest",
+   "ir para o pinterest"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.pinterest.com"
+   }
+  ]
+ },
+ {
+  "id": "site.tumblr",
+  "name": "Tumblr",
+  "category": "site",
+  "description": "Abre https://www.tumblr.com.",
+  "triggers": [
+   "abra o site tumblr",
+   "abrir tumblr",
+   "entrar no tumblr",
+   "ir para o tumblr"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.tumblr.com"
+   }
+  ]
+ },
+ {
+  "id": "site.threads",
+  "name": "Threads",
+  "category": "site",
+  "description": "Abre https://www.threads.net.",
+  "triggers": [
+   "abra o site threads",
+   "abrir threads",
+   "entrar no threads",
+   "ir para o threads"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.threads.net"
+   }
+  ]
+ },
+ {
+  "id": "site.bluesky",
+  "name": "Bluesky",
+  "category": "site",
+  "description": "Abre https://bsky.app.",
+  "triggers": [
+   "abra o site bluesky",
+   "abrir bluesky",
+   "entrar no bluesky",
+   "ir para o bluesky"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://bsky.app"
+   }
+  ]
+ },
+ {
+  "id": "site.whatsapp_web",
+  "name": "WhatsApp Web",
+  "category": "site",
+  "description": "Abre https://web.whatsapp.com.",
+  "triggers": [
+   "abra o site whatsapp web",
+   "abrir whatsapp web",
+   "entrar no whatsapp web",
+   "ir para o whatsapp web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://web.whatsapp.com"
+   }
+  ]
+ },
+ {
+  "id": "site.telegram_web",
+  "name": "Telegram Web",
+  "category": "site",
+  "description": "Abre https://web.telegram.org.",
+  "triggers": [
+   "abra o site telegram web",
+   "abrir telegram web",
+   "entrar no telegram web",
+   "ir para o telegram web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://web.telegram.org"
+   }
+  ]
+ },
+ {
+  "id": "site.discord_web",
+  "name": "Discord Web",
+  "category": "site",
+  "description": "Abre https://discord.com/app.",
+  "triggers": [
+   "abra o site discord web",
+   "abrir discord web",
+   "entrar no discord web",
+   "ir para o discord web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://discord.com/app"
+   }
+  ]
+ },
+ {
+  "id": "site.messenger_web",
+  "name": "Messenger Web",
+  "category": "site",
+  "description": "Abre https://www.messenger.com.",
+  "triggers": [
+   "abra o site messenger web",
+   "abrir messenger web",
+   "entrar no messenger web",
+   "ir para o messenger web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.messenger.com"
+   }
+  ]
+ },
+ {
+  "id": "site.snapchat_web",
+  "name": "Snapchat Web",
+  "category": "site",
+  "description": "Abre https://web.snapchat.com.",
+  "triggers": [
+   "abra o site snapchat web",
+   "abrir snapchat web",
+   "entrar no snapchat web",
+   "ir para o snapchat web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://web.snapchat.com"
+   }
+  ]
+ },
+ {
+  "id": "site.netflix",
+  "name": "Netflix",
+  "category": "site",
+  "description": "Abre https://www.netflix.com.",
+  "triggers": [
+   "abra o site netflix",
+   "abrir netflix",
+   "entrar no netflix",
+   "ir para o netflix"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.netflix.com"
+   }
+  ]
+ },
+ {
+  "id": "site.prime_video",
+  "name": "Prime Video",
+  "category": "site",
+  "description": "Abre https://www.primevideo.com.",
+  "triggers": [
+   "abra o site prime video",
+   "abrir prime video",
+   "entrar no prime video",
+   "ir para o prime video"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.primevideo.com"
+   }
+  ]
+ },
+ {
+  "id": "site.disney_plus",
+  "name": "Disney Plus",
+  "category": "site",
+  "description": "Abre https://www.disneyplus.com.",
+  "triggers": [
+   "abra o site disney plus",
+   "abrir disney plus",
+   "entrar no disney plus",
+   "ir para o disney plus"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.disneyplus.com"
+   }
+  ]
+ },
+ {
+  "id": "site.max",
+  "name": "Max",
+  "category": "site",
+  "description": "Abre https://www.max.com.",
+  "triggers": [
+   "abra o site max",
+   "abrir max",
+   "entrar no max",
+   "ir para o max"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.max.com"
+   }
+  ]
+ },
+ {
+  "id": "site.globoplay",
+  "name": "Globoplay",
+  "category": "site",
+  "description": "Abre https://globoplay.globo.com.",
+  "triggers": [
+   "abra o site globoplay",
+   "abrir globoplay",
+   "entrar no globoplay",
+   "ir para o globoplay"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://globoplay.globo.com"
+   }
+  ]
+ },
+ {
+  "id": "site.crunchyroll",
+  "name": "Crunchyroll",
+  "category": "site",
+  "description": "Abre https://www.crunchyroll.com.",
+  "triggers": [
+   "abra o site crunchyroll",
+   "abrir crunchyroll",
+   "entrar no crunchyroll",
+   "ir para o crunchyroll"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.crunchyroll.com"
+   }
+  ]
+ },
+ {
+  "id": "site.twitch",
+  "name": "Twitch",
+  "category": "site",
+  "description": "Abre https://www.twitch.tv.",
+  "triggers": [
+   "abra o site twitch",
+   "abrir twitch",
+   "entrar no twitch",
+   "ir para o twitch"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.twitch.tv"
+   }
+  ]
+ },
+ {
+  "id": "site.kick",
+  "name": "Kick",
+  "category": "site",
+  "description": "Abre https://kick.com.",
+  "triggers": [
+   "abra o site kick",
+   "abrir kick",
+   "entrar no kick",
+   "ir para o kick"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://kick.com"
+   }
+  ]
+ },
+ {
+  "id": "site.spotify_web",
+  "name": "Spotify Web",
+  "category": "site",
+  "description": "Abre https://open.spotify.com.",
+  "triggers": [
+   "abra o site spotify web",
+   "abrir spotify web",
+   "entrar no spotify web",
+   "ir para o spotify web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://open.spotify.com"
+   }
+  ]
+ },
+ {
+  "id": "site.deezer_web",
+  "name": "Deezer Web",
+  "category": "site",
+  "description": "Abre https://www.deezer.com.",
+  "triggers": [
+   "abra o site deezer web",
+   "abrir deezer web",
+   "entrar no deezer web",
+   "ir para o deezer web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.deezer.com"
+   }
+  ]
+ },
+ {
+  "id": "site.youtube_music",
+  "name": "YouTube Music",
+  "category": "site",
+  "description": "Abre https://music.youtube.com.",
+  "triggers": [
+   "abra o site youtube music",
+   "abrir youtube music",
+   "entrar no youtube music",
+   "ir para o youtube music"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://music.youtube.com"
+   }
+  ]
+ },
+ {
+  "id": "site.soundcloud",
+  "name": "SoundCloud",
+  "category": "site",
+  "description": "Abre https://soundcloud.com.",
+  "triggers": [
+   "abra o site soundcloud",
+   "abrir soundcloud",
+   "entrar no soundcloud",
+   "ir para o soundcloud"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://soundcloud.com"
+   }
+  ]
+ },
+ {
+  "id": "site.apple_music_web",
+  "name": "Apple Music Web",
+  "category": "site",
+  "description": "Abre https://music.apple.com.",
+  "triggers": [
+   "abra o site apple music web",
+   "abrir apple music web",
+   "entrar no apple music web",
+   "ir para o apple music web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://music.apple.com"
+   }
+  ]
+ },
+ {
+  "id": "site.letterboxd",
+  "name": "Letterboxd",
+  "category": "site",
+  "description": "Abre https://letterboxd.com.",
+  "triggers": [
+   "abra o site letterboxd",
+   "abrir letterboxd",
+   "entrar no letterboxd",
+   "ir para o letterboxd"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://letterboxd.com"
+   }
+  ]
+ },
+ {
+  "id": "site.imdb",
+  "name": "IMDb",
+  "category": "site",
+  "description": "Abre https://www.imdb.com.",
+  "triggers": [
+   "abra o site imdb",
+   "abrir imdb",
+   "entrar no imdb",
+   "ir para o imdb"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.imdb.com"
+   }
+  ]
+ },
+ {
+  "id": "site.rotten_tomatoes",
+  "name": "Rotten Tomatoes",
+  "category": "site",
+  "description": "Abre https://www.rottentomatoes.com.",
+  "triggers": [
+   "abra o site rotten tomatoes",
+   "abrir rotten tomatoes",
+   "entrar no rotten tomatoes",
+   "ir para o rotten tomatoes"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.rottentomatoes.com"
+   }
+  ]
+ },
+ {
+  "id": "site.justwatch",
+  "name": "JustWatch",
+  "category": "site",
+  "description": "Abre https://www.justwatch.com/br.",
+  "triggers": [
+   "abra o site justwatch",
+   "abrir justwatch",
+   "entrar no justwatch",
+   "ir para o justwatch"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.justwatch.com/br"
+   }
+  ]
+ },
+ {
+  "id": "site.filmow",
+  "name": "Filmow",
+  "category": "site",
+  "description": "Abre https://filmow.com.",
+  "triggers": [
+   "abra o site filmow",
+   "abrir filmow",
+   "entrar no filmow",
+   "ir para o filmow"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://filmow.com"
+   }
+  ]
+ },
+ {
+  "id": "site.myanimelist",
+  "name": "MyAnimeList",
+  "category": "site",
+  "description": "Abre https://myanimelist.net.",
+  "triggers": [
+   "abra o site myanimelist",
+   "abrir myanimelist",
+   "entrar no myanimelist",
+   "ir para o myanimelist"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://myanimelist.net"
+   }
+  ]
+ },
+ {
+  "id": "site.goodreads",
+  "name": "Goodreads",
+  "category": "site",
+  "description": "Abre https://www.goodreads.com.",
+  "triggers": [
+   "abra o site goodreads",
+   "abrir goodreads",
+   "entrar no goodreads",
+   "ir para o goodreads"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.goodreads.com"
+   }
+  ]
+ },
+ {
+  "id": "site.g1",
+  "name": "G1",
+  "category": "site",
+  "description": "Abre https://g1.globo.com.",
+  "triggers": [
+   "abra o site g1",
+   "abrir g1",
+   "entrar no g1",
+   "ir para o g1"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://g1.globo.com"
+   }
+  ]
+ },
+ {
+  "id": "site.uol",
+  "name": "UOL",
+  "category": "site",
+  "description": "Abre https://www.uol.com.br.",
+  "triggers": [
+   "abra o site uol",
+   "abrir uol",
+   "entrar no uol",
+   "ir para o uol"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.uol.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.folha_de_s_paulo",
+  "name": "Folha de S.Paulo",
+  "category": "site",
+  "description": "Abre https://www.folha.uol.com.br.",
+  "triggers": [
+   "abra o site folha de s.paulo",
+   "abrir folha de s.paulo",
+   "entrar no folha de s.paulo",
+   "ir para o folha de s.paulo"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.folha.uol.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.estadao",
+  "name": "Estadão",
+  "category": "site",
+  "description": "Abre https://www.estadao.com.br.",
+  "triggers": [
+   "abra o site estadão",
+   "abrir estadão",
+   "entrar no estadão",
+   "ir para o estadão"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.estadao.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.cnn_brasil",
+  "name": "CNN Brasil",
+  "category": "site",
+  "description": "Abre https://www.cnnbrasil.com.br.",
+  "triggers": [
+   "abra o site cnn brasil",
+   "abrir cnn brasil",
+   "entrar no cnn brasil",
+   "ir para o cnn brasil"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.cnnbrasil.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.bbc_brasil",
+  "name": "BBC Brasil",
+  "category": "site",
+  "description": "Abre https://www.bbc.com/portuguese.",
+  "triggers": [
+   "abra o site bbc brasil",
+   "abrir bbc brasil",
+   "entrar no bbc brasil",
+   "ir para o bbc brasil"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.bbc.com/portuguese"
+   }
+  ]
+ },
+ {
+  "id": "site.o_globo",
+  "name": "O Globo",
+  "category": "site",
+  "description": "Abre https://oglobo.globo.com.",
+  "triggers": [
+   "abra o site o globo",
+   "abrir o globo",
+   "entrar no o globo",
+   "ir para o o globo"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://oglobo.globo.com"
+   }
+  ]
+ },
+ {
+  "id": "site.terra",
+  "name": "Terra",
+  "category": "site",
+  "description": "Abre https://www.terra.com.br.",
+  "triggers": [
+   "abra o site terra",
+   "abrir terra",
+   "entrar no terra",
+   "ir para o terra"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.terra.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.r7",
+  "name": "R7",
+  "category": "site",
+  "description": "Abre https://www.r7.com.",
+  "triggers": [
+   "abra o site r7",
+   "abrir r7",
+   "entrar no r7",
+   "ir para o r7"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.r7.com"
+   }
+  ]
+ },
+ {
+  "id": "site.metropoles",
+  "name": "Metrópoles",
+  "category": "site",
+  "description": "Abre https://www.metropoles.com.",
+  "triggers": [
+   "abra o site metrópoles",
+   "abrir metrópoles",
+   "entrar no metrópoles",
+   "ir para o metrópoles"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.metropoles.com"
+   }
+  ]
+ },
+ {
+  "id": "site.ge_globo",
+  "name": "ge Globo",
+  "category": "site",
+  "description": "Abre https://ge.globo.com.",
+  "triggers": [
+   "abra o site ge globo",
+   "abrir ge globo",
+   "entrar no ge globo",
+   "ir para o ge globo"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://ge.globo.com"
+   }
+  ]
+ },
+ {
+  "id": "site.espn_brasil",
+  "name": "ESPN Brasil",
+  "category": "site",
+  "description": "Abre https://www.espn.com.br.",
+  "triggers": [
+   "abra o site espn brasil",
+   "abrir espn brasil",
+   "entrar no espn brasil",
+   "ir para o espn brasil"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.espn.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.lance",
+  "name": "Lance",
+  "category": "site",
+  "description": "Abre https://www.lance.com.br.",
+  "triggers": [
+   "abra o site lance",
+   "abrir lance",
+   "entrar no lance",
+   "ir para o lance"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.lance.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.placar",
+  "name": "Placar",
+  "category": "site",
+  "description": "Abre https://placar.com.br.",
+  "triggers": [
+   "abra o site placar",
+   "abrir placar",
+   "entrar no placar",
+   "ir para o placar"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://placar.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.sofascore",
+  "name": "Sofascore",
+  "category": "site",
+  "description": "Abre https://www.sofascore.com.",
+  "triggers": [
+   "abra o site sofascore",
+   "abrir sofascore",
+   "entrar no sofascore",
+   "ir para o sofascore"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.sofascore.com"
+   }
+  ]
+ },
+ {
+  "id": "site.valor_economico",
+  "name": "Valor Econômico",
+  "category": "site",
+  "description": "Abre https://valor.globo.com.",
+  "triggers": [
+   "abra o site valor econômico",
+   "abrir valor econômico",
+   "entrar no valor econômico",
+   "ir para o valor econômico"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://valor.globo.com"
+   }
+  ]
+ },
+ {
+  "id": "site.infomoney",
+  "name": "InfoMoney",
+  "category": "site",
+  "description": "Abre https://www.infomoney.com.br.",
+  "triggers": [
+   "abra o site infomoney",
+   "abrir infomoney",
+   "entrar no infomoney",
+   "ir para o infomoney"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.infomoney.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.exame",
+  "name": "Exame",
+  "category": "site",
+  "description": "Abre https://exame.com.",
+  "triggers": [
+   "abra o site exame",
+   "abrir exame",
+   "entrar no exame",
+   "ir para o exame"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://exame.com"
+   }
+  ]
+ },
+ {
+  "id": "site.investing",
+  "name": "Investing",
+  "category": "site",
+  "description": "Abre https://br.investing.com.",
+  "triggers": [
+   "abra o site investing",
+   "abrir investing",
+   "entrar no investing",
+   "ir para o investing"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://br.investing.com"
+   }
+  ]
+ },
+ {
+  "id": "site.tradingview",
+  "name": "TradingView",
+  "category": "site",
+  "description": "Abre https://www.tradingview.com.",
+  "triggers": [
+   "abra o site tradingview",
+   "abrir tradingview",
+   "entrar no tradingview",
+   "ir para o tradingview"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.tradingview.com"
+   }
+  ]
+ },
+ {
+  "id": "site.tecmundo",
+  "name": "Tecmundo",
+  "category": "site",
+  "description": "Abre https://www.tecmundo.com.br.",
+  "triggers": [
+   "abra o site tecmundo",
+   "abrir tecmundo",
+   "entrar no tecmundo",
+   "ir para o tecmundo"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.tecmundo.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.olhar_digital",
+  "name": "Olhar Digital",
+  "category": "site",
+  "description": "Abre https://olhardigital.com.br.",
+  "triggers": [
+   "abra o site olhar digital",
+   "abrir olhar digital",
+   "entrar no olhar digital",
+   "ir para o olhar digital"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://olhardigital.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.canaltech",
+  "name": "Canaltech",
+  "category": "site",
+  "description": "Abre https://canaltech.com.br.",
+  "triggers": [
+   "abra o site canaltech",
+   "abrir canaltech",
+   "entrar no canaltech",
+   "ir para o canaltech"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://canaltech.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.tecnoblog",
+  "name": "Tecnoblog",
+  "category": "site",
+  "description": "Abre https://tecnoblog.net.",
+  "triggers": [
+   "abra o site tecnoblog",
+   "abrir tecnoblog",
+   "entrar no tecnoblog",
+   "ir para o tecnoblog"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://tecnoblog.net"
+   }
+  ]
+ },
+ {
+  "id": "site.the_verge",
+  "name": "The Verge",
+  "category": "site",
+  "description": "Abre https://www.theverge.com.",
+  "triggers": [
+   "abra o site the verge",
+   "abrir the verge",
+   "entrar no the verge",
+   "ir para o the verge"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.theverge.com"
+   }
+  ]
+ },
+ {
+  "id": "site.ars_technica",
+  "name": "Ars Technica",
+  "category": "site",
+  "description": "Abre https://arstechnica.com.",
+  "triggers": [
+   "abra o site ars technica",
+   "abrir ars technica",
+   "entrar no ars technica",
+   "ir para o ars technica"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://arstechnica.com"
+   }
+  ]
+ },
+ {
+  "id": "site.hacker_news",
+  "name": "Hacker News",
+  "category": "site",
+  "description": "Abre https://news.ycombinator.com.",
+  "triggers": [
+   "abra o site hacker news",
+   "abrir hacker news",
+   "entrar no hacker news",
+   "ir para o hacker news"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://news.ycombinator.com"
+   }
+  ]
+ },
+ {
+  "id": "site.techcrunch",
+  "name": "TechCrunch",
+  "category": "site",
+  "description": "Abre https://techcrunch.com.",
+  "triggers": [
+   "abra o site techcrunch",
+   "abrir techcrunch",
+   "entrar no techcrunch",
+   "ir para o techcrunch"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://techcrunch.com"
+   }
+  ]
+ },
+ {
+  "id": "site.wired",
+  "name": "Wired",
+  "category": "site",
+  "description": "Abre https://www.wired.com.",
+  "triggers": [
+   "abra o site wired",
+   "abrir wired",
+   "entrar no wired",
+   "ir para o wired"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.wired.com"
+   }
+  ]
+ },
+ {
+  "id": "site.engadget",
+  "name": "Engadget",
+  "category": "site",
+  "description": "Abre https://www.engadget.com.",
+  "triggers": [
+   "abra o site engadget",
+   "abrir engadget",
+   "entrar no engadget",
+   "ir para o engadget"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.engadget.com"
+   }
+  ]
+ },
+ {
+  "id": "site.amazon",
+  "name": "Amazon",
+  "category": "site",
+  "description": "Abre https://www.amazon.com.br.",
+  "triggers": [
+   "abra o site amazon",
+   "abrir amazon",
+   "entrar no amazon",
+   "ir para o amazon"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.amazon.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.mercado_livre",
+  "name": "Mercado Livre",
+  "category": "site",
+  "description": "Abre https://www.mercadolivre.com.br.",
+  "triggers": [
+   "abra o site mercado livre",
+   "abrir mercado livre",
+   "entrar no mercado livre",
+   "ir para o mercado livre"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.mercadolivre.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.shopee",
+  "name": "Shopee",
+  "category": "site",
+  "description": "Abre https://shopee.com.br.",
+  "triggers": [
+   "abra o site shopee",
+   "abrir shopee",
+   "entrar no shopee",
+   "ir para o shopee"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://shopee.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.aliexpress",
+  "name": "AliExpress",
+  "category": "site",
+  "description": "Abre https://pt.aliexpress.com.",
+  "triggers": [
+   "abra o site aliexpress",
+   "abrir aliexpress",
+   "entrar no aliexpress",
+   "ir para o aliexpress"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://pt.aliexpress.com"
+   }
+  ]
+ },
+ {
+  "id": "site.magazine_luiza",
+  "name": "Magazine Luiza",
+  "category": "site",
+  "description": "Abre https://www.magazineluiza.com.br.",
+  "triggers": [
+   "abra o site magazine luiza",
+   "abrir magazine luiza",
+   "entrar no magazine luiza",
+   "ir para o magazine luiza"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.magazineluiza.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.americanas",
+  "name": "Americanas",
+  "category": "site",
+  "description": "Abre https://www.americanas.com.br.",
+  "triggers": [
+   "abra o site americanas",
+   "abrir americanas",
+   "entrar no americanas",
+   "ir para o americanas"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.americanas.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.casas_bahia",
+  "name": "Casas Bahia",
+  "category": "site",
+  "description": "Abre https://www.casasbahia.com.br.",
+  "triggers": [
+   "abra o site casas bahia",
+   "abrir casas bahia",
+   "entrar no casas bahia",
+   "ir para o casas bahia"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.casasbahia.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.kabum",
+  "name": "Kabum",
+  "category": "site",
+  "description": "Abre https://www.kabum.com.br.",
+  "triggers": [
+   "abra o site kabum",
+   "abrir kabum",
+   "entrar no kabum",
+   "ir para o kabum"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.kabum.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.pichau",
+  "name": "Pichau",
+  "category": "site",
+  "description": "Abre https://www.pichau.com.br.",
+  "triggers": [
+   "abra o site pichau",
+   "abrir pichau",
+   "entrar no pichau",
+   "ir para o pichau"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.pichau.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.terabyte",
+  "name": "Terabyte",
+  "category": "site",
+  "description": "Abre https://www.terabyteshop.com.br.",
+  "triggers": [
+   "abra o site terabyte",
+   "abrir terabyte",
+   "entrar no terabyte",
+   "ir para o terabyte"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.terabyteshop.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.olx",
+  "name": "OLX",
+  "category": "site",
+  "description": "Abre https://www.olx.com.br.",
+  "triggers": [
+   "abra o site olx",
+   "abrir olx",
+   "entrar no olx",
+   "ir para o olx"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.olx.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.enjoei",
+  "name": "Enjoei",
+  "category": "site",
+  "description": "Abre https://www.enjoei.com.br.",
+  "triggers": [
+   "abra o site enjoei",
+   "abrir enjoei",
+   "entrar no enjoei",
+   "ir para o enjoei"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.enjoei.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.shein",
+  "name": "Shein",
+  "category": "site",
+  "description": "Abre https://br.shein.com.",
+  "triggers": [
+   "abra o site shein",
+   "abrir shein",
+   "entrar no shein",
+   "ir para o shein"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://br.shein.com"
+   }
+  ]
+ },
+ {
+  "id": "site.netshoes",
+  "name": "Netshoes",
+  "category": "site",
+  "description": "Abre https://www.netshoes.com.br.",
+  "triggers": [
+   "abra o site netshoes",
+   "abrir netshoes",
+   "entrar no netshoes",
+   "ir para o netshoes"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.netshoes.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.zoom_comparador",
+  "name": "Zoom Comparador",
+  "category": "site",
+  "description": "Abre https://www.zoom.com.br.",
+  "triggers": [
+   "abra o site zoom comparador",
+   "abrir zoom comparador",
+   "entrar no zoom comparador",
+   "ir para o zoom comparador"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.zoom.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.buscape",
+  "name": "Buscapé",
+  "category": "site",
+  "description": "Abre https://www.buscape.com.br.",
+  "triggers": [
+   "abra o site buscapé",
+   "abrir buscapé",
+   "entrar no buscapé",
+   "ir para o buscapé"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.buscape.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.pelando",
+  "name": "Pelando",
+  "category": "site",
+  "description": "Abre https://www.pelando.com.br.",
+  "triggers": [
+   "abra o site pelando",
+   "abrir pelando",
+   "entrar no pelando",
+   "ir para o pelando"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.pelando.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.ifood",
+  "name": "iFood",
+  "category": "site",
+  "description": "Abre https://www.ifood.com.br.",
+  "triggers": [
+   "abra o site ifood",
+   "abrir ifood",
+   "entrar no ifood",
+   "ir para o ifood"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.ifood.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.rappi",
+  "name": "Rappi",
+  "category": "site",
+  "description": "Abre https://www.rappi.com.br.",
+  "triggers": [
+   "abra o site rappi",
+   "abrir rappi",
+   "entrar no rappi",
+   "ir para o rappi"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.rappi.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.uber",
+  "name": "Uber",
+  "category": "site",
+  "description": "Abre https://m.uber.com.",
+  "triggers": [
+   "abra o site uber",
+   "abrir uber",
+   "entrar no uber",
+   "ir para o uber"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://m.uber.com"
+   }
+  ]
+ },
+ {
+  "id": "site.99",
+  "name": "99",
+  "category": "site",
+  "description": "Abre https://99app.com.",
+  "triggers": [
+   "abra o site 99",
+   "abrir 99",
+   "entrar no 99",
+   "ir para o 99"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://99app.com"
+   }
+  ]
+ },
+ {
+  "id": "site.booking",
+  "name": "Booking",
+  "category": "site",
+  "description": "Abre https://www.booking.com.",
+  "triggers": [
+   "abra o site booking",
+   "abrir booking",
+   "entrar no booking",
+   "ir para o booking"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.booking.com"
+   }
+  ]
+ },
+ {
+  "id": "site.airbnb",
+  "name": "Airbnb",
+  "category": "site",
+  "description": "Abre https://www.airbnb.com.br.",
+  "triggers": [
+   "abra o site airbnb",
+   "abrir airbnb",
+   "entrar no airbnb",
+   "ir para o airbnb"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.airbnb.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.decolar",
+  "name": "Decolar",
+  "category": "site",
+  "description": "Abre https://www.decolar.com.",
+  "triggers": [
+   "abra o site decolar",
+   "abrir decolar",
+   "entrar no decolar",
+   "ir para o decolar"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.decolar.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_voos",
+  "name": "Google Voos",
+  "category": "site",
+  "description": "Abre https://www.google.com/travel/flights.",
+  "triggers": [
+   "abra o site google voos",
+   "abrir google voos",
+   "entrar no google voos",
+   "ir para o google voos"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.google.com/travel/flights"
+   }
+  ]
+ },
+ {
+  "id": "site.skyscanner",
+  "name": "Skyscanner",
+  "category": "site",
+  "description": "Abre https://www.skyscanner.com.br.",
+  "triggers": [
+   "abra o site skyscanner",
+   "abrir skyscanner",
+   "entrar no skyscanner",
+   "ir para o skyscanner"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.skyscanner.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.latam",
+  "name": "LATAM",
+  "category": "site",
+  "description": "Abre https://www.latamairlines.com/br/pt.",
+  "triggers": [
+   "abra o site latam",
+   "abrir latam",
+   "entrar no latam",
+   "ir para o latam"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.latamairlines.com/br/pt"
+   }
+  ]
+ },
+ {
+  "id": "site.gol",
+  "name": "GOL",
+  "category": "site",
+  "description": "Abre https://www.voegol.com.br.",
+  "triggers": [
+   "abra o site gol",
+   "abrir gol",
+   "entrar no gol",
+   "ir para o gol"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.voegol.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.azul",
+  "name": "Azul",
+  "category": "site",
+  "description": "Abre https://www.voeazul.com.br.",
+  "triggers": [
+   "abra o site azul",
+   "abrir azul",
+   "entrar no azul",
+   "ir para o azul"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.voeazul.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.trivago",
+  "name": "Trivago",
+  "category": "site",
+  "description": "Abre https://www.trivago.com.br.",
+  "triggers": [
+   "abra o site trivago",
+   "abrir trivago",
+   "entrar no trivago",
+   "ir para o trivago"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.trivago.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.github",
+  "name": "GitHub",
+  "category": "site",
+  "description": "Abre https://github.com.",
+  "triggers": [
+   "abra o site github",
+   "abrir github",
+   "entrar no github",
+   "ir para o github"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://github.com"
+   }
+  ]
+ },
+ {
+  "id": "site.gitlab",
+  "name": "GitLab",
+  "category": "site",
+  "description": "Abre https://gitlab.com.",
+  "triggers": [
+   "abra o site gitlab",
+   "abrir gitlab",
+   "entrar no gitlab",
+   "ir para o gitlab"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://gitlab.com"
+   }
+  ]
+ },
+ {
+  "id": "site.stack_overflow",
+  "name": "Stack Overflow",
+  "category": "site",
+  "description": "Abre https://stackoverflow.com.",
+  "triggers": [
+   "abra o site stack overflow",
+   "abrir stack overflow",
+   "entrar no stack overflow",
+   "ir para o stack overflow"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://stackoverflow.com"
+   }
+  ]
+ },
+ {
+  "id": "site.mdn",
+  "name": "MDN",
+  "category": "site",
+  "description": "Abre https://developer.mozilla.org.",
+  "triggers": [
+   "abra o site mdn",
+   "abrir mdn",
+   "entrar no mdn",
+   "ir para o mdn"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://developer.mozilla.org"
+   }
+  ]
+ },
+ {
+  "id": "site.w3schools",
+  "name": "W3Schools",
+  "category": "site",
+  "description": "Abre https://www.w3schools.com.",
+  "triggers": [
+   "abra o site w3schools",
+   "abrir w3schools",
+   "entrar no w3schools",
+   "ir para o w3schools"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.w3schools.com"
+   }
+  ]
+ },
+ {
+  "id": "site.python_docs",
+  "name": "Python Docs",
+  "category": "site",
+  "description": "Abre https://docs.python.org/3.",
+  "triggers": [
+   "abra o site python docs",
+   "abrir python docs",
+   "entrar no python docs",
+   "ir para o python docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://docs.python.org/3"
+   }
+  ]
+ },
+ {
+  "id": "site.pypi",
+  "name": "PyPI",
+  "category": "site",
+  "description": "Abre https://pypi.org.",
+  "triggers": [
+   "abra o site pypi",
+   "abrir pypi",
+   "entrar no pypi",
+   "ir para o pypi"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://pypi.org"
+   }
+  ]
+ },
+ {
+  "id": "site.npm",
+  "name": "npm",
+  "category": "site",
+  "description": "Abre https://www.npmjs.com.",
+  "triggers": [
+   "abra o site npm",
+   "abrir npm",
+   "entrar no npm",
+   "ir para o npm"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.npmjs.com"
+   }
+  ]
+ },
+ {
+  "id": "site.react_docs",
+  "name": "React Docs",
+  "category": "site",
+  "description": "Abre https://react.dev.",
+  "triggers": [
+   "abra o site react docs",
+   "abrir react docs",
+   "entrar no react docs",
+   "ir para o react docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://react.dev"
+   }
+  ]
+ },
+ {
+  "id": "site.vue_docs",
+  "name": "Vue Docs",
+  "category": "site",
+  "description": "Abre https://vuejs.org.",
+  "triggers": [
+   "abra o site vue docs",
+   "abrir vue docs",
+   "entrar no vue docs",
+   "ir para o vue docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://vuejs.org"
+   }
+  ]
+ },
+ {
+  "id": "site.angular_docs",
+  "name": "Angular Docs",
+  "category": "site",
+  "description": "Abre https://angular.dev.",
+  "triggers": [
+   "abra o site angular docs",
+   "abrir angular docs",
+   "entrar no angular docs",
+   "ir para o angular docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://angular.dev"
+   }
+  ]
+ },
+ {
+  "id": "site.svelte_docs",
+  "name": "Svelte Docs",
+  "category": "site",
+  "description": "Abre https://svelte.dev.",
+  "triggers": [
+   "abra o site svelte docs",
+   "abrir svelte docs",
+   "entrar no svelte docs",
+   "ir para o svelte docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://svelte.dev"
+   }
+  ]
+ },
+ {
+  "id": "site.next_js_docs",
+  "name": "Next.js Docs",
+  "category": "site",
+  "description": "Abre https://nextjs.org/docs.",
+  "triggers": [
+   "abra o site next.js docs",
+   "abrir next.js docs",
+   "entrar no next.js docs",
+   "ir para o next.js docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://nextjs.org/docs"
+   }
+  ]
+ },
+ {
+  "id": "site.node_js_docs",
+  "name": "Node.js Docs",
+  "category": "site",
+  "description": "Abre https://nodejs.org/docs.",
+  "triggers": [
+   "abra o site node.js docs",
+   "abrir node.js docs",
+   "entrar no node.js docs",
+   "ir para o node.js docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://nodejs.org/docs"
+   }
+  ]
+ },
+ {
+  "id": "site.deno",
+  "name": "Deno",
+  "category": "site",
+  "description": "Abre https://deno.com.",
+  "triggers": [
+   "abra o site deno",
+   "abrir deno",
+   "entrar no deno",
+   "ir para o deno"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://deno.com"
+   }
+  ]
+ },
+ {
+  "id": "site.typescript_docs",
+  "name": "TypeScript Docs",
+  "category": "site",
+  "description": "Abre https://www.typescriptlang.org/docs.",
+  "triggers": [
+   "abra o site typescript docs",
+   "abrir typescript docs",
+   "entrar no typescript docs",
+   "ir para o typescript docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.typescriptlang.org/docs"
+   }
+  ]
+ },
+ {
+  "id": "site.rust_docs",
+  "name": "Rust Docs",
+  "category": "site",
+  "description": "Abre https://doc.rust-lang.org.",
+  "triggers": [
+   "abra o site rust docs",
+   "abrir rust docs",
+   "entrar no rust docs",
+   "ir para o rust docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://doc.rust-lang.org"
+   }
+  ]
+ },
+ {
+  "id": "site.go_docs",
+  "name": "Go Docs",
+  "category": "site",
+  "description": "Abre https://go.dev/doc.",
+  "triggers": [
+   "abra o site go docs",
+   "abrir go docs",
+   "entrar no go docs",
+   "ir para o go docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://go.dev/doc"
+   }
+  ]
+ },
+ {
+  "id": "site.kotlin_docs",
+  "name": "Kotlin Docs",
+  "category": "site",
+  "description": "Abre https://kotlinlang.org/docs.",
+  "triggers": [
+   "abra o site kotlin docs",
+   "abrir kotlin docs",
+   "entrar no kotlin docs",
+   "ir para o kotlin docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://kotlinlang.org/docs"
+   }
+  ]
+ },
+ {
+  "id": "site.java_docs",
+  "name": "Java Docs",
+  "category": "site",
+  "description": "Abre https://docs.oracle.com/en/java.",
+  "triggers": [
+   "abra o site java docs",
+   "abrir java docs",
+   "entrar no java docs",
+   "ir para o java docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://docs.oracle.com/en/java"
+   }
+  ]
+ },
+ {
+  "id": "site.c_sharp_docs",
+  "name": "C Sharp Docs",
+  "category": "site",
+  "description": "Abre https://learn.microsoft.com/dotnet/csharp.",
+  "triggers": [
+   "abra o site c sharp docs",
+   "abrir c sharp docs",
+   "entrar no c sharp docs",
+   "ir para o c sharp docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://learn.microsoft.com/dotnet/csharp"
+   }
+  ]
+ },
+ {
+  "id": "site.microsoft_learn",
+  "name": "Microsoft Learn",
+  "category": "site",
+  "description": "Abre https://learn.microsoft.com.",
+  "triggers": [
+   "abra o site microsoft learn",
+   "abrir microsoft learn",
+   "entrar no microsoft learn",
+   "ir para o microsoft learn"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://learn.microsoft.com"
+   }
+  ]
+ },
+ {
+  "id": "site.docker_hub",
+  "name": "Docker Hub",
+  "category": "site",
+  "description": "Abre https://hub.docker.com.",
+  "triggers": [
+   "abra o site docker hub",
+   "abrir docker hub",
+   "entrar no docker hub",
+   "ir para o docker hub"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://hub.docker.com"
+   }
+  ]
+ },
+ {
+  "id": "site.kubernetes_docs",
+  "name": "Kubernetes Docs",
+  "category": "site",
+  "description": "Abre https://kubernetes.io/docs.",
+  "triggers": [
+   "abra o site kubernetes docs",
+   "abrir kubernetes docs",
+   "entrar no kubernetes docs",
+   "ir para o kubernetes docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://kubernetes.io/docs"
+   }
+  ]
+ },
+ {
+  "id": "site.terraform_docs",
+  "name": "Terraform Docs",
+  "category": "site",
+  "description": "Abre https://developer.hashicorp.com/terraform/docs.",
+  "triggers": [
+   "abra o site terraform docs",
+   "abrir terraform docs",
+   "entrar no terraform docs",
+   "ir para o terraform docs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://developer.hashicorp.com/terraform/docs"
+   }
+  ]
+ },
+ {
+  "id": "site.aws_console",
+  "name": "AWS Console",
+  "category": "site",
+  "description": "Abre https://console.aws.amazon.com.",
+  "triggers": [
+   "abra o site aws console",
+   "abrir aws console",
+   "entrar no aws console",
+   "ir para o aws console"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://console.aws.amazon.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_cloud_console",
+  "name": "Google Cloud Console",
+  "category": "site",
+  "description": "Abre https://console.cloud.google.com.",
+  "triggers": [
+   "abra o site google cloud console",
+   "abrir google cloud console",
+   "entrar no google cloud console",
+   "ir para o google cloud console"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://console.cloud.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.azure_portal",
+  "name": "Azure Portal",
+  "category": "site",
+  "description": "Abre https://portal.azure.com.",
+  "triggers": [
+   "abra o site azure portal",
+   "abrir azure portal",
+   "entrar no azure portal",
+   "ir para o azure portal"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://portal.azure.com"
+   }
+  ]
+ },
+ {
+  "id": "site.vercel",
+  "name": "Vercel",
+  "category": "site",
+  "description": "Abre https://vercel.com.",
+  "triggers": [
+   "abra o site vercel",
+   "abrir vercel",
+   "entrar no vercel",
+   "ir para o vercel"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://vercel.com"
+   }
+  ]
+ },
+ {
+  "id": "site.netlify",
+  "name": "Netlify",
+  "category": "site",
+  "description": "Abre https://app.netlify.com.",
+  "triggers": [
+   "abra o site netlify",
+   "abrir netlify",
+   "entrar no netlify",
+   "ir para o netlify"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://app.netlify.com"
+   }
+  ]
+ },
+ {
+  "id": "site.cloudflare",
+  "name": "Cloudflare",
+  "category": "site",
+  "description": "Abre https://dash.cloudflare.com.",
+  "triggers": [
+   "abra o site cloudflare",
+   "abrir cloudflare",
+   "entrar no cloudflare",
+   "ir para o cloudflare"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://dash.cloudflare.com"
+   }
+  ]
+ },
+ {
+  "id": "site.supabase",
+  "name": "Supabase",
+  "category": "site",
+  "description": "Abre https://supabase.com/dashboard.",
+  "triggers": [
+   "abra o site supabase",
+   "abrir supabase",
+   "entrar no supabase",
+   "ir para o supabase"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://supabase.com/dashboard"
+   }
+  ]
+ },
+ {
+  "id": "site.firebase",
+  "name": "Firebase",
+  "category": "site",
+  "description": "Abre https://console.firebase.google.com.",
+  "triggers": [
+   "abra o site firebase",
+   "abrir firebase",
+   "entrar no firebase",
+   "ir para o firebase"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://console.firebase.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.heroku",
+  "name": "Heroku",
+  "category": "site",
+  "description": "Abre https://dashboard.heroku.com.",
+  "triggers": [
+   "abra o site heroku",
+   "abrir heroku",
+   "entrar no heroku",
+   "ir para o heroku"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://dashboard.heroku.com"
+   }
+  ]
+ },
+ {
+  "id": "site.render",
+  "name": "Render",
+  "category": "site",
+  "description": "Abre https://dashboard.render.com.",
+  "triggers": [
+   "abra o site render",
+   "abrir render",
+   "entrar no render",
+   "ir para o render"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://dashboard.render.com"
+   }
+  ]
+ },
+ {
+  "id": "site.replit",
+  "name": "Replit",
+  "category": "site",
+  "description": "Abre https://replit.com.",
+  "triggers": [
+   "abra o site replit",
+   "abrir replit",
+   "entrar no replit",
+   "ir para o replit"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://replit.com"
+   }
+  ]
+ },
+ {
+  "id": "site.codepen",
+  "name": "CodePen",
+  "category": "site",
+  "description": "Abre https://codepen.io.",
+  "triggers": [
+   "abra o site codepen",
+   "abrir codepen",
+   "entrar no codepen",
+   "ir para o codepen"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://codepen.io"
+   }
+  ]
+ },
+ {
+  "id": "site.codesandbox",
+  "name": "CodeSandbox",
+  "category": "site",
+  "description": "Abre https://codesandbox.io.",
+  "triggers": [
+   "abra o site codesandbox",
+   "abrir codesandbox",
+   "entrar no codesandbox",
+   "ir para o codesandbox"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://codesandbox.io"
+   }
+  ]
+ },
+ {
+  "id": "site.jsfiddle",
+  "name": "JSFiddle",
+  "category": "site",
+  "description": "Abre https://jsfiddle.net.",
+  "triggers": [
+   "abra o site jsfiddle",
+   "abrir jsfiddle",
+   "entrar no jsfiddle",
+   "ir para o jsfiddle"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://jsfiddle.net"
+   }
+  ]
+ },
+ {
+  "id": "site.leetcode",
+  "name": "LeetCode",
+  "category": "site",
+  "description": "Abre https://leetcode.com.",
+  "triggers": [
+   "abra o site leetcode",
+   "abrir leetcode",
+   "entrar no leetcode",
+   "ir para o leetcode"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://leetcode.com"
+   }
+  ]
+ },
+ {
+  "id": "site.hackerrank",
+  "name": "HackerRank",
+  "category": "site",
+  "description": "Abre https://www.hackerrank.com.",
+  "triggers": [
+   "abra o site hackerrank",
+   "abrir hackerrank",
+   "entrar no hackerrank",
+   "ir para o hackerrank"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.hackerrank.com"
+   }
+  ]
+ },
+ {
+  "id": "site.codewars",
+  "name": "Codewars",
+  "category": "site",
+  "description": "Abre https://www.codewars.com.",
+  "triggers": [
+   "abra o site codewars",
+   "abrir codewars",
+   "entrar no codewars",
+   "ir para o codewars"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.codewars.com"
+   }
+  ]
+ },
+ {
+  "id": "site.kaggle",
+  "name": "Kaggle",
+  "category": "site",
+  "description": "Abre https://www.kaggle.com.",
+  "triggers": [
+   "abra o site kaggle",
+   "abrir kaggle",
+   "entrar no kaggle",
+   "ir para o kaggle"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.kaggle.com"
+   }
+  ]
+ },
+ {
+  "id": "site.hugging_face",
+  "name": "Hugging Face",
+  "category": "site",
+  "description": "Abre https://huggingface.co.",
+  "triggers": [
+   "abra o site hugging face",
+   "abrir hugging face",
+   "entrar no hugging face",
+   "ir para o hugging face"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://huggingface.co"
+   }
+  ]
+ },
+ {
+  "id": "site.papers_with_code",
+  "name": "Papers with Code",
+  "category": "site",
+  "description": "Abre https://paperswithcode.com.",
+  "triggers": [
+   "abra o site papers with code",
+   "abrir papers with code",
+   "entrar no papers with code",
+   "ir para o papers with code"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://paperswithcode.com"
+   }
+  ]
+ },
+ {
+  "id": "site.arxiv",
+  "name": "arXiv",
+  "category": "site",
+  "description": "Abre https://arxiv.org.",
+  "triggers": [
+   "abra o site arxiv",
+   "abrir arxiv",
+   "entrar no arxiv",
+   "ir para o arxiv"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://arxiv.org"
+   }
+  ]
+ },
+ {
+  "id": "site.google_ai_studio",
+  "name": "Google AI Studio",
+  "category": "site",
+  "description": "Abre https://aistudio.google.com.",
+  "triggers": [
+   "abra o site google ai studio",
+   "abrir google ai studio",
+   "entrar no google ai studio",
+   "ir para o google ai studio"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://aistudio.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.chatgpt_web",
+  "name": "ChatGPT Web",
+  "category": "site",
+  "description": "Abre https://chatgpt.com.",
+  "triggers": [
+   "abra o site chatgpt web",
+   "abrir chatgpt web",
+   "entrar no chatgpt web",
+   "ir para o chatgpt web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://chatgpt.com"
+   }
+  ]
+ },
+ {
+  "id": "site.claude_web",
+  "name": "Claude Web",
+  "category": "site",
+  "description": "Abre https://claude.ai.",
+  "triggers": [
+   "abra o site claude web",
+   "abrir claude web",
+   "entrar no claude web",
+   "ir para o claude web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://claude.ai"
+   }
+  ]
+ },
+ {
+  "id": "site.perplexity_web",
+  "name": "Perplexity Web",
+  "category": "site",
+  "description": "Abre https://www.perplexity.ai.",
+  "triggers": [
+   "abra o site perplexity web",
+   "abrir perplexity web",
+   "entrar no perplexity web",
+   "ir para o perplexity web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.perplexity.ai"
+   }
+  ]
+ },
+ {
+  "id": "site.gemini_web",
+  "name": "Gemini Web",
+  "category": "site",
+  "description": "Abre https://gemini.google.com.",
+  "triggers": [
+   "abra o site gemini web",
+   "abrir gemini web",
+   "entrar no gemini web",
+   "ir para o gemini web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://gemini.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.copilot_web",
+  "name": "Copilot Web",
+  "category": "site",
+  "description": "Abre https://copilot.microsoft.com.",
+  "triggers": [
+   "abra o site copilot web",
+   "abrir copilot web",
+   "entrar no copilot web",
+   "ir para o copilot web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://copilot.microsoft.com"
+   }
+  ]
+ },
+ {
+  "id": "site.deepseek_web",
+  "name": "DeepSeek Web",
+  "category": "site",
+  "description": "Abre https://chat.deepseek.com.",
+  "triggers": [
+   "abra o site deepseek web",
+   "abrir deepseek web",
+   "entrar no deepseek web",
+   "ir para o deepseek web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://chat.deepseek.com"
+   }
+  ]
+ },
+ {
+  "id": "site.poe_web",
+  "name": "Poe Web",
+  "category": "site",
+  "description": "Abre https://poe.com.",
+  "triggers": [
+   "abra o site poe web",
+   "abrir poe web",
+   "entrar no poe web",
+   "ir para o poe web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://poe.com"
+   }
+  ]
+ },
+ {
+  "id": "site.midjourney",
+  "name": "Midjourney",
+  "category": "site",
+  "description": "Abre https://www.midjourney.com.",
+  "triggers": [
+   "abra o site midjourney",
+   "abrir midjourney",
+   "entrar no midjourney",
+   "ir para o midjourney"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.midjourney.com"
+   }
+  ]
+ },
+ {
+  "id": "site.regex101",
+  "name": "Regex101",
+  "category": "site",
+  "description": "Abre https://regex101.com.",
+  "triggers": [
+   "abra o site regex101",
+   "abrir regex101",
+   "entrar no regex101",
+   "ir para o regex101"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://regex101.com"
+   }
+  ]
+ },
+ {
+  "id": "site.json_formatter",
+  "name": "JSON Formatter",
+  "category": "site",
+  "description": "Abre https://jsonformatter.org.",
+  "triggers": [
+   "abra o site json formatter",
+   "abrir json formatter",
+   "entrar no json formatter",
+   "ir para o json formatter"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://jsonformatter.org"
+   }
+  ]
+ },
+ {
+  "id": "site.can_i_use",
+  "name": "Can I Use",
+  "category": "site",
+  "description": "Abre https://caniuse.com.",
+  "triggers": [
+   "abra o site can i use",
+   "abrir can i use",
+   "entrar no can i use",
+   "ir para o can i use"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://caniuse.com"
+   }
+  ]
+ },
+ {
+  "id": "site.devdocs",
+  "name": "DevDocs",
+  "category": "site",
+  "description": "Abre https://devdocs.io.",
+  "triggers": [
+   "abra o site devdocs",
+   "abrir devdocs",
+   "entrar no devdocs",
+   "ir para o devdocs"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://devdocs.io"
+   }
+  ]
+ },
+ {
+  "id": "site.excalidraw",
+  "name": "Excalidraw",
+  "category": "site",
+  "description": "Abre https://excalidraw.com.",
+  "triggers": [
+   "abra o site excalidraw",
+   "abrir excalidraw",
+   "entrar no excalidraw",
+   "ir para o excalidraw"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://excalidraw.com"
+   }
+  ]
+ },
+ {
+  "id": "site.draw_io",
+  "name": "draw.io",
+  "category": "site",
+  "description": "Abre https://app.diagrams.net.",
+  "triggers": [
+   "abra o site draw.io",
+   "abrir draw.io",
+   "entrar no draw.io",
+   "ir para o draw.io"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://app.diagrams.net"
+   }
+  ]
+ },
+ {
+  "id": "site.miro",
+  "name": "Miro",
+  "category": "site",
+  "description": "Abre https://miro.com/app.",
+  "triggers": [
+   "abra o site miro",
+   "abrir miro",
+   "entrar no miro",
+   "ir para o miro"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://miro.com/app"
+   }
+  ]
+ },
+ {
+  "id": "site.figma_web",
+  "name": "Figma Web",
+  "category": "site",
+  "description": "Abre https://www.figma.com.",
+  "triggers": [
+   "abra o site figma web",
+   "abrir figma web",
+   "entrar no figma web",
+   "ir para o figma web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.figma.com"
+   }
+  ]
+ },
+ {
+  "id": "site.canva_web",
+  "name": "Canva Web",
+  "category": "site",
+  "description": "Abre https://www.canva.com.",
+  "triggers": [
+   "abra o site canva web",
+   "abrir canva web",
+   "entrar no canva web",
+   "ir para o canva web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.canva.com"
+   }
+  ]
+ },
+ {
+  "id": "site.photopea",
+  "name": "Photopea",
+  "category": "site",
+  "description": "Abre https://www.photopea.com.",
+  "triggers": [
+   "abra o site photopea",
+   "abrir photopea",
+   "entrar no photopea",
+   "ir para o photopea"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.photopea.com"
+   }
+  ]
+ },
+ {
+  "id": "site.remove_bg",
+  "name": "Remove.bg",
+  "category": "site",
+  "description": "Abre https://www.remove.bg.",
+  "triggers": [
+   "abra o site remove.bg",
+   "abrir remove.bg",
+   "entrar no remove.bg",
+   "ir para o remove.bg"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.remove.bg"
+   }
+  ]
+ },
+ {
+  "id": "site.tinypng",
+  "name": "TinyPNG",
+  "category": "site",
+  "description": "Abre https://tinypng.com.",
+  "triggers": [
+   "abra o site tinypng",
+   "abrir tinypng",
+   "entrar no tinypng",
+   "ir para o tinypng"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://tinypng.com"
+   }
+  ]
+ },
+ {
+  "id": "site.unsplash",
+  "name": "Unsplash",
+  "category": "site",
+  "description": "Abre https://unsplash.com.",
+  "triggers": [
+   "abra o site unsplash",
+   "abrir unsplash",
+   "entrar no unsplash",
+   "ir para o unsplash"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://unsplash.com"
+   }
+  ]
+ },
+ {
+  "id": "site.pexels",
+  "name": "Pexels",
+  "category": "site",
+  "description": "Abre https://www.pexels.com.",
+  "triggers": [
+   "abra o site pexels",
+   "abrir pexels",
+   "entrar no pexels",
+   "ir para o pexels"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.pexels.com"
+   }
+  ]
+ },
+ {
+  "id": "site.freepik",
+  "name": "Freepik",
+  "category": "site",
+  "description": "Abre https://www.freepik.com.",
+  "triggers": [
+   "abra o site freepik",
+   "abrir freepik",
+   "entrar no freepik",
+   "ir para o freepik"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.freepik.com"
+   }
+  ]
+ },
+ {
+  "id": "site.flaticon",
+  "name": "Flaticon",
+  "category": "site",
+  "description": "Abre https://www.flaticon.com.",
+  "triggers": [
+   "abra o site flaticon",
+   "abrir flaticon",
+   "entrar no flaticon",
+   "ir para o flaticon"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.flaticon.com"
+   }
+  ]
+ },
+ {
+  "id": "site.google_fonts",
+  "name": "Google Fonts",
+  "category": "site",
+  "description": "Abre https://fonts.google.com.",
+  "triggers": [
+   "abra o site google fonts",
+   "abrir google fonts",
+   "entrar no google fonts",
+   "ir para o google fonts"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://fonts.google.com"
+   }
+  ]
+ },
+ {
+  "id": "site.coolors",
+  "name": "Coolors",
+  "category": "site",
+  "description": "Abre https://coolors.co.",
+  "triggers": [
+   "abra o site coolors",
+   "abrir coolors",
+   "entrar no coolors",
+   "ir para o coolors"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://coolors.co"
+   }
+  ]
+ },
+ {
+  "id": "site.dribbble",
+  "name": "Dribbble",
+  "category": "site",
+  "description": "Abre https://dribbble.com.",
+  "triggers": [
+   "abra o site dribbble",
+   "abrir dribbble",
+   "entrar no dribbble",
+   "ir para o dribbble"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://dribbble.com"
+   }
+  ]
+ },
+ {
+  "id": "site.behance",
+  "name": "Behance",
+  "category": "site",
+  "description": "Abre https://www.behance.net.",
+  "triggers": [
+   "abra o site behance",
+   "abrir behance",
+   "entrar no behance",
+   "ir para o behance"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.behance.net"
+   }
+  ]
+ },
+ {
+  "id": "site.sketchfab",
+  "name": "Sketchfab",
+  "category": "site",
+  "description": "Abre https://sketchfab.com.",
+  "triggers": [
+   "abra o site sketchfab",
+   "abrir sketchfab",
+   "entrar no sketchfab",
+   "ir para o sketchfab"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://sketchfab.com"
+   }
+  ]
+ },
+ {
+  "id": "site.poly_haven",
+  "name": "Poly Haven",
+  "category": "site",
+  "description": "Abre https://polyhaven.com.",
+  "triggers": [
+   "abra o site poly haven",
+   "abrir poly haven",
+   "entrar no poly haven",
+   "ir para o poly haven"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://polyhaven.com"
+   }
+  ]
+ },
+ {
+  "id": "site.thingiverse",
+  "name": "Thingiverse",
+  "category": "site",
+  "description": "Abre https://www.thingiverse.com.",
+  "triggers": [
+   "abra o site thingiverse",
+   "abrir thingiverse",
+   "entrar no thingiverse",
+   "ir para o thingiverse"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.thingiverse.com"
+   }
+  ]
+ },
+ {
+  "id": "site.printables",
+  "name": "Printables",
+  "category": "site",
+  "description": "Abre https://www.printables.com.",
+  "triggers": [
+   "abra o site printables",
+   "abrir printables",
+   "entrar no printables",
+   "ir para o printables"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.printables.com"
+   }
+  ]
+ },
+ {
+  "id": "site.mixamo",
+  "name": "Mixamo",
+  "category": "site",
+  "description": "Abre https://www.mixamo.com.",
+  "triggers": [
+   "abra o site mixamo",
+   "abrir mixamo",
+   "entrar no mixamo",
+   "ir para o mixamo"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.mixamo.com"
+   }
+  ]
+ },
+ {
+  "id": "site.blender_manual",
+  "name": "Blender Manual",
+  "category": "site",
+  "description": "Abre https://docs.blender.org/manual/pt.",
+  "triggers": [
+   "abra o site blender manual",
+   "abrir blender manual",
+   "entrar no blender manual",
+   "ir para o blender manual"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://docs.blender.org/manual/pt"
+   }
+  ]
+ },
+ {
+  "id": "site.blender_python_api",
+  "name": "Blender Python API",
+  "category": "site",
+  "description": "Abre https://docs.blender.org/api/current.",
+  "triggers": [
+   "abra o site blender python api",
+   "abrir blender python api",
+   "entrar no blender python api",
+   "ir para o blender python api"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://docs.blender.org/api/current"
+   }
+  ]
+ },
+ {
+  "id": "site.blenderkit",
+  "name": "BlenderKit",
+  "category": "site",
+  "description": "Abre https://www.blenderkit.com.",
+  "triggers": [
+   "abra o site blenderkit",
+   "abrir blenderkit",
+   "entrar no blenderkit",
+   "ir para o blenderkit"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.blenderkit.com"
+   }
+  ]
+ },
+ {
+  "id": "site.itch_io",
+  "name": "Itch.io",
+  "category": "site",
+  "description": "Abre https://itch.io.",
+  "triggers": [
+   "abra o site itch.io",
+   "abrir itch.io",
+   "entrar no itch.io",
+   "ir para o itch.io"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://itch.io"
+   }
+  ]
+ },
+ {
+  "id": "site.unity_asset_store",
+  "name": "Unity Asset Store",
+  "category": "site",
+  "description": "Abre https://assetstore.unity.com.",
+  "triggers": [
+   "abra o site unity asset store",
+   "abrir unity asset store",
+   "entrar no unity asset store",
+   "ir para o unity asset store"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://assetstore.unity.com"
+   }
+  ]
+ },
+ {
+  "id": "site.steam_web",
+  "name": "Steam Web",
+  "category": "site",
+  "description": "Abre https://store.steampowered.com.",
+  "triggers": [
+   "abra o site steam web",
+   "abrir steam web",
+   "entrar no steam web",
+   "ir para o steam web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://store.steampowered.com"
+   }
+  ]
+ },
+ {
+  "id": "site.epic_games_store",
+  "name": "Epic Games Store",
+  "category": "site",
+  "description": "Abre https://store.epicgames.com.",
+  "triggers": [
+   "abra o site epic games store",
+   "abrir epic games store",
+   "entrar no epic games store",
+   "ir para o epic games store"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://store.epicgames.com"
+   }
+  ]
+ },
+ {
+  "id": "site.gog",
+  "name": "GOG",
+  "category": "site",
+  "description": "Abre https://www.gog.com.",
+  "triggers": [
+   "abra o site gog",
+   "abrir gog",
+   "entrar no gog",
+   "ir para o gog"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.gog.com"
+   }
+  ]
+ },
+ {
+  "id": "site.humble_bundle",
+  "name": "Humble Bundle",
+  "category": "site",
+  "description": "Abre https://www.humblebundle.com.",
+  "triggers": [
+   "abra o site humble bundle",
+   "abrir humble bundle",
+   "entrar no humble bundle",
+   "ir para o humble bundle"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.humblebundle.com"
+   }
+  ]
+ },
+ {
+  "id": "site.isthereanydeal",
+  "name": "IsThereAnyDeal",
+  "category": "site",
+  "description": "Abre https://isthereanydeal.com.",
+  "triggers": [
+   "abra o site isthereanydeal",
+   "abrir isthereanydeal",
+   "entrar no isthereanydeal",
+   "ir para o isthereanydeal"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://isthereanydeal.com"
+   }
+  ]
+ },
+ {
+  "id": "site.steamdb",
+  "name": "SteamDB",
+  "category": "site",
+  "description": "Abre https://steamdb.info.",
+  "triggers": [
+   "abra o site steamdb",
+   "abrir steamdb",
+   "entrar no steamdb",
+   "ir para o steamdb"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://steamdb.info"
+   }
+  ]
+ },
+ {
+  "id": "site.howlongtobeat",
+  "name": "HowLongToBeat",
+  "category": "site",
+  "description": "Abre https://howlongtobeat.com.",
+  "triggers": [
+   "abra o site howlongtobeat",
+   "abrir howlongtobeat",
+   "entrar no howlongtobeat",
+   "ir para o howlongtobeat"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://howlongtobeat.com"
+   }
+  ]
+ },
+ {
+  "id": "site.nexus_mods",
+  "name": "Nexus Mods",
+  "category": "site",
+  "description": "Abre https://www.nexusmods.com.",
+  "triggers": [
+   "abra o site nexus mods",
+   "abrir nexus mods",
+   "entrar no nexus mods",
+   "ir para o nexus mods"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.nexusmods.com"
+   }
+  ]
+ },
+ {
+  "id": "site.protondb",
+  "name": "ProtonDB",
+  "category": "site",
+  "description": "Abre https://www.protondb.com.",
+  "triggers": [
+   "abra o site protondb",
+   "abrir protondb",
+   "entrar no protondb",
+   "ir para o protondb"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.protondb.com"
+   }
+  ]
+ },
+ {
+  "id": "site.metacritic",
+  "name": "Metacritic",
+  "category": "site",
+  "description": "Abre https://www.metacritic.com.",
+  "triggers": [
+   "abra o site metacritic",
+   "abrir metacritic",
+   "entrar no metacritic",
+   "ir para o metacritic"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.metacritic.com"
+   }
+  ]
+ },
+ {
+  "id": "site.wikipedia",
+  "name": "Wikipedia",
+  "category": "site",
+  "description": "Abre https://pt.wikipedia.org.",
+  "triggers": [
+   "abra o site wikipedia",
+   "abrir wikipedia",
+   "entrar no wikipedia",
+   "ir para o wikipedia"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://pt.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "id": "site.wikipedia_em_ingles",
+  "name": "Wikipedia em Inglês",
+  "category": "site",
+  "description": "Abre https://en.wikipedia.org.",
+  "triggers": [
+   "abra o site wikipedia em inglês",
+   "abrir wikipedia em inglês",
+   "entrar no wikipedia em inglês",
+   "ir para o wikipedia em inglês"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "id": "site.dicionario_michaelis",
+  "name": "Dicionário Michaelis",
+  "category": "site",
+  "description": "Abre https://michaelis.uol.com.br.",
+  "triggers": [
+   "abra o site dicionário michaelis",
+   "abrir dicionário michaelis",
+   "entrar no dicionário michaelis",
+   "ir para o dicionário michaelis"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://michaelis.uol.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.dicio",
+  "name": "Dicio",
+  "category": "site",
+  "description": "Abre https://www.dicio.com.br.",
+  "triggers": [
+   "abra o site dicio",
+   "abrir dicio",
+   "entrar no dicio",
+   "ir para o dicio"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.dicio.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.sinonimos",
+  "name": "Sinônimos",
+  "category": "site",
+  "description": "Abre https://www.sinonimos.com.br.",
+  "triggers": [
+   "abra o site sinônimos",
+   "abrir sinônimos",
+   "entrar no sinônimos",
+   "ir para o sinônimos"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.sinonimos.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.conjugacao",
+  "name": "Conjugação",
+  "category": "site",
+  "description": "Abre https://www.conjugacao.com.br.",
+  "triggers": [
+   "abra o site conjugação",
+   "abrir conjugação",
+   "entrar no conjugação",
+   "ir para o conjugação"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.conjugacao.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.linguee",
+  "name": "Linguee",
+  "category": "site",
+  "description": "Abre https://www.linguee.com.br.",
+  "triggers": [
+   "abra o site linguee",
+   "abrir linguee",
+   "entrar no linguee",
+   "ir para o linguee"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.linguee.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.deepl",
+  "name": "DeepL",
+  "category": "site",
+  "description": "Abre https://www.deepl.com/translator.",
+  "triggers": [
+   "abra o site deepl",
+   "abrir deepl",
+   "entrar no deepl",
+   "ir para o deepl"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.deepl.com/translator"
+   }
+  ]
+ },
+ {
+  "id": "site.reverso",
+  "name": "Reverso",
+  "category": "site",
+  "description": "Abre https://context.reverso.net.",
+  "triggers": [
+   "abra o site reverso",
+   "abrir reverso",
+   "entrar no reverso",
+   "ir para o reverso"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://context.reverso.net"
+   }
+  ]
+ },
+ {
+  "id": "site.duolingo",
+  "name": "Duolingo",
+  "category": "site",
+  "description": "Abre https://www.duolingo.com.",
+  "triggers": [
+   "abra o site duolingo",
+   "abrir duolingo",
+   "entrar no duolingo",
+   "ir para o duolingo"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.duolingo.com"
+   }
+  ]
+ },
+ {
+  "id": "site.khan_academy",
+  "name": "Khan Academy",
+  "category": "site",
+  "description": "Abre https://pt.khanacademy.org.",
+  "triggers": [
+   "abra o site khan academy",
+   "abrir khan academy",
+   "entrar no khan academy",
+   "ir para o khan academy"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://pt.khanacademy.org"
+   }
+  ]
+ },
+ {
+  "id": "site.coursera",
+  "name": "Coursera",
+  "category": "site",
+  "description": "Abre https://www.coursera.org.",
+  "triggers": [
+   "abra o site coursera",
+   "abrir coursera",
+   "entrar no coursera",
+   "ir para o coursera"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.coursera.org"
+   }
+  ]
+ },
+ {
+  "id": "site.udemy",
+  "name": "Udemy",
+  "category": "site",
+  "description": "Abre https://www.udemy.com.",
+  "triggers": [
+   "abra o site udemy",
+   "abrir udemy",
+   "entrar no udemy",
+   "ir para o udemy"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.udemy.com"
+   }
+  ]
+ },
+ {
+  "id": "site.edx",
+  "name": "edX",
+  "category": "site",
+  "description": "Abre https://www.edx.org.",
+  "triggers": [
+   "abra o site edx",
+   "abrir edx",
+   "entrar no edx",
+   "ir para o edx"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.edx.org"
+   }
+  ]
+ },
+ {
+  "id": "site.alura",
+  "name": "Alura",
+  "category": "site",
+  "description": "Abre https://www.alura.com.br.",
+  "triggers": [
+   "abra o site alura",
+   "abrir alura",
+   "entrar no alura",
+   "ir para o alura"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.alura.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.rocketseat",
+  "name": "Rocketseat",
+  "category": "site",
+  "description": "Abre https://www.rocketseat.com.br.",
+  "triggers": [
+   "abra o site rocketseat",
+   "abrir rocketseat",
+   "entrar no rocketseat",
+   "ir para o rocketseat"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.rocketseat.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.freecodecamp",
+  "name": "freeCodeCamp",
+  "category": "site",
+  "description": "Abre https://www.freecodecamp.org.",
+  "triggers": [
+   "abra o site freecodecamp",
+   "abrir freecodecamp",
+   "entrar no freecodecamp",
+   "ir para o freecodecamp"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.freecodecamp.org"
+   }
+  ]
+ },
+ {
+  "id": "site.brilliant",
+  "name": "Brilliant",
+  "category": "site",
+  "description": "Abre https://brilliant.org.",
+  "triggers": [
+   "abra o site brilliant",
+   "abrir brilliant",
+   "entrar no brilliant",
+   "ir para o brilliant"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://brilliant.org"
+   }
+  ]
+ },
+ {
+  "id": "site.wolfram_alpha",
+  "name": "Wolfram Alpha",
+  "category": "site",
+  "description": "Abre https://www.wolframalpha.com.",
+  "triggers": [
+   "abra o site wolfram alpha",
+   "abrir wolfram alpha",
+   "entrar no wolfram alpha",
+   "ir para o wolfram alpha"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.wolframalpha.com"
+   }
+  ]
+ },
+ {
+  "id": "site.desmos",
+  "name": "Desmos",
+  "category": "site",
+  "description": "Abre https://www.desmos.com/calculator.",
+  "triggers": [
+   "abra o site desmos",
+   "abrir desmos",
+   "entrar no desmos",
+   "ir para o desmos"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.desmos.com/calculator"
+   }
+  ]
+ },
+ {
+  "id": "site.geogebra",
+  "name": "GeoGebra",
+  "category": "site",
+  "description": "Abre https://www.geogebra.org/calculator.",
+  "triggers": [
+   "abra o site geogebra",
+   "abrir geogebra",
+   "entrar no geogebra",
+   "ir para o geogebra"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.geogebra.org/calculator"
+   }
+  ]
+ },
+ {
+  "id": "site.symbolab",
+  "name": "Symbolab",
+  "category": "site",
+  "description": "Abre https://www.symbolab.com.",
+  "triggers": [
+   "abra o site symbolab",
+   "abrir symbolab",
+   "entrar no symbolab",
+   "ir para o symbolab"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.symbolab.com"
+   }
+  ]
+ },
+ {
+  "id": "site.brainly",
+  "name": "Brainly",
+  "category": "site",
+  "description": "Abre https://brainly.com.br.",
+  "triggers": [
+   "abra o site brainly",
+   "abrir brainly",
+   "entrar no brainly",
+   "ir para o brainly"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://brainly.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.toda_materia",
+  "name": "Toda Matéria",
+  "category": "site",
+  "description": "Abre https://www.todamateria.com.br.",
+  "triggers": [
+   "abra o site toda matéria",
+   "abrir toda matéria",
+   "entrar no toda matéria",
+   "ir para o toda matéria"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.todamateria.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.brasil_escola",
+  "name": "Brasil Escola",
+  "category": "site",
+  "description": "Abre https://brasilescola.uol.com.br.",
+  "triggers": [
+   "abra o site brasil escola",
+   "abrir brasil escola",
+   "entrar no brasil escola",
+   "ir para o brasil escola"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://brasilescola.uol.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.gov_br",
+  "name": "gov.br",
+  "category": "site",
+  "description": "Abre https://www.gov.br.",
+  "triggers": [
+   "abra o site gov.br",
+   "abrir gov.br",
+   "entrar no gov.br",
+   "ir para o gov.br"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.gov.br"
+   }
+  ]
+ },
+ {
+  "id": "site.receita_federal",
+  "name": "Receita Federal",
+  "category": "site",
+  "description": "Abre https://www.gov.br/receitafederal.",
+  "triggers": [
+   "abra o site receita federal",
+   "abrir receita federal",
+   "entrar no receita federal",
+   "ir para o receita federal"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.gov.br/receitafederal"
+   }
+  ]
+ },
+ {
+  "id": "site.inss_meu",
+  "name": "INSS Meu",
+  "category": "site",
+  "description": "Abre https://meu.inss.gov.br.",
+  "triggers": [
+   "abra o site inss meu",
+   "abrir inss meu",
+   "entrar no inss meu",
+   "ir para o inss meu"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://meu.inss.gov.br"
+   }
+  ]
+ },
+ {
+  "id": "site.detran_sp",
+  "name": "Detran SP",
+  "category": "site",
+  "description": "Abre https://www.detran.sp.gov.br.",
+  "triggers": [
+   "abra o site detran sp",
+   "abrir detran sp",
+   "entrar no detran sp",
+   "ir para o detran sp"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.detran.sp.gov.br"
+   }
+  ]
+ },
+ {
+  "id": "site.enem",
+  "name": "ENEM",
+  "category": "site",
+  "description": "Abre https://enem.inep.gov.br.",
+  "triggers": [
+   "abra o site enem",
+   "abrir enem",
+   "entrar no enem",
+   "ir para o enem"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://enem.inep.gov.br"
+   }
+  ]
+ },
+ {
+  "id": "site.correios_rastreio",
+  "name": "Correios Rastreio",
+  "category": "site",
+  "description": "Abre https://rastreamento.correios.com.br.",
+  "triggers": [
+   "abra o site correios rastreio",
+   "abrir correios rastreio",
+   "entrar no correios rastreio",
+   "ir para o correios rastreio"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://rastreamento.correios.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.banco_central",
+  "name": "Banco Central",
+  "category": "site",
+  "description": "Abre https://www.bcb.gov.br.",
+  "triggers": [
+   "abra o site banco central",
+   "abrir banco central",
+   "entrar no banco central",
+   "ir para o banco central"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.bcb.gov.br"
+   }
+  ]
+ },
+ {
+  "id": "site.registrato",
+  "name": "Registrato",
+  "category": "site",
+  "description": "Abre https://www.bcb.gov.br/cidadaniafinanceira/registrato.",
+  "triggers": [
+   "abra o site registrato",
+   "abrir registrato",
+   "entrar no registrato",
+   "ir para o registrato"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.bcb.gov.br/cidadaniafinanceira/registrato"
+   }
+  ]
+ },
+ {
+  "id": "site.serasa",
+  "name": "Serasa",
+  "category": "site",
+  "description": "Abre https://www.serasa.com.br.",
+  "triggers": [
+   "abra o site serasa",
+   "abrir serasa",
+   "entrar no serasa",
+   "ir para o serasa"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.serasa.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.nubank",
+  "name": "Nubank",
+  "category": "site",
+  "description": "Abre https://nubank.com.br.",
+  "triggers": [
+   "abra o site nubank",
+   "abrir nubank",
+   "entrar no nubank",
+   "ir para o nubank"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://nubank.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.inter",
+  "name": "Inter",
+  "category": "site",
+  "description": "Abre https://www.bancointer.com.br.",
+  "triggers": [
+   "abra o site inter",
+   "abrir inter",
+   "entrar no inter",
+   "ir para o inter"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.bancointer.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.itau",
+  "name": "Itaú",
+  "category": "site",
+  "description": "Abre https://www.itau.com.br.",
+  "triggers": [
+   "abra o site itaú",
+   "abrir itaú",
+   "entrar no itaú",
+   "ir para o itaú"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.itau.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.bradesco",
+  "name": "Bradesco",
+  "category": "site",
+  "description": "Abre https://banco.bradesco.",
+  "triggers": [
+   "abra o site bradesco",
+   "abrir bradesco",
+   "entrar no bradesco",
+   "ir para o bradesco"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://banco.bradesco"
+   }
+  ]
+ },
+ {
+  "id": "site.caixa",
+  "name": "Caixa",
+  "category": "site",
+  "description": "Abre https://www.caixa.gov.br.",
+  "triggers": [
+   "abra o site caixa",
+   "abrir caixa",
+   "entrar no caixa",
+   "ir para o caixa"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.caixa.gov.br"
+   }
+  ]
+ },
+ {
+  "id": "site.banco_do_brasil",
+  "name": "Banco do Brasil",
+  "category": "site",
+  "description": "Abre https://www.bb.com.br.",
+  "triggers": [
+   "abra o site banco do brasil",
+   "abrir banco do brasil",
+   "entrar no banco do brasil",
+   "ir para o banco do brasil"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.bb.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.picpay",
+  "name": "PicPay",
+  "category": "site",
+  "description": "Abre https://www.picpay.com.",
+  "triggers": [
+   "abra o site picpay",
+   "abrir picpay",
+   "entrar no picpay",
+   "ir para o picpay"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.picpay.com"
+   }
+  ]
+ },
+ {
+  "id": "site.mercado_pago",
+  "name": "Mercado Pago",
+  "category": "site",
+  "description": "Abre https://www.mercadopago.com.br.",
+  "triggers": [
+   "abra o site mercado pago",
+   "abrir mercado pago",
+   "entrar no mercado pago",
+   "ir para o mercado pago"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.mercadopago.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.paypal",
+  "name": "PayPal",
+  "category": "site",
+  "description": "Abre https://www.paypal.com.",
+  "triggers": [
+   "abra o site paypal",
+   "abrir paypal",
+   "entrar no paypal",
+   "ir para o paypal"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.paypal.com"
+   }
+  ]
+ },
+ {
+  "id": "site.wise",
+  "name": "Wise",
+  "category": "site",
+  "description": "Abre https://wise.com.",
+  "triggers": [
+   "abra o site wise",
+   "abrir wise",
+   "entrar no wise",
+   "ir para o wise"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://wise.com"
+   }
+  ]
+ },
+ {
+  "id": "site.binance",
+  "name": "Binance",
+  "category": "site",
+  "description": "Abre https://www.binance.com.",
+  "triggers": [
+   "abra o site binance",
+   "abrir binance",
+   "entrar no binance",
+   "ir para o binance"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.binance.com"
+   }
+  ]
+ },
+ {
+  "id": "site.clima_tempo",
+  "name": "Clima Tempo",
+  "category": "site",
+  "description": "Abre https://www.climatempo.com.br.",
+  "triggers": [
+   "abra o site clima tempo",
+   "abrir clima tempo",
+   "entrar no clima tempo",
+   "ir para o clima tempo"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.climatempo.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.windy",
+  "name": "Windy",
+  "category": "site",
+  "description": "Abre https://www.windy.com.",
+  "triggers": [
+   "abra o site windy",
+   "abrir windy",
+   "entrar no windy",
+   "ir para o windy"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.windy.com"
+   }
+  ]
+ },
+ {
+  "id": "site.previsao_inmet",
+  "name": "Previsão INMET",
+  "category": "site",
+  "description": "Abre https://portal.inmet.gov.br.",
+  "triggers": [
+   "abra o site previsão inmet",
+   "abrir previsão inmet",
+   "entrar no previsão inmet",
+   "ir para o previsão inmet"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://portal.inmet.gov.br"
+   }
+  ]
+ },
+ {
+  "id": "site.speedtest",
+  "name": "Speedtest",
+  "category": "site",
+  "description": "Abre https://www.speedtest.net.",
+  "triggers": [
+   "abra o site speedtest",
+   "abrir speedtest",
+   "entrar no speedtest",
+   "ir para o speedtest"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.speedtest.net"
+   }
+  ]
+ },
+ {
+  "id": "site.fast",
+  "name": "Fast",
+  "category": "site",
+  "description": "Abre https://fast.com.",
+  "triggers": [
+   "abra o site fast",
+   "abrir fast",
+   "entrar no fast",
+   "ir para o fast"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://fast.com"
+   }
+  ]
+ },
+ {
+  "id": "site.down_detector",
+  "name": "Down Detector",
+  "category": "site",
+  "description": "Abre https://downdetector.com.br.",
+  "triggers": [
+   "abra o site down detector",
+   "abrir down detector",
+   "entrar no down detector",
+   "ir para o down detector"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://downdetector.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.have_i_been_pwned",
+  "name": "Have I Been Pwned",
+  "category": "site",
+  "description": "Abre https://haveibeenpwned.com.",
+  "triggers": [
+   "abra o site have i been pwned",
+   "abrir have i been pwned",
+   "entrar no have i been pwned",
+   "ir para o have i been pwned"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://haveibeenpwned.com"
+   }
+  ]
+ },
+ {
+  "id": "site.virustotal",
+  "name": "VirusTotal",
+  "category": "site",
+  "description": "Abre https://www.virustotal.com.",
+  "triggers": [
+   "abra o site virustotal",
+   "abrir virustotal",
+   "entrar no virustotal",
+   "ir para o virustotal"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.virustotal.com"
+   }
+  ]
+ },
+ {
+  "id": "site.meu_ip",
+  "name": "Meu IP",
+  "category": "site",
+  "description": "Abre https://www.whatismyip.com.",
+  "triggers": [
+   "abra o site meu ip",
+   "abrir meu ip",
+   "entrar no meu ip",
+   "ir para o meu ip"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.whatismyip.com"
+   }
+  ]
+ },
+ {
+  "id": "site.time_and_date",
+  "name": "Time and Date",
+  "category": "site",
+  "description": "Abre https://www.timeanddate.com.",
+  "triggers": [
+   "abra o site time and date",
+   "abrir time and date",
+   "entrar no time and date",
+   "ir para o time and date"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.timeanddate.com"
+   }
+  ]
+ },
+ {
+  "id": "site.letras",
+  "name": "Letras",
+  "category": "site",
+  "description": "Abre https://www.letras.mus.br.",
+  "triggers": [
+   "abra o site letras",
+   "abrir letras",
+   "entrar no letras",
+   "ir para o letras"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.letras.mus.br"
+   }
+  ]
+ },
+ {
+  "id": "site.cifra_club",
+  "name": "Cifra Club",
+  "category": "site",
+  "description": "Abre https://www.cifraclub.com.br.",
+  "triggers": [
+   "abra o site cifra club",
+   "abrir cifra club",
+   "entrar no cifra club",
+   "ir para o cifra club"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.cifraclub.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.genius",
+  "name": "Genius",
+  "category": "site",
+  "description": "Abre https://genius.com.",
+  "triggers": [
+   "abra o site genius",
+   "abrir genius",
+   "entrar no genius",
+   "ir para o genius"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://genius.com"
+   }
+  ]
+ },
+ {
+  "id": "site.shazam_web",
+  "name": "Shazam Web",
+  "category": "site",
+  "description": "Abre https://www.shazam.com.",
+  "triggers": [
+   "abra o site shazam web",
+   "abrir shazam web",
+   "entrar no shazam web",
+   "ir para o shazam web"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.shazam.com"
+   }
+  ]
+ },
+ {
+  "id": "site.last_fm",
+  "name": "Last.fm",
+  "category": "site",
+  "description": "Abre https://www.last.fm.",
+  "triggers": [
+   "abra o site last.fm",
+   "abrir last.fm",
+   "entrar no last.fm",
+   "ir para o last.fm"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.last.fm"
+   }
+  ]
+ },
+ {
+  "id": "site.tudogostoso",
+  "name": "TudoGostoso",
+  "category": "site",
+  "description": "Abre https://www.tudogostoso.com.br.",
+  "triggers": [
+   "abra o site tudogostoso",
+   "abrir tudogostoso",
+   "entrar no tudogostoso",
+   "ir para o tudogostoso"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.tudogostoso.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.panelinha",
+  "name": "Panelinha",
+  "category": "site",
+  "description": "Abre https://panelinha.com.br.",
+  "triggers": [
+   "abra o site panelinha",
+   "abrir panelinha",
+   "entrar no panelinha",
+   "ir para o panelinha"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://panelinha.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.receitas_nestle",
+  "name": "Receitas Nestlé",
+  "category": "site",
+  "description": "Abre https://www.receitasnestle.com.br.",
+  "triggers": [
+   "abra o site receitas nestlé",
+   "abrir receitas nestlé",
+   "entrar no receitas nestlé",
+   "ir para o receitas nestlé"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.receitasnestle.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.tabela_taco",
+  "name": "Tabela TACO",
+  "category": "site",
+  "description": "Abre https://www.tbca.net.br.",
+  "triggers": [
+   "abra o site tabela taco",
+   "abrir tabela taco",
+   "entrar no tabela taco",
+   "ir para o tabela taco"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.tbca.net.br"
+   }
+  ]
+ },
+ {
+  "id": "site.myfitnesspal",
+  "name": "MyFitnessPal",
+  "category": "site",
+  "description": "Abre https://www.myfitnesspal.com.",
+  "triggers": [
+   "abra o site myfitnesspal",
+   "abrir myfitnesspal",
+   "entrar no myfitnesspal",
+   "ir para o myfitnesspal"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.myfitnesspal.com"
+   }
+  ]
+ },
+ {
+  "id": "site.strava",
+  "name": "Strava",
+  "category": "site",
+  "description": "Abre https://www.strava.com.",
+  "triggers": [
+   "abra o site strava",
+   "abrir strava",
+   "entrar no strava",
+   "ir para o strava"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.strava.com"
+   }
+  ]
+ },
+ {
+  "id": "site.calculadora_imc",
+  "name": "Calculadora IMC",
+  "category": "site",
+  "description": "Abre https://www.calculoimc.com.br.",
+  "triggers": [
+   "abra o site calculadora imc",
+   "abrir calculadora imc",
+   "entrar no calculadora imc",
+   "ir para o calculadora imc"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.calculoimc.com.br"
+   }
+  ]
+ },
+ {
+  "id": "site.hevy",
+  "name": "Hevy",
+  "category": "site",
+  "description": "Abre https://www.hevyapp.com.",
+  "triggers": [
+   "abra o site hevy",
+   "abrir hevy",
+   "entrar no hevy",
+   "ir para o hevy"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.hevyapp.com"
+   }
+  ]
+ },
+ {
+  "id": "site.medium",
+  "name": "Medium",
+  "category": "site",
+  "description": "Abre https://medium.com.",
+  "triggers": [
+   "abra o site medium",
+   "abrir medium",
+   "entrar no medium",
+   "ir para o medium"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://medium.com"
+   }
+  ]
+ },
+ {
+  "id": "site.substack",
+  "name": "Substack",
+  "category": "site",
+  "description": "Abre https://substack.com.",
+  "triggers": [
+   "abra o site substack",
+   "abrir substack",
+   "entrar no substack",
+   "ir para o substack"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://substack.com"
+   }
+  ]
+ },
+ {
+  "id": "site.dev_to",
+  "name": "Dev.to",
+  "category": "site",
+  "description": "Abre https://dev.to.",
+  "triggers": [
+   "abra o site dev.to",
+   "abrir dev.to",
+   "entrar no dev.to",
+   "ir para o dev.to"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://dev.to"
+   }
+  ]
+ },
+ {
+  "id": "site.product_hunt",
+  "name": "Product Hunt",
+  "category": "site",
+  "description": "Abre https://www.producthunt.com.",
+  "triggers": [
+   "abra o site product hunt",
+   "abrir product hunt",
+   "entrar no product hunt",
+   "ir para o product hunt"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.producthunt.com"
+   }
+  ]
+ },
+ {
+  "id": "site.indie_hackers",
+  "name": "Indie Hackers",
+  "category": "site",
+  "description": "Abre https://www.indiehackers.com.",
+  "triggers": [
+   "abra o site indie hackers",
+   "abrir indie hackers",
+   "entrar no indie hackers",
+   "ir para o indie hackers"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.indiehackers.com"
+   }
+  ]
+ },
+ {
+  "id": "site.quora",
+  "name": "Quora",
+  "category": "site",
+  "description": "Abre https://www.quora.com.",
+  "triggers": [
+   "abra o site quora",
+   "abrir quora",
+   "entrar no quora",
+   "ir para o quora"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.quora.com"
+   }
+  ]
+ },
+ {
+  "id": "site.archive_org",
+  "name": "Archive.org",
+  "category": "site",
+  "description": "Abre https://archive.org.",
+  "triggers": [
+   "abra o site archive.org",
+   "abrir archive.org",
+   "entrar no archive.org",
+   "ir para o archive.org"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://archive.org"
+   }
+  ]
+ }
+]

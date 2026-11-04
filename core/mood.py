@@ -22,21 +22,13 @@ for the assistant's tone, not a diagnosis, and the model is told so.
 
 from __future__ import annotations
 
-import json
-import sys
 import threading
-from pathlib import Path
 
 import numpy as np
+from core.storage import base_dir, read_json, write_json
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-MOOD_FILE = _base_dir() / "memory" / "mood.json"
+MOOD_FILE = base_dir() / "memory" / "mood.json"
 SR = 16000
 _MIN_TURNS = 20
 _ALPHA = 0.05          # baseline adapts slowly, so one bad day does not become "normal"
@@ -81,15 +73,14 @@ def features(pcm: np.ndarray) -> dict | None:
 
 
 def _load() -> dict:
-    try:
-        return json.loads(MOOD_FILE.read_text(encoding="utf-8"))
-    except Exception:
-        return {"turns": 0, "mean": {}, "var": {}, "last": "neutral"}
+    d = read_json(MOOD_FILE, {})
+    for key, value in (("turns", 0), ("mean", {}), ("var", {}), ("last", "neutral")):
+        d.setdefault(key, value)
+    return d
 
 
 def _save(d: dict) -> None:
-    MOOD_FILE.parent.mkdir(parents=True, exist_ok=True)
-    MOOD_FILE.write_text(json.dumps(d), encoding="utf-8")
+    write_json(MOOD_FILE, d, indent=None)
 
 
 def assess(pcm: np.ndarray) -> dict:

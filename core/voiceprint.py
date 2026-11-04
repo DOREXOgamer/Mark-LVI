@@ -31,13 +31,12 @@ THE LOCK
 from __future__ import annotations
 
 import json
-import sys
 import threading
 import time
 from collections import deque
-from pathlib import Path
 
 import numpy as np
+from core.storage import base_dir, read_json, write_json
 
 SAMPLE_RATE = 16000
 
@@ -62,13 +61,7 @@ _ENROLL_MAX  = 90.0     # give up after this long
 _CHUNK_S     = 3.0      # enrolment is split into chunks to calibrate the threshold
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-PRINTS_FILE = _base_dir() / "memory" / "voiceprints.json"
+PRINTS_FILE = base_dir() / "memory" / "voiceprints.json"
 
 _buf: deque = deque()            # (monotonic time, int16 block)
 _buf_lock = threading.Lock()
@@ -170,21 +163,13 @@ def voiced_seconds(pcm: np.ndarray) -> float:
 # ─────────────────────────────────────────────────────────────────────────────
 
 def _load() -> dict:
-    try:
-        data = json.loads(PRINTS_FILE.read_text(encoding="utf-8"))
-        if isinstance(data, dict):
-            data.setdefault("people", {})
-            return data
-    except Exception:
-        pass
-    return {"people": {}, "owner": "", "lock": False}
+    data = read_json(PRINTS_FILE, {"people": {}, "owner": "", "lock": False})
+    data.setdefault("people", {})
+    return data
 
 
 def _save(data: dict) -> None:
-    PRINTS_FILE.parent.mkdir(parents=True, exist_ok=True)
-    tmp = PRINTS_FILE.with_suffix(".tmp")
-    tmp.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-    tmp.replace(PRINTS_FILE)
+    write_json(PRINTS_FILE, data, indent=None)
 
 
 def people() -> list[str]:
@@ -331,7 +316,7 @@ def enrolling() -> bool:
     return _collect is not None
 
 
-REFUSALS_FILE = _base_dir() / "memory" / "voice_lock_log.json"
+REFUSALS_FILE = base_dir() / "memory" / "voice_lock_log.json"
 
 
 def _log_refusal(tool: str, action: str | None, voice: str) -> None:

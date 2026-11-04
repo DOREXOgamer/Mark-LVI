@@ -21,10 +21,8 @@ Index: memory/docs_index.json (git-ignored — it contains your documents' text)
 
 from __future__ import annotations
 
-import json
 import math
 import re
-import sys
 import threading
 import time
 import unicodedata
@@ -32,15 +30,10 @@ from collections import Counter
 from pathlib import Path
 
 from core import outcome
+from core.storage import base_dir, read_json, write_json
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-INDEX_FILE = _base_dir() / "memory" / "docs_index.json"
+INDEX_FILE = base_dir() / "memory" / "docs_index.json"
 
 _TEXT_EXT = {".txt", ".md", ".markdown", ".csv", ".json", ".log", ".rtf", ".html",
              ".htm", ".xml", ".ini", ".py", ".js", ".ts", ".java", ".c", ".cpp", ".cs"}
@@ -138,18 +131,12 @@ def _load() -> dict:
     global _cache
     if _cache is not None:
         return _cache
-    try:
-        _cache = json.loads(INDEX_FILE.read_text(encoding="utf-8"))
-    except Exception:
-        _cache = {"folders": [], "docs": {}}
+    _cache = read_json(INDEX_FILE, {"folders": [], "docs": {}})
     return _cache
 
 
 def _save(data: dict) -> None:
-    INDEX_FILE.parent.mkdir(parents=True, exist_ok=True)
-    tmp = INDEX_FILE.with_suffix(".tmp")
-    tmp.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-    tmp.replace(INDEX_FILE)
+    write_json(INDEX_FILE, data, indent=None)
 
 
 def _scan(folder: Path) -> list[Path]:

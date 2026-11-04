@@ -16,21 +16,14 @@ follow the leaflet or a pharmacist, never a dose of the model's own.
 from __future__ import annotations
 
 import json
-import sys
 import threading
 import time
-from pathlib import Path
 
 from core import outcome
+from core.storage import base_dir, read_json, write_json
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-LIST_FILE = _base_dir() / "memory" / "shopping.json"
+LIST_FILE = base_dir() / "memory" / "shopping.json"
 _lock = threading.Lock()
 
 _PROMPTS = {
@@ -49,16 +42,11 @@ _PROMPTS = {
 
 
 def _load() -> list[dict]:
-    try:
-        d = json.loads(LIST_FILE.read_text(encoding="utf-8"))
-        return d if isinstance(d, list) else []
-    except Exception:
-        return []
+    return read_json(LIST_FILE, [])
 
 
 def _save(items: list[dict]) -> None:
-    LIST_FILE.parent.mkdir(parents=True, exist_ok=True)
-    LIST_FILE.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
+    write_json(LIST_FILE, items)
 
 
 def _frame_jpeg(player) -> bytes:

@@ -1,0 +1,1617 @@
+[
+ {
+  "id": "settings.configuracoes",
+  "name": "Configurações",
+  "category": "settings",
+  "description": "Abre a página Configurações das Configurações do Windows.",
+  "triggers": [
+   "abra configurações nas configurações",
+   "abrir configurações de configurações",
+   "configurações de configurações"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:"
+   }
+  ]
+ },
+ {
+  "id": "settings.tela",
+  "name": "Tela",
+  "category": "settings",
+  "description": "Abre a página Tela das Configurações do Windows.",
+  "triggers": [
+   "abra tela nas configurações",
+   "abrir configurações de tela",
+   "configurações de tela"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:display"
+   }
+  ]
+ },
+ {
+  "id": "settings.som",
+  "name": "Som",
+  "category": "settings",
+  "description": "Abre a página Som das Configurações do Windows.",
+  "triggers": [
+   "abra som nas configurações",
+   "abrir configurações de som",
+   "configurações de som"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:sound"
+   }
+  ]
+ },
+ {
+  "id": "settings.dispositivos_de_som",
+  "name": "Dispositivos de som",
+  "category": "settings",
+  "description": "Abre a página Dispositivos de som das Configurações do Windows.",
+  "triggers": [
+   "abra dispositivos de som nas configurações",
+   "abrir configurações de dispositivos de som",
+   "configurações de dispositivos de som"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:sound-devices"
+   }
+  ]
+ },
+ {
+  "id": "settings.volume_por_aplicativo",
+  "name": "Volume por aplicativo",
+  "category": "settings",
+  "description": "Abre a página Volume por aplicativo das Configurações do Windows.",
+  "triggers": [
+   "abra volume por aplicativo nas configurações",
+   "abrir configurações de volume por aplicativo",
+   "configurações de volume por aplicativo"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:apps-volume"
+   }
+  ]
+ },
+ {
+  "id": "settings.notificacoes",
+  "name": "Notificações",
+  "category": "settings",
+  "description": "Abre a página Notificações das Configurações do Windows.",
+  "triggers": [
+   "abra notificações nas configurações",
+   "abrir configurações de notificações",
+   "configurações de notificações"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:notifications"
+   }
+  ]
+ },
+ {
+  "id": "settings.foco",
+  "name": "Foco",
+  "category": "settings",
+  "description": "Abre a página Foco das Configurações do Windows.",
+  "triggers": [
+   "abra foco nas configurações",
+   "abrir configurações de foco",
+   "configurações de foco"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:quiethours"
+   }
+  ]
+ },
+ {
+  "id": "settings.energia_e_bateria",
+  "name": "Energia e bateria",
+  "category": "settings",
+  "description": "Abre a página Energia e bateria das Configurações do Windows.",
+  "triggers": [
+   "abra energia e bateria nas configurações",
+   "abrir configurações de energia e bateria",
+   "configurações de energia e bateria"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:powersleep"
+   }
+  ]
+ },
+ {
+  "id": "settings.bateria",
+  "name": "Bateria",
+  "category": "settings",
+  "description": "Abre a página Bateria das Configurações do Windows.",
+  "triggers": [
+   "abra bateria nas configurações",
+   "abrir configurações de bateria",
+   "configurações de bateria"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:batterysaver"
+   }
+  ]
+ },
+ {
+  "id": "settings.armazenamento",
+  "name": "Armazenamento",
+  "category": "settings",
+  "description": "Abre a página Armazenamento das Configurações do Windows.",
+  "triggers": [
+   "abra armazenamento nas configurações",
+   "abrir configurações de armazenamento",
+   "configurações de armazenamento"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:storagesense"
+   }
+  ]
+ },
+ {
+  "id": "settings.multitarefa",
+  "name": "Multitarefa",
+  "category": "settings",
+  "description": "Abre a página Multitarefa das Configurações do Windows.",
+  "triggers": [
+   "abra multitarefa nas configurações",
+   "abrir configurações de multitarefa",
+   "configurações de multitarefa"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:multitasking"
+   }
+  ]
+ },
+ {
+  "id": "settings.area_de_transferencia",
+  "name": "Área de transferência",
+  "category": "settings",
+  "description": "Abre a página Área de transferência das Configurações do Windows.",
+  "triggers": [
+   "abra área de transferência nas configurações",
+   "abrir configurações de área de transferência",
+   "configurações de área de transferência"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:clipboard"
+   }
+  ]
+ },
+ {
+  "id": "settings.area_de_trabalho_remota",
+  "name": "Área de trabalho remota",
+  "category": "settings",
+  "description": "Abre a página Área de trabalho remota das Configurações do Windows.",
+  "triggers": [
+   "abra área de trabalho remota nas configurações",
+   "abrir configurações de área de trabalho remota",
+   "configurações de área de trabalho remota"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:remotedesktop"
+   }
+  ]
+ },
+ {
+  "id": "settings.sobre_o_computador",
+  "name": "Sobre o computador",
+  "category": "settings",
+  "description": "Abre a página Sobre o computador das Configurações do Windows.",
+  "triggers": [
+   "abra sobre o computador nas configurações",
+   "abrir configurações de sobre o computador",
+   "configurações de sobre o computador"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:about"
+   }
+  ]
+ },
+ {
+  "id": "settings.ativacao_do_windows",
+  "name": "Ativação do Windows",
+  "category": "settings",
+  "description": "Abre a página Ativação do Windows das Configurações do Windows.",
+  "triggers": [
+   "abra ativação do windows nas configurações",
+   "abrir configurações de ativação do windows",
+   "configurações de ativação do windows"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:activation"
+   }
+  ]
+ },
+ {
+  "id": "settings.solucao_de_problemas",
+  "name": "Solução de problemas",
+  "category": "settings",
+  "description": "Abre a página Solução de problemas das Configurações do Windows.",
+  "triggers": [
+   "abra solução de problemas nas configurações",
+   "abrir configurações de solução de problemas",
+   "configurações de solução de problemas"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:troubleshoot"
+   }
+  ]
+ },
+ {
+  "id": "settings.recuperacao",
+  "name": "Recuperação",
+  "category": "settings",
+  "description": "Abre a página Recuperação das Configurações do Windows.",
+  "triggers": [
+   "abra recuperação nas configurações",
+   "abrir configurações de recuperação",
+   "configurações de recuperação"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:recovery"
+   }
+  ]
+ },
+ {
+  "id": "settings.projetar_nesta_tela",
+  "name": "Projetar nesta tela",
+  "category": "settings",
+  "description": "Abre a página Projetar nesta tela das Configurações do Windows.",
+  "triggers": [
+   "abra projetar nesta tela nas configurações",
+   "abrir configurações de projetar nesta tela",
+   "configurações de projetar nesta tela"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:project"
+   }
+  ]
+ },
+ {
+  "id": "settings.bluetooth",
+  "name": "Bluetooth",
+  "category": "settings",
+  "description": "Abre a página Bluetooth das Configurações do Windows.",
+  "triggers": [
+   "abra bluetooth nas configurações",
+   "abrir configurações de bluetooth",
+   "configurações de bluetooth"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:bluetooth"
+   }
+  ]
+ },
+ {
+  "id": "settings.impressoras",
+  "name": "Impressoras",
+  "category": "settings",
+  "description": "Abre a página Impressoras das Configurações do Windows.",
+  "triggers": [
+   "abra impressoras nas configurações",
+   "abrir configurações de impressoras",
+   "configurações de impressoras"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:printers"
+   }
+  ]
+ },
+ {
+  "id": "settings.mouse",
+  "name": "Mouse",
+  "category": "settings",
+  "description": "Abre a página Mouse das Configurações do Windows.",
+  "triggers": [
+   "abra mouse nas configurações",
+   "abrir configurações de mouse",
+   "configurações de mouse"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:mousetouchpad"
+   }
+  ]
+ },
+ {
+  "id": "settings.touchpad",
+  "name": "Touchpad",
+  "category": "settings",
+  "description": "Abre a página Touchpad das Configurações do Windows.",
+  "triggers": [
+   "abra touchpad nas configurações",
+   "abrir configurações de touchpad",
+   "configurações de touchpad"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:devices-touchpad"
+   }
+  ]
+ },
+ {
+  "id": "settings.caneta_e_windows_ink",
+  "name": "Caneta e Windows Ink",
+  "category": "settings",
+  "description": "Abre a página Caneta e Windows Ink das Configurações do Windows.",
+  "triggers": [
+   "abra caneta e windows ink nas configurações",
+   "abrir configurações de caneta e windows ink",
+   "configurações de caneta e windows ink"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:pen"
+   }
+  ]
+ },
+ {
+  "id": "settings.reproducao_automatica",
+  "name": "Reprodução automática",
+  "category": "settings",
+  "description": "Abre a página Reprodução automática das Configurações do Windows.",
+  "triggers": [
+   "abra reprodução automática nas configurações",
+   "abrir configurações de reprodução automática",
+   "configurações de reprodução automática"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:autoplay"
+   }
+  ]
+ },
+ {
+  "id": "settings.usb",
+  "name": "USB",
+  "category": "settings",
+  "description": "Abre a página USB das Configurações do Windows.",
+  "triggers": [
+   "abra usb nas configurações",
+   "abrir configurações de usb",
+   "configurações de usb"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:usb"
+   }
+  ]
+ },
+ {
+  "id": "settings.cameras",
+  "name": "Câmeras",
+  "category": "settings",
+  "description": "Abre a página Câmeras das Configurações do Windows.",
+  "triggers": [
+   "abra câmeras nas configurações",
+   "abrir configurações de câmeras",
+   "configurações de câmeras"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:camera"
+   }
+  ]
+ },
+ {
+  "id": "settings.wi_fi",
+  "name": "Wi-Fi",
+  "category": "settings",
+  "description": "Abre a página Wi-Fi das Configurações do Windows.",
+  "triggers": [
+   "abra wi-fi nas configurações",
+   "abrir configurações de wi-fi",
+   "configurações de wi-fi"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:network-wifi"
+   }
+  ]
+ },
+ {
+  "id": "settings.ethernet",
+  "name": "Ethernet",
+  "category": "settings",
+  "description": "Abre a página Ethernet das Configurações do Windows.",
+  "triggers": [
+   "abra ethernet nas configurações",
+   "abrir configurações de ethernet",
+   "configurações de ethernet"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:network-ethernet"
+   }
+  ]
+ },
+ {
+  "id": "settings.status_da_rede",
+  "name": "Status da rede",
+  "category": "settings",
+  "description": "Abre a página Status da rede das Configurações do Windows.",
+  "triggers": [
+   "abra status da rede nas configurações",
+   "abrir configurações de status da rede",
+   "configurações de status da rede"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:network-status"
+   }
+  ]
+ },
+ {
+  "id": "settings.vpn",
+  "name": "VPN",
+  "category": "settings",
+  "description": "Abre a página VPN das Configurações do Windows.",
+  "triggers": [
+   "abra vpn nas configurações",
+   "abrir configurações de vpn",
+   "configurações de vpn"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:network-vpn"
+   }
+  ]
+ },
+ {
+  "id": "settings.modo_aviao",
+  "name": "Modo avião",
+  "category": "settings",
+  "description": "Abre a página Modo avião das Configurações do Windows.",
+  "triggers": [
+   "abra modo avião nas configurações",
+   "abrir configurações de modo avião",
+   "configurações de modo avião"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:network-airplanemode"
+   }
+  ]
+ },
+ {
+  "id": "settings.hotspot_movel",
+  "name": "Hotspot móvel",
+  "category": "settings",
+  "description": "Abre a página Hotspot móvel das Configurações do Windows.",
+  "triggers": [
+   "abra hotspot móvel nas configurações",
+   "abrir configurações de hotspot móvel",
+   "configurações de hotspot móvel"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:network-mobilehotspot"
+   }
+  ]
+ },
+ {
+  "id": "settings.proxy",
+  "name": "Proxy",
+  "category": "settings",
+  "description": "Abre a página Proxy das Configurações do Windows.",
+  "triggers": [
+   "abra proxy nas configurações",
+   "abrir configurações de proxy",
+   "configurações de proxy"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:network-proxy"
+   }
+  ]
+ },
+ {
+  "id": "settings.uso_de_dados",
+  "name": "Uso de dados",
+  "category": "settings",
+  "description": "Abre a página Uso de dados das Configurações do Windows.",
+  "triggers": [
+   "abra uso de dados nas configurações",
+   "abrir configurações de uso de dados",
+   "configurações de uso de dados"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:datausage"
+   }
+  ]
+ },
+ {
+  "id": "settings.configuracoes_avancadas_de_rede",
+  "name": "Configurações avançadas de rede",
+  "category": "settings",
+  "description": "Abre a página Configurações avançadas de rede das Configurações do Windows.",
+  "triggers": [
+   "abra configurações avançadas de rede nas configurações",
+   "abrir configurações de configurações avançadas de rede",
+   "configurações de configurações avançadas de rede"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:network-advancedsettings"
+   }
+  ]
+ },
+ {
+  "id": "settings.personalizacao",
+  "name": "Personalização",
+  "category": "settings",
+  "description": "Abre a página Personalização das Configurações do Windows.",
+  "triggers": [
+   "abra personalização nas configurações",
+   "abrir configurações de personalização",
+   "configurações de personalização"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:personalization"
+   }
+  ]
+ },
+ {
+  "id": "settings.plano_de_fundo",
+  "name": "Plano de fundo",
+  "category": "settings",
+  "description": "Abre a página Plano de fundo das Configurações do Windows.",
+  "triggers": [
+   "abra plano de fundo nas configurações",
+   "abrir configurações de plano de fundo",
+   "configurações de plano de fundo"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:personalization-background"
+   }
+  ]
+ },
+ {
+  "id": "settings.cores",
+  "name": "Cores",
+  "category": "settings",
+  "description": "Abre a página Cores das Configurações do Windows.",
+  "triggers": [
+   "abra cores nas configurações",
+   "abrir configurações de cores",
+   "configurações de cores"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:colors"
+   }
+  ]
+ },
+ {
+  "id": "settings.temas",
+  "name": "Temas",
+  "category": "settings",
+  "description": "Abre a página Temas das Configurações do Windows.",
+  "triggers": [
+   "abra temas nas configurações",
+   "abrir configurações de temas",
+   "configurações de temas"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:themes"
+   }
+  ]
+ },
+ {
+  "id": "settings.tela_de_bloqueio",
+  "name": "Tela de bloqueio",
+  "category": "settings",
+  "description": "Abre a página Tela de bloqueio das Configurações do Windows.",
+  "triggers": [
+   "abra tela de bloqueio nas configurações",
+   "abrir configurações de tela de bloqueio",
+   "configurações de tela de bloqueio"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:lockscreen"
+   }
+  ]
+ },
+ {
+  "id": "settings.iniciar",
+  "name": "Iniciar",
+  "category": "settings",
+  "description": "Abre a página Iniciar das Configurações do Windows.",
+  "triggers": [
+   "abra iniciar nas configurações",
+   "abrir configurações de iniciar",
+   "configurações de iniciar"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:personalization-start"
+   }
+  ]
+ },
+ {
+  "id": "settings.barra_de_tarefas",
+  "name": "Barra de tarefas",
+  "category": "settings",
+  "description": "Abre a página Barra de tarefas das Configurações do Windows.",
+  "triggers": [
+   "abra barra de tarefas nas configurações",
+   "abrir configurações de barra de tarefas",
+   "configurações de barra de tarefas"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:taskbar"
+   }
+  ]
+ },
+ {
+  "id": "settings.fontes",
+  "name": "Fontes",
+  "category": "settings",
+  "description": "Abre a página Fontes das Configurações do Windows.",
+  "triggers": [
+   "abra fontes nas configurações",
+   "abrir configurações de fontes",
+   "configurações de fontes"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:fonts"
+   }
+  ]
+ },
+ {
+  "id": "settings.teclado_virtual",
+  "name": "Teclado virtual",
+  "category": "settings",
+  "description": "Abre a página Teclado virtual das Configurações do Windows.",
+  "triggers": [
+   "abra teclado virtual nas configurações",
+   "abrir configurações de teclado virtual",
+   "configurações de teclado virtual"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:personalization-touchkeyboard"
+   }
+  ]
+ },
+ {
+  "id": "settings.aplicativos_instalados",
+  "name": "Aplicativos instalados",
+  "category": "settings",
+  "description": "Abre a página Aplicativos instalados das Configurações do Windows.",
+  "triggers": [
+   "abra aplicativos instalados nas configurações",
+   "abrir configurações de aplicativos instalados",
+   "configurações de aplicativos instalados"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:appsfeatures"
+   }
+  ]
+ },
+ {
+  "id": "settings.aplicativos_padrao",
+  "name": "Aplicativos padrão",
+  "category": "settings",
+  "description": "Abre a página Aplicativos padrão das Configurações do Windows.",
+  "triggers": [
+   "abra aplicativos padrão nas configurações",
+   "abrir configurações de aplicativos padrão",
+   "configurações de aplicativos padrão"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:defaultapps"
+   }
+  ]
+ },
+ {
+  "id": "settings.aplicativos_de_inicializacao",
+  "name": "Aplicativos de inicialização",
+  "category": "settings",
+  "description": "Abre a página Aplicativos de inicialização das Configurações do Windows.",
+  "triggers": [
+   "abra aplicativos de inicialização nas configurações",
+   "abrir configurações de aplicativos de inicialização",
+   "configurações de aplicativos de inicialização"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:startupapps"
+   }
+  ]
+ },
+ {
+  "id": "settings.recursos_opcionais",
+  "name": "Recursos opcionais",
+  "category": "settings",
+  "description": "Abre a página Recursos opcionais das Configurações do Windows.",
+  "triggers": [
+   "abra recursos opcionais nas configurações",
+   "abrir configurações de recursos opcionais",
+   "configurações de recursos opcionais"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:optionalfeatures"
+   }
+  ]
+ },
+ {
+  "id": "settings.mapas_offline",
+  "name": "Mapas offline",
+  "category": "settings",
+  "description": "Abre a página Mapas offline das Configurações do Windows.",
+  "triggers": [
+   "abra mapas offline nas configurações",
+   "abrir configurações de mapas offline",
+   "configurações de mapas offline"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:maps"
+   }
+  ]
+ },
+ {
+  "id": "settings.reproducao_de_video",
+  "name": "Reprodução de vídeo",
+  "category": "settings",
+  "description": "Abre a página Reprodução de vídeo das Configurações do Windows.",
+  "triggers": [
+   "abra reprodução de vídeo nas configurações",
+   "abrir configurações de reprodução de vídeo",
+   "configurações de reprodução de vídeo"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:videoplayback"
+   }
+  ]
+ },
+ {
+  "id": "settings.contas",
+  "name": "Contas",
+  "category": "settings",
+  "description": "Abre a página Contas das Configurações do Windows.",
+  "triggers": [
+   "abra contas nas configurações",
+   "abrir configurações de contas",
+   "configurações de contas"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:accounts"
+   }
+  ]
+ },
+ {
+  "id": "settings.suas_informacoes",
+  "name": "Suas informações",
+  "category": "settings",
+  "description": "Abre a página Suas informações das Configurações do Windows.",
+  "triggers": [
+   "abra suas informações nas configurações",
+   "abrir configurações de suas informações",
+   "configurações de suas informações"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:yourinfo"
+   }
+  ]
+ },
+ {
+  "id": "settings.email_e_contas",
+  "name": "Email e contas",
+  "category": "settings",
+  "description": "Abre a página Email e contas das Configurações do Windows.",
+  "triggers": [
+   "abra email e contas nas configurações",
+   "abrir configurações de email e contas",
+   "configurações de email e contas"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:emailandaccounts"
+   }
+  ]
+ },
+ {
+  "id": "settings.opcoes_de_entrada",
+  "name": "Opções de entrada",
+  "category": "settings",
+  "description": "Abre a página Opções de entrada das Configurações do Windows.",
+  "triggers": [
+   "abra opções de entrada nas configurações",
+   "abrir configurações de opções de entrada",
+   "configurações de opções de entrada"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:signinoptions"
+   }
+  ]
+ },
+ {
+  "id": "settings.windows_hello",
+  "name": "Windows Hello",
+  "category": "settings",
+  "description": "Abre a página Windows Hello das Configurações do Windows.",
+  "triggers": [
+   "abra windows hello nas configurações",
+   "abrir configurações de windows hello",
+   "configurações de windows hello"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:signinoptions-launchfaceenrollment"
+   }
+  ]
+ },
+ {
+  "id": "settings.familia_e_outros_usuarios",
+  "name": "Família e outros usuários",
+  "category": "settings",
+  "description": "Abre a página Família e outros usuários das Configurações do Windows.",
+  "triggers": [
+   "abra família e outros usuários nas configurações",
+   "abrir configurações de família e outros usuários",
+   "configurações de família e outros usuários"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:otherusers"
+   }
+  ]
+ },
+ {
+  "id": "settings.backup_do_windows",
+  "name": "Backup do Windows",
+  "category": "settings",
+  "description": "Abre a página Backup do Windows das Configurações do Windows.",
+  "triggers": [
+   "abra backup do windows nas configurações",
+   "abrir configurações de backup do windows",
+   "configurações de backup do windows"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:backup"
+   }
+  ]
+ },
+ {
+  "id": "settings.data_e_hora",
+  "name": "Data e hora",
+  "category": "settings",
+  "description": "Abre a página Data e hora das Configurações do Windows.",
+  "triggers": [
+   "abra data e hora nas configurações",
+   "abrir configurações de data e hora",
+   "configurações de data e hora"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:dateandtime"
+   }
+  ]
+ },
+ {
+  "id": "settings.regiao",
+  "name": "Região",
+  "category": "settings",
+  "description": "Abre a página Região das Configurações do Windows.",
+  "triggers": [
+   "abra região nas configurações",
+   "abrir configurações de região",
+   "configurações de região"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:regionformatting"
+   }
+  ]
+ },
+ {
+  "id": "settings.idioma",
+  "name": "Idioma",
+  "category": "settings",
+  "description": "Abre a página Idioma das Configurações do Windows.",
+  "triggers": [
+   "abra idioma nas configurações",
+   "abrir configurações de idioma",
+   "configurações de idioma"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:regionlanguage"
+   }
+  ]
+ },
+ {
+  "id": "settings.digitacao",
+  "name": "Digitação",
+  "category": "settings",
+  "description": "Abre a página Digitação das Configurações do Windows.",
+  "triggers": [
+   "abra digitação nas configurações",
+   "abrir configurações de digitação",
+   "configurações de digitação"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:typing"
+   }
+  ]
+ },
+ {
+  "id": "settings.fala",
+  "name": "Fala",
+  "category": "settings",
+  "description": "Abre a página Fala das Configurações do Windows.",
+  "triggers": [
+   "abra fala nas configurações",
+   "abrir configurações de fala",
+   "configurações de fala"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:speech"
+   }
+  ]
+ },
+ {
+  "id": "settings.jogos",
+  "name": "Jogos",
+  "category": "settings",
+  "description": "Abre a página Jogos das Configurações do Windows.",
+  "triggers": [
+   "abra jogos nas configurações",
+   "abrir configurações de jogos",
+   "configurações de jogos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:gaming-gamebar"
+   }
+  ]
+ },
+ {
+  "id": "settings.capturas_de_jogos",
+  "name": "Capturas de jogos",
+  "category": "settings",
+  "description": "Abre a página Capturas de jogos das Configurações do Windows.",
+  "triggers": [
+   "abra capturas de jogos nas configurações",
+   "abrir configurações de capturas de jogos",
+   "configurações de capturas de jogos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:gaming-gamedvr"
+   }
+  ]
+ },
+ {
+  "id": "settings.modo_de_jogo",
+  "name": "Modo de jogo",
+  "category": "settings",
+  "description": "Abre a página Modo de jogo das Configurações do Windows.",
+  "triggers": [
+   "abra modo de jogo nas configurações",
+   "abrir configurações de modo de jogo",
+   "configurações de modo de jogo"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:gaming-gamemode"
+   }
+  ]
+ },
+ {
+  "id": "settings.acessibilidade",
+  "name": "Acessibilidade",
+  "category": "settings",
+  "description": "Abre a página Acessibilidade das Configurações do Windows.",
+  "triggers": [
+   "abra acessibilidade nas configurações",
+   "abrir configurações de acessibilidade",
+   "configurações de acessibilidade"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:easeofaccess"
+   }
+  ]
+ },
+ {
+  "id": "settings.tamanho_do_texto",
+  "name": "Tamanho do texto",
+  "category": "settings",
+  "description": "Abre a página Tamanho do texto das Configurações do Windows.",
+  "triggers": [
+   "abra tamanho do texto nas configurações",
+   "abrir configurações de tamanho do texto",
+   "configurações de tamanho do texto"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:easeofaccess-display"
+   }
+  ]
+ },
+ {
+  "id": "settings.ponteiro_do_mouse",
+  "name": "Ponteiro do mouse",
+  "category": "settings",
+  "description": "Abre a página Ponteiro do mouse das Configurações do Windows.",
+  "triggers": [
+   "abra ponteiro do mouse nas configurações",
+   "abrir configurações de ponteiro do mouse",
+   "configurações de ponteiro do mouse"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:easeofaccess-mousepointer"
+   }
+  ]
+ },
+ {
+  "id": "settings.lupa_nas_configuracoes",
+  "name": "Lupa nas configurações",
+  "category": "settings",
+  "description": "Abre a página Lupa nas configurações das Configurações do Windows.",
+  "triggers": [
+   "abra lupa nas configurações nas configurações",
+   "abrir configurações de lupa nas configurações",
+   "configurações de lupa nas configurações"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:easeofaccess-magnifier"
+   }
+  ]
+ },
+ {
+  "id": "settings.alto_contraste",
+  "name": "Alto contraste",
+  "category": "settings",
+  "description": "Abre a página Alto contraste das Configurações do Windows.",
+  "triggers": [
+   "abra alto contraste nas configurações",
+   "abrir configurações de alto contraste",
+   "configurações de alto contraste"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:easeofaccess-highcontrast"
+   }
+  ]
+ },
+ {
+  "id": "settings.narrador_nas_configuracoes",
+  "name": "Narrador nas configurações",
+  "category": "settings",
+  "description": "Abre a página Narrador nas configurações das Configurações do Windows.",
+  "triggers": [
+   "abra narrador nas configurações nas configurações",
+   "abrir configurações de narrador nas configurações",
+   "configurações de narrador nas configurações"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:easeofaccess-narrator"
+   }
+  ]
+ },
+ {
+  "id": "settings.legendas",
+  "name": "Legendas",
+  "category": "settings",
+  "description": "Abre a página Legendas das Configurações do Windows.",
+  "triggers": [
+   "abra legendas nas configurações",
+   "abrir configurações de legendas",
+   "configurações de legendas"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:easeofaccess-closedcaptioning"
+   }
+  ]
+ },
+ {
+  "id": "settings.filtros_de_cor",
+  "name": "Filtros de cor",
+  "category": "settings",
+  "description": "Abre a página Filtros de cor das Configurações do Windows.",
+  "triggers": [
+   "abra filtros de cor nas configurações",
+   "abrir configurações de filtros de cor",
+   "configurações de filtros de cor"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:easeofaccess-colorfilter"
+   }
+  ]
+ },
+ {
+  "id": "settings.teclado_acessivel",
+  "name": "Teclado acessível",
+  "category": "settings",
+  "description": "Abre a página Teclado acessível das Configurações do Windows.",
+  "triggers": [
+   "abra teclado acessível nas configurações",
+   "abrir configurações de teclado acessível",
+   "configurações de teclado acessível"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:easeofaccess-keyboard"
+   }
+  ]
+ },
+ {
+  "id": "settings.controle_por_voz",
+  "name": "Controle por voz",
+  "category": "settings",
+  "description": "Abre a página Controle por voz das Configurações do Windows.",
+  "triggers": [
+   "abra controle por voz nas configurações",
+   "abrir configurações de controle por voz",
+   "configurações de controle por voz"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:easeofaccess-speechrecognition"
+   }
+  ]
+ },
+ {
+  "id": "settings.privacidade",
+  "name": "Privacidade",
+  "category": "settings",
+  "description": "Abre a página Privacidade das Configurações do Windows.",
+  "triggers": [
+   "abra privacidade nas configurações",
+   "abrir configurações de privacidade",
+   "configurações de privacidade"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:privacy"
+   }
+  ]
+ },
+ {
+  "id": "settings.permissao_de_localizacao",
+  "name": "Permissão de localização",
+  "category": "settings",
+  "description": "Abre a página Permissão de localização das Configurações do Windows.",
+  "triggers": [
+   "abra permissão de localização nas configurações",
+   "abrir configurações de permissão de localização",
+   "configurações de permissão de localização"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:privacy-location"
+   }
+  ]
+ },
+ {
+  "id": "settings.permissao_de_camera",
+  "name": "Permissão de câmera",
+  "category": "settings",
+  "description": "Abre a página Permissão de câmera das Configurações do Windows.",
+  "triggers": [
+   "abra permissão de câmera nas configurações",
+   "abrir configurações de permissão de câmera",
+   "configurações de permissão de câmera"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:privacy-webcam"
+   }
+  ]
+ },
+ {
+  "id": "settings.permissao_de_microfone",
+  "name": "Permissão de microfone",
+  "category": "settings",
+  "description": "Abre a página Permissão de microfone das Configurações do Windows.",
+  "triggers": [
+   "abra permissão de microfone nas configurações",
+   "abrir configurações de permissão de microfone",
+   "configurações de permissão de microfone"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:privacy-microphone"
+   }
+  ]
+ },
+ {
+  "id": "settings.permissao_de_notificacoes",
+  "name": "Permissão de notificações",
+  "category": "settings",
+  "description": "Abre a página Permissão de notificações das Configurações do Windows.",
+  "triggers": [
+   "abra permissão de notificações nas configurações",
+   "abrir configurações de permissão de notificações",
+   "configurações de permissão de notificações"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:privacy-notifications"
+   }
+  ]
+ },
+ {
+  "id": "settings.historico_de_atividades",
+  "name": "Histórico de atividades",
+  "category": "settings",
+  "description": "Abre a página Histórico de atividades das Configurações do Windows.",
+  "triggers": [
+   "abra histórico de atividades nas configurações",
+   "abrir configurações de histórico de atividades",
+   "configurações de histórico de atividades"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:privacy-activityhistory"
+   }
+  ]
+ },
+ {
+  "id": "settings.diagnostico_e_comentarios",
+  "name": "Diagnóstico e comentários",
+  "category": "settings",
+  "description": "Abre a página Diagnóstico e comentários das Configurações do Windows.",
+  "triggers": [
+   "abra diagnóstico e comentários nas configurações",
+   "abrir configurações de diagnóstico e comentários",
+   "configurações de diagnóstico e comentários"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:privacy-feedback"
+   }
+  ]
+ },
+ {
+  "id": "settings.permissao_de_contatos",
+  "name": "Permissão de contatos",
+  "category": "settings",
+  "description": "Abre a página Permissão de contatos das Configurações do Windows.",
+  "triggers": [
+   "abra permissão de contatos nas configurações",
+   "abrir configurações de permissão de contatos",
+   "configurações de permissão de contatos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:privacy-contacts"
+   }
+  ]
+ },
+ {
+  "id": "settings.permissao_de_calendario",
+  "name": "Permissão de calendário",
+  "category": "settings",
+  "description": "Abre a página Permissão de calendário das Configurações do Windows.",
+  "triggers": [
+   "abra permissão de calendário nas configurações",
+   "abrir configurações de permissão de calendário",
+   "configurações de permissão de calendário"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:privacy-calendar"
+   }
+  ]
+ },
+ {
+  "id": "settings.permissao_de_arquivos",
+  "name": "Permissão de arquivos",
+  "category": "settings",
+  "description": "Abre a página Permissão de arquivos das Configurações do Windows.",
+  "triggers": [
+   "abra permissão de arquivos nas configurações",
+   "abrir configurações de permissão de arquivos",
+   "configurações de permissão de arquivos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:privacy-documents"
+   }
+  ]
+ },
+ {
+  "id": "settings.windows_update",
+  "name": "Windows Update",
+  "category": "settings",
+  "description": "Abre a página Windows Update das Configurações do Windows.",
+  "triggers": [
+   "abra windows update nas configurações",
+   "abrir configurações de windows update",
+   "configurações de windows update"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:windowsupdate"
+   }
+  ]
+ },
+ {
+  "id": "settings.historico_de_atualizacoes",
+  "name": "Histórico de atualizações",
+  "category": "settings",
+  "description": "Abre a página Histórico de atualizações das Configurações do Windows.",
+  "triggers": [
+   "abra histórico de atualizações nas configurações",
+   "abrir configurações de histórico de atualizações",
+   "configurações de histórico de atualizações"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:windowsupdate-history"
+   }
+  ]
+ },
+ {
+  "id": "settings.opcoes_avancadas_de_atualizacao",
+  "name": "Opções avançadas de atualização",
+  "category": "settings",
+  "description": "Abre a página Opções avançadas de atualização das Configurações do Windows.",
+  "triggers": [
+   "abra opções avançadas de atualização nas configurações",
+   "abrir configurações de opções avançadas de atualização",
+   "configurações de opções avançadas de atualização"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:windowsupdate-options"
+   }
+  ]
+ },
+ {
+  "id": "settings.windows_insider",
+  "name": "Windows Insider",
+  "category": "settings",
+  "description": "Abre a página Windows Insider das Configurações do Windows.",
+  "triggers": [
+   "abra windows insider nas configurações",
+   "abrir configurações de windows insider",
+   "configurações de windows insider"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:windowsinsider"
+   }
+  ]
+ },
+ {
+  "id": "settings.seguranca_do_windows",
+  "name": "Segurança do Windows",
+  "category": "settings",
+  "description": "Abre a página Segurança do Windows das Configurações do Windows.",
+  "triggers": [
+   "abra segurança do windows nas configurações",
+   "abrir configurações de segurança do windows",
+   "configurações de segurança do windows"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:windowsdefender"
+   }
+  ]
+ },
+ {
+  "id": "settings.para_desenvolvedores",
+  "name": "Para desenvolvedores",
+  "category": "settings",
+  "description": "Abre a página Para desenvolvedores das Configurações do Windows.",
+  "triggers": [
+   "abra para desenvolvedores nas configurações",
+   "abrir configurações de para desenvolvedores",
+   "configurações de para desenvolvedores"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:developers"
+   }
+  ]
+ },
+ {
+  "id": "settings.localizar_meu_dispositivo",
+  "name": "Localizar meu dispositivo",
+  "category": "settings",
+  "description": "Abre a página Localizar meu dispositivo das Configurações do Windows.",
+  "triggers": [
+   "abra localizar meu dispositivo nas configurações",
+   "abrir configurações de localizar meu dispositivo",
+   "configurações de localizar meu dispositivo"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:findmydevice"
+   }
+  ]
+ },
+ {
+  "id": "settings.luz_noturna",
+  "name": "Luz noturna",
+  "category": "settings",
+  "description": "Abre a página Luz noturna das Configurações do Windows.",
+  "triggers": [
+   "abra luz noturna nas configurações",
+   "abrir configurações de luz noturna",
+   "configurações de luz noturna"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:nightlight"
+   }
+  ]
+ },
+ {
+  "id": "settings.graficos",
+  "name": "Gráficos",
+  "category": "settings",
+  "description": "Abre a página Gráficos das Configurações do Windows.",
+  "triggers": [
+   "abra gráficos nas configurações",
+   "abrir configurações de gráficos",
+   "configurações de gráficos"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:display-advancedgraphics"
+   }
+  ]
+ },
+ {
+  "id": "settings.hdr",
+  "name": "HDR",
+  "category": "settings",
+  "description": "Abre a página HDR das Configurações do Windows.",
+  "triggers": [
+   "abra hdr nas configurações",
+   "abrir configurações de hdr",
+   "configurações de hdr"
+  ],
+  "steps": [
+   {
+    "kind": "uri",
+    "value": "ms-settings:display-hdr"
+   }
+  ]
+ }
+]

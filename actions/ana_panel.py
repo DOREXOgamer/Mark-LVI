@@ -10,28 +10,16 @@ records anything of its own.
 
 from __future__ import annotations
 
-import json
-import sys
-from pathlib import Path
 
 from core import outcome
+from core.storage import base_dir, read_json
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-BASE = _base_dir()
+BASE = base_dir()
 MEM = BASE / "memory"
 
 
-def _read(path: Path, default):
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
-        return default
+_read = read_json
 
 
 def _section(title: str, lines: list[str]) -> str:

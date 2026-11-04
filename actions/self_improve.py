@@ -47,15 +47,10 @@ from pathlib import Path
 
 from core import confirm, gemini, outcome
 from core.undo import push_undo
+from core.storage import base_dir
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-BASE_DIR    = _base_dir()
+BASE_DIR    = base_dir()
 PLUGINS_DIR = BASE_DIR / "plugins"
 ACTIONS_DIR = BASE_DIR / "actions"
 BACKUP_DIR  = BASE_DIR / "backups" / "self_improve"

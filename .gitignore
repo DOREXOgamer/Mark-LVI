@@ -48,6 +48,8 @@ memory/shopping.json
 memory/finance.json
 memory/self_test.json
 memory/voice_lock_log.json
+# What the 3D modelling action learned and made (actions/modeling_3d.py)
+memory/modeling3d.json
 # Face models downloaded on first use (~38 MB)
 models/
 

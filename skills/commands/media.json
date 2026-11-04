@@ -1,0 +1,210 @@
+[
+ {
+  "id": "media.tocar_ou_pausar",
+  "name": "Tocar ou pausar",
+  "category": "media",
+  "description": "Tocar ou pausar.",
+  "triggers": [
+   "ana tocar ou pausar",
+   "tocar ou pausar"
+  ],
+  "steps": [
+   {
+    "kind": "press",
+    "value": "playpause"
+   }
+  ]
+ },
+ {
+  "id": "media.proxima_musica",
+  "name": "Próxima música",
+  "category": "media",
+  "description": "Próxima música.",
+  "triggers": [
+   "ana próxima música",
+   "próxima música"
+  ],
+  "steps": [
+   {
+    "kind": "press",
+    "value": "nexttrack"
+   }
+  ]
+ },
+ {
+  "id": "media.musica_anterior",
+  "name": "Música anterior",
+  "category": "media",
+  "description": "Música anterior.",
+  "triggers": [
+   "ana música anterior",
+   "música anterior"
+  ],
+  "steps": [
+   {
+    "kind": "press",
+    "value": "prevtrack"
+   }
+  ]
+ },
+ {
+  "id": "media.parar_musica",
+  "name": "Parar música",
+  "category": "media",
+  "description": "Parar música.",
+  "triggers": [
+   "ana parar música",
+   "parar música"
+  ],
+  "steps": [
+   {
+    "kind": "press",
+    "value": "stop"
+   }
+  ]
+ },
+ {
+  "id": "media.aumentar_volume",
+  "name": "Aumentar volume",
+  "category": "media",
+  "description": "Aumentar volume.",
+  "triggers": [
+   "ana aumentar volume",
+   "aumentar volume"
+  ],
+  "steps": [
+   {
+    "kind": "press",
+    "value": "volumeup"
+   }
+  ]
+ },
+ {
+  "id": "media.diminuir_volume",
+  "name": "Diminuir volume",
+  "category": "media",
+  "description": "Diminuir volume.",
+  "triggers": [
+   "ana diminuir volume",
+   "diminuir volume"
+  ],
+  "steps": [
+   {
+    "kind": "press",
+    "value": "volumedown"
+   }
+  ]
+ },
+ {
+  "id": "media.silenciar",
+  "name": "Silenciar",
+  "category": "media",
+  "description": "Silenciar.",
+  "triggers": [
+   "ana silenciar",
+   "silenciar"
+  ],
+  "steps": [
+   {
+    "kind": "press",
+    "value": "volumemute"
+   }
+  ]
+ },
+ {
+  "id": "media.volume_no_maximo",
+  "name": "Volume no máximo",
+  "category": "media",
+  "description": "Volume no máximo.",
+  "triggers": [
+   "ana volume no máximo",
+   "volume no máximo"
+  ],
+  "steps": [
+   {
+    "kind": "volume",
+    "value": "100"
+   }
+  ]
+ },
+ {
+  "id": "media.volume_alto",
+  "name": "Volume alto",
+  "category": "media",
+  "description": "Volume alto.",
+  "triggers": [
+   "ana volume alto",
+   "volume alto"
+  ],
+  "steps": [
+   {
+    "kind": "volume",
+    "value": "80"
+   }
+  ]
+ },
+ {
+  "id": "media.volume_medio",
+  "name": "Volume médio",
+  "category": "media",
+  "description": "Volume médio.",
+  "triggers": [
+   "ana volume médio",
+   "volume médio"
+  ],
+  "steps": [
+   {
+    "kind": "volume",
+    "value": "50"
+   }
+  ]
+ },
+ {
+  "id": "media.volume_baixo",
+  "name": "Volume baixo",
+  "category": "media",
+  "description": "Volume baixo.",
+  "triggers": [
+   "ana volume baixo",
+   "volume baixo"
+  ],
+  "steps": [
+   {
+    "kind": "volume",
+    "value": "25"
+   }
+  ]
+ },
+ {
+  "id": "media.volume_minimo",
+  "name": "Volume mínimo",
+  "category": "media",
+  "description": "Volume mínimo.",
+  "triggers": [
+   "ana volume mínimo",
+   "volume mínimo"
+  ],
+  "steps": [
+   {
+    "kind": "volume",
+    "value": "5"
+   }
+  ]
+ },
+ {
+  "id": "media.volume_zero",
+  "name": "Volume zero",
+  "category": "media",
+  "description": "Volume zero.",
+  "triggers": [
+   "ana volume zero",
+   "volume zero"
+  ],
+  "steps": [
+   {
+    "kind": "volume",
+    "value": "0"
+   }
+  ]
+ }
+]

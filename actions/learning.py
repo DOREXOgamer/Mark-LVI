@@ -23,45 +23,28 @@ Kept in memory/learning.json (git-ignored).
 
 from __future__ import annotations
 
-import json
 import re
-import sys
 import threading
 import time
-from pathlib import Path
 
 from core import outcome
+from core.storage import base_dir, read_json, write_json
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-LEARNING_FILE = _base_dir() / "memory" / "learning.json"
+LEARNING_FILE = base_dir() / "memory" / "learning.json"
 _lock = threading.Lock()
 _MAX_WISHES = 50
 
 
 def _load() -> dict:
-    try:
-        data = json.loads(LEARNING_FILE.read_text(encoding="utf-8"))
-        if isinstance(data, dict):
-            data.setdefault("wishes", [])
-            data.setdefault("learned", [])
-            data.setdefault("corrections", [])
-            return data
-    except Exception:
-        pass
-    return {"wishes": [], "learned": [], "corrections": []}
+    data = read_json(LEARNING_FILE, {})
+    for key in ("wishes", "learned", "corrections"):
+        data.setdefault(key, [])
+    return data
 
 
 def _save(data: dict) -> None:
-    LEARNING_FILE.parent.mkdir(parents=True, exist_ok=True)
-    tmp = LEARNING_FILE.with_suffix(".tmp")
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(LEARNING_FILE)
+    write_json(LEARNING_FILE, data)
 
 
 def pending_wishes(limit: int = 3) -> list[dict]:

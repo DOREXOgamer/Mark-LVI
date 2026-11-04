@@ -40,6 +40,9 @@ yt-dlp
 # ── Automation / input control ────────────────────────────────────────────────
 pyautogui
 pyperclip
+# IANA time zones for plugins/fusos_horarios.py — Windows' Python ships without
+# them, and without this the plugin falls back to offsets that ignore DST.
+tzdata
 
 # ── Vision & media ────────────────────────────────────────────────────────────
 pillow>=10,<13

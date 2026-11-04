@@ -30,25 +30,17 @@ AUTOMATIC TRIGGERS ("Ana, rode a rotina trabalho nos dias úteis às 8h")
 
 from __future__ import annotations
 
-import json
 import re
-import sys
 import threading
 import time
 import webbrowser
 from datetime import datetime
-from pathlib import Path
 
 from core import outcome
+from core.storage import base_dir, read_json, write_json
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-ROUTINES_FILE = _base_dir() / "memory" / "routines.json"
+ROUTINES_FILE = base_dir() / "memory" / "routines.json"
 _KINDS = ("app", "close", "url", "volume", "wait")
 _DAYS = {"seg": 0, "ter": 1, "qua": 2, "qui": 3, "sex": 4, "sab": 5, "sáb": 5, "dom": 6}
 _lock = threading.Lock()
@@ -60,17 +52,11 @@ def _key(name: str) -> str:
 
 
 def _load() -> dict:
-    try:
-        return json.loads(ROUTINES_FILE.read_text(encoding="utf-8"))
-    except Exception:
-        return {}
+    return read_json(ROUTINES_FILE, {})
 
 
 def _save(data: dict) -> None:
-    ROUTINES_FILE.parent.mkdir(parents=True, exist_ok=True)
-    tmp = ROUTINES_FILE.with_suffix(".tmp")
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(ROUTINES_FILE)
+    write_json(ROUTINES_FILE, data)
 
 
 def _parse_step(raw: str) -> tuple[str, str] | None:

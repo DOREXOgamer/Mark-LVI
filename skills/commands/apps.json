@@ -1,0 +1,3962 @@
+[
+ {
+  "id": "app.google_chrome",
+  "name": "Google Chrome",
+  "category": "app",
+  "description": "Abre o Google Chrome.",
+  "triggers": [
+   "abra o google chrome",
+   "abre o google chrome",
+   "abrir google chrome",
+   "iniciar google chrome"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Google Chrome"
+   }
+  ]
+ },
+ {
+  "id": "app.firefox",
+  "name": "Firefox",
+  "category": "app",
+  "description": "Abre o Firefox.",
+  "triggers": [
+   "abra o firefox",
+   "abre o firefox",
+   "abrir firefox",
+   "iniciar firefox"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Firefox"
+   }
+  ]
+ },
+ {
+  "id": "app.microsoft_edge",
+  "name": "Microsoft Edge",
+  "category": "app",
+  "description": "Abre o Microsoft Edge.",
+  "triggers": [
+   "abra o microsoft edge",
+   "abre o microsoft edge",
+   "abrir microsoft edge",
+   "iniciar microsoft edge"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Microsoft Edge"
+   }
+  ]
+ },
+ {
+  "id": "app.opera",
+  "name": "Opera",
+  "category": "app",
+  "description": "Abre o Opera.",
+  "triggers": [
+   "abra o opera",
+   "abre o opera",
+   "abrir opera",
+   "iniciar opera"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Opera"
+   }
+  ]
+ },
+ {
+  "id": "app.opera_gx",
+  "name": "Opera GX",
+  "category": "app",
+  "description": "Abre o Opera GX.",
+  "triggers": [
+   "abra o opera gx",
+   "abre o opera gx",
+   "abrir opera gx",
+   "iniciar opera gx"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Opera GX"
+   }
+  ]
+ },
+ {
+  "id": "app.brave",
+  "name": "Brave",
+  "category": "app",
+  "description": "Abre o Brave.",
+  "triggers": [
+   "abra o brave",
+   "abre o brave",
+   "abrir brave",
+   "iniciar brave"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Brave"
+   }
+  ]
+ },
+ {
+  "id": "app.vivaldi",
+  "name": "Vivaldi",
+  "category": "app",
+  "description": "Abre o Vivaldi.",
+  "triggers": [
+   "abra o vivaldi",
+   "abre o vivaldi",
+   "abrir vivaldi",
+   "iniciar vivaldi"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Vivaldi"
+   }
+  ]
+ },
+ {
+  "id": "app.tor_browser",
+  "name": "Tor Browser",
+  "category": "app",
+  "description": "Abre o Tor Browser.",
+  "triggers": [
+   "abra o tor browser",
+   "abre o tor browser",
+   "abrir tor browser",
+   "iniciar tor browser"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Tor Browser"
+   }
+  ]
+ },
+ {
+  "id": "app.spotify",
+  "name": "Spotify",
+  "category": "app",
+  "description": "Abre o Spotify.",
+  "triggers": [
+   "abra o spotify",
+   "abre o spotify",
+   "abrir spotify",
+   "iniciar spotify"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Spotify"
+   }
+  ]
+ },
+ {
+  "id": "app.deezer",
+  "name": "Deezer",
+  "category": "app",
+  "description": "Abre o Deezer.",
+  "triggers": [
+   "abra o deezer",
+   "abre o deezer",
+   "abrir deezer",
+   "iniciar deezer"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Deezer"
+   }
+  ]
+ },
+ {
+  "id": "app.apple_music",
+  "name": "Apple Music",
+  "category": "app",
+  "description": "Abre o Apple Music.",
+  "triggers": [
+   "abra o apple music",
+   "abre o apple music",
+   "abrir apple music",
+   "iniciar apple music"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Apple Music"
+   }
+  ]
+ },
+ {
+  "id": "app.amazon_music",
+  "name": "Amazon Music",
+  "category": "app",
+  "description": "Abre o Amazon Music.",
+  "triggers": [
+   "abra o amazon music",
+   "abre o amazon music",
+   "abrir amazon music",
+   "iniciar amazon music"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Amazon Music"
+   }
+  ]
+ },
+ {
+  "id": "app.tidal",
+  "name": "Tidal",
+  "category": "app",
+  "description": "Abre o Tidal.",
+  "triggers": [
+   "abra o tidal",
+   "abre o tidal",
+   "abrir tidal",
+   "iniciar tidal"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Tidal"
+   }
+  ]
+ },
+ {
+  "id": "app.vlc",
+  "name": "VLC",
+  "category": "app",
+  "description": "Abre o VLC.",
+  "triggers": [
+   "abra o vlc",
+   "abre o vlc",
+   "abrir vlc",
+   "iniciar vlc"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "VLC"
+   }
+  ]
+ },
+ {
+  "id": "app.windows_media_player",
+  "name": "Windows Media Player",
+  "category": "app",
+  "description": "Abre o Windows Media Player.",
+  "triggers": [
+   "abra o windows media player",
+   "abre o windows media player",
+   "abrir windows media player",
+   "iniciar windows media player"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Windows Media Player"
+   }
+  ]
+ },
+ {
+  "id": "app.foobar2000",
+  "name": "Foobar2000",
+  "category": "app",
+  "description": "Abre o Foobar2000.",
+  "triggers": [
+   "abra o foobar2000",
+   "abre o foobar2000",
+   "abrir foobar2000",
+   "iniciar foobar2000"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Foobar2000"
+   }
+  ]
+ },
+ {
+  "id": "app.audacity",
+  "name": "Audacity",
+  "category": "app",
+  "description": "Abre o Audacity.",
+  "triggers": [
+   "abra o audacity",
+   "abre o audacity",
+   "abrir audacity",
+   "iniciar audacity"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Audacity"
+   }
+  ]
+ },
+ {
+  "id": "app.aimp",
+  "name": "AIMP",
+  "category": "app",
+  "description": "Abre o AIMP.",
+  "triggers": [
+   "abra o aimp",
+   "abre o aimp",
+   "abrir aimp",
+   "iniciar aimp"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "AIMP"
+   }
+  ]
+ },
+ {
+  "id": "app.itunes",
+  "name": "iTunes",
+  "category": "app",
+  "description": "Abre o iTunes.",
+  "triggers": [
+   "abra o itunes",
+   "abre o itunes",
+   "abrir itunes",
+   "iniciar itunes"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "iTunes"
+   }
+  ]
+ },
+ {
+  "id": "app.discord",
+  "name": "Discord",
+  "category": "app",
+  "description": "Abre o Discord.",
+  "triggers": [
+   "abra o discord",
+   "abre o discord",
+   "abrir discord",
+   "iniciar discord"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Discord"
+   }
+  ]
+ },
+ {
+  "id": "app.slack",
+  "name": "Slack",
+  "category": "app",
+  "description": "Abre o Slack.",
+  "triggers": [
+   "abra o slack",
+   "abre o slack",
+   "abrir slack",
+   "iniciar slack"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Slack"
+   }
+  ]
+ },
+ {
+  "id": "app.microsoft_teams",
+  "name": "Microsoft Teams",
+  "category": "app",
+  "description": "Abre o Microsoft Teams.",
+  "triggers": [
+   "abra o microsoft teams",
+   "abre o microsoft teams",
+   "abrir microsoft teams",
+   "iniciar microsoft teams"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Microsoft Teams"
+   }
+  ]
+ },
+ {
+  "id": "app.zoom",
+  "name": "Zoom",
+  "category": "app",
+  "description": "Abre o Zoom.",
+  "triggers": [
+   "abra o zoom",
+   "abre o zoom",
+   "abrir zoom",
+   "iniciar zoom"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Zoom"
+   }
+  ]
+ },
+ {
+  "id": "app.skype",
+  "name": "Skype",
+  "category": "app",
+  "description": "Abre o Skype.",
+  "triggers": [
+   "abra o skype",
+   "abre o skype",
+   "abrir skype",
+   "iniciar skype"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Skype"
+   }
+  ]
+ },
+ {
+  "id": "app.telegram",
+  "name": "Telegram",
+  "category": "app",
+  "description": "Abre o Telegram.",
+  "triggers": [
+   "abra o telegram",
+   "abre o telegram",
+   "abrir telegram",
+   "iniciar telegram"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Telegram"
+   }
+  ]
+ },
+ {
+  "id": "app.whatsapp",
+  "name": "WhatsApp",
+  "category": "app",
+  "description": "Abre o WhatsApp.",
+  "triggers": [
+   "abra o whatsapp",
+   "abre o whatsapp",
+   "abrir whatsapp",
+   "iniciar whatsapp"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "WhatsApp"
+   }
+  ]
+ },
+ {
+  "id": "app.signal",
+  "name": "Signal",
+  "category": "app",
+  "description": "Abre o Signal.",
+  "triggers": [
+   "abra o signal",
+   "abre o signal",
+   "abrir signal",
+   "iniciar signal"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Signal"
+   }
+  ]
+ },
+ {
+  "id": "app.messenger",
+  "name": "Messenger",
+  "category": "app",
+  "description": "Abre o Messenger.",
+  "triggers": [
+   "abra o messenger",
+   "abre o messenger",
+   "abrir messenger",
+   "iniciar messenger"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Messenger"
+   }
+  ]
+ },
+ {
+  "id": "app.element",
+  "name": "Element",
+  "category": "app",
+  "description": "Abre o Element.",
+  "triggers": [
+   "abra o element",
+   "abre o element",
+   "abrir element",
+   "iniciar element"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Element"
+   }
+  ]
+ },
+ {
+  "id": "app.word",
+  "name": "Word",
+  "category": "app",
+  "description": "Abre o Word.",
+  "triggers": [
+   "abra o word",
+   "abre o word",
+   "abrir word",
+   "iniciar word"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Word"
+   }
+  ]
+ },
+ {
+  "id": "app.excel",
+  "name": "Excel",
+  "category": "app",
+  "description": "Abre o Excel.",
+  "triggers": [
+   "abra o excel",
+   "abre o excel",
+   "abrir excel",
+   "iniciar excel"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Excel"
+   }
+  ]
+ },
+ {
+  "id": "app.powerpoint",
+  "name": "PowerPoint",
+  "category": "app",
+  "description": "Abre o PowerPoint.",
+  "triggers": [
+   "abra o powerpoint",
+   "abre o powerpoint",
+   "abrir powerpoint",
+   "iniciar powerpoint"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "PowerPoint"
+   }
+  ]
+ },
+ {
+  "id": "app.outlook",
+  "name": "Outlook",
+  "category": "app",
+  "description": "Abre o Outlook.",
+  "triggers": [
+   "abra o outlook",
+   "abre o outlook",
+   "abrir outlook",
+   "iniciar outlook"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Outlook"
+   }
+  ]
+ },
+ {
+  "id": "app.onenote",
+  "name": "OneNote",
+  "category": "app",
+  "description": "Abre o OneNote.",
+  "triggers": [
+   "abra o onenote",
+   "abre o onenote",
+   "abrir onenote",
+   "iniciar onenote"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "OneNote"
+   }
+  ]
+ },
+ {
+  "id": "app.access",
+  "name": "Access",
+  "category": "app",
+  "description": "Abre o Access.",
+  "triggers": [
+   "abra o access",
+   "abre o access",
+   "abrir access",
+   "iniciar access"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Access"
+   }
+  ]
+ },
+ {
+  "id": "app.publisher",
+  "name": "Publisher",
+  "category": "app",
+  "description": "Abre o Publisher.",
+  "triggers": [
+   "abra o publisher",
+   "abre o publisher",
+   "abrir publisher",
+   "iniciar publisher"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Publisher"
+   }
+  ]
+ },
+ {
+  "id": "app.onedrive",
+  "name": "OneDrive",
+  "category": "app",
+  "description": "Abre o OneDrive.",
+  "triggers": [
+   "abra o onedrive",
+   "abre o onedrive",
+   "abrir onedrive",
+   "iniciar onedrive"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "OneDrive"
+   }
+  ]
+ },
+ {
+  "id": "app.libreoffice_writer",
+  "name": "LibreOffice Writer",
+  "category": "app",
+  "description": "Abre o LibreOffice Writer.",
+  "triggers": [
+   "abra o libreoffice writer",
+   "abre o libreoffice writer",
+   "abrir libreoffice writer",
+   "iniciar libreoffice writer"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "LibreOffice Writer"
+   }
+  ]
+ },
+ {
+  "id": "app.libreoffice_calc",
+  "name": "LibreOffice Calc",
+  "category": "app",
+  "description": "Abre o LibreOffice Calc.",
+  "triggers": [
+   "abra o libreoffice calc",
+   "abre o libreoffice calc",
+   "abrir libreoffice calc",
+   "iniciar libreoffice calc"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "LibreOffice Calc"
+   }
+  ]
+ },
+ {
+  "id": "app.libreoffice_impress",
+  "name": "LibreOffice Impress",
+  "category": "app",
+  "description": "Abre o LibreOffice Impress.",
+  "triggers": [
+   "abra o libreoffice impress",
+   "abre o libreoffice impress",
+   "abrir libreoffice impress",
+   "iniciar libreoffice impress"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "LibreOffice Impress"
+   }
+  ]
+ },
+ {
+  "id": "app.notion",
+  "name": "Notion",
+  "category": "app",
+  "description": "Abre o Notion.",
+  "triggers": [
+   "abra o notion",
+   "abre o notion",
+   "abrir notion",
+   "iniciar notion"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Notion"
+   }
+  ]
+ },
+ {
+  "id": "app.obsidian",
+  "name": "Obsidian",
+  "category": "app",
+  "description": "Abre o Obsidian.",
+  "triggers": [
+   "abra o obsidian",
+   "abre o obsidian",
+   "abrir obsidian",
+   "iniciar obsidian"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Obsidian"
+   }
+  ]
+ },
+ {
+  "id": "app.evernote",
+  "name": "Evernote",
+  "category": "app",
+  "description": "Abre o Evernote.",
+  "triggers": [
+   "abra o evernote",
+   "abre o evernote",
+   "abrir evernote",
+   "iniciar evernote"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Evernote"
+   }
+  ]
+ },
+ {
+  "id": "app.todoist",
+  "name": "Todoist",
+  "category": "app",
+  "description": "Abre o Todoist.",
+  "triggers": [
+   "abra o todoist",
+   "abre o todoist",
+   "abrir todoist",
+   "iniciar todoist"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Todoist"
+   }
+  ]
+ },
+ {
+  "id": "app.trello",
+  "name": "Trello",
+  "category": "app",
+  "description": "Abre o Trello.",
+  "triggers": [
+   "abra o trello",
+   "abre o trello",
+   "abrir trello",
+   "iniciar trello"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Trello"
+   }
+  ]
+ },
+ {
+  "id": "app.microsoft_to_do",
+  "name": "Microsoft To Do",
+  "category": "app",
+  "description": "Abre o Microsoft To Do.",
+  "triggers": [
+   "abra o microsoft to do",
+   "abre o microsoft to do",
+   "abrir microsoft to do",
+   "iniciar microsoft to do"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Microsoft To Do"
+   }
+  ]
+ },
+ {
+  "id": "app.joplin",
+  "name": "Joplin",
+  "category": "app",
+  "description": "Abre o Joplin.",
+  "triggers": [
+   "abra o joplin",
+   "abre o joplin",
+   "abrir joplin",
+   "iniciar joplin"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Joplin"
+   }
+  ]
+ },
+ {
+  "id": "app.logseq",
+  "name": "Logseq",
+  "category": "app",
+  "description": "Abre o Logseq.",
+  "triggers": [
+   "abra o logseq",
+   "abre o logseq",
+   "abrir logseq",
+   "iniciar logseq"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Logseq"
+   }
+  ]
+ },
+ {
+  "id": "app.anki",
+  "name": "Anki",
+  "category": "app",
+  "description": "Abre o Anki.",
+  "triggers": [
+   "abra o anki",
+   "abre o anki",
+   "abrir anki",
+   "iniciar anki"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Anki"
+   }
+  ]
+ },
+ {
+  "id": "app.xmind",
+  "name": "Xmind",
+  "category": "app",
+  "description": "Abre o Xmind.",
+  "triggers": [
+   "abra o xmind",
+   "abre o xmind",
+   "abrir xmind",
+   "iniciar xmind"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Xmind"
+   }
+  ]
+ },
+ {
+  "id": "app.visual_studio_code",
+  "name": "Visual Studio Code",
+  "category": "app",
+  "description": "Abre o Visual Studio Code.",
+  "triggers": [
+   "abra o visual studio code",
+   "abre o visual studio code",
+   "abrir visual studio code",
+   "iniciar visual studio code"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Visual Studio Code"
+   }
+  ]
+ },
+ {
+  "id": "app.visual_studio",
+  "name": "Visual Studio",
+  "category": "app",
+  "description": "Abre o Visual Studio.",
+  "triggers": [
+   "abra o visual studio",
+   "abre o visual studio",
+   "abrir visual studio",
+   "iniciar visual studio"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Visual Studio"
+   }
+  ]
+ },
+ {
+  "id": "app.pycharm",
+  "name": "PyCharm",
+  "category": "app",
+  "description": "Abre o PyCharm.",
+  "triggers": [
+   "abra o pycharm",
+   "abre o pycharm",
+   "abrir pycharm",
+   "iniciar pycharm"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "PyCharm"
+   }
+  ]
+ },
+ {
+  "id": "app.intellij_idea",
+  "name": "IntelliJ IDEA",
+  "category": "app",
+  "description": "Abre o IntelliJ IDEA.",
+  "triggers": [
+   "abra o intellij idea",
+   "abre o intellij idea",
+   "abrir intellij idea",
+   "iniciar intellij idea"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "IntelliJ IDEA"
+   }
+  ]
+ },
+ {
+  "id": "app.webstorm",
+  "name": "WebStorm",
+  "category": "app",
+  "description": "Abre o WebStorm.",
+  "triggers": [
+   "abra o webstorm",
+   "abre o webstorm",
+   "abrir webstorm",
+   "iniciar webstorm"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "WebStorm"
+   }
+  ]
+ },
+ {
+  "id": "app.android_studio",
+  "name": "Android Studio",
+  "category": "app",
+  "description": "Abre o Android Studio.",
+  "triggers": [
+   "abra o android studio",
+   "abre o android studio",
+   "abrir android studio",
+   "iniciar android studio"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Android Studio"
+   }
+  ]
+ },
+ {
+  "id": "app.sublime_text",
+  "name": "Sublime Text",
+  "category": "app",
+  "description": "Abre o Sublime Text.",
+  "triggers": [
+   "abra o sublime text",
+   "abre o sublime text",
+   "abrir sublime text",
+   "iniciar sublime text"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Sublime Text"
+   }
+  ]
+ },
+ {
+  "id": "app.notepad",
+  "name": "Notepad++",
+  "category": "app",
+  "description": "Abre o Notepad++.",
+  "triggers": [
+   "abra o notepad++",
+   "abre o notepad++",
+   "abrir notepad++",
+   "iniciar notepad++"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Notepad++"
+   }
+  ]
+ },
+ {
+  "id": "app.atom",
+  "name": "Atom",
+  "category": "app",
+  "description": "Abre o Atom.",
+  "triggers": [
+   "abra o atom",
+   "abre o atom",
+   "abrir atom",
+   "iniciar atom"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Atom"
+   }
+  ]
+ },
+ {
+  "id": "app.cursor",
+  "name": "Cursor",
+  "category": "app",
+  "description": "Abre o Cursor.",
+  "triggers": [
+   "abra o cursor",
+   "abre o cursor",
+   "abrir cursor",
+   "iniciar cursor"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Cursor"
+   }
+  ]
+ },
+ {
+  "id": "app.git_bash",
+  "name": "Git Bash",
+  "category": "app",
+  "description": "Abre o Git Bash.",
+  "triggers": [
+   "abra o git bash",
+   "abre o git bash",
+   "abrir git bash",
+   "iniciar git bash"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Git Bash"
+   }
+  ]
+ },
+ {
+  "id": "app.github_desktop",
+  "name": "GitHub Desktop",
+  "category": "app",
+  "description": "Abre o GitHub Desktop.",
+  "triggers": [
+   "abra o github desktop",
+   "abre o github desktop",
+   "abrir github desktop",
+   "iniciar github desktop"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "GitHub Desktop"
+   }
+  ]
+ },
+ {
+  "id": "app.docker_desktop",
+  "name": "Docker Desktop",
+  "category": "app",
+  "description": "Abre o Docker Desktop.",
+  "triggers": [
+   "abra o docker desktop",
+   "abre o docker desktop",
+   "abrir docker desktop",
+   "iniciar docker desktop"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Docker Desktop"
+   }
+  ]
+ },
+ {
+  "id": "app.postman",
+  "name": "Postman",
+  "category": "app",
+  "description": "Abre o Postman.",
+  "triggers": [
+   "abra o postman",
+   "abre o postman",
+   "abrir postman",
+   "iniciar postman"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Postman"
+   }
+  ]
+ },
+ {
+  "id": "app.insomnia",
+  "name": "Insomnia",
+  "category": "app",
+  "description": "Abre o Insomnia.",
+  "triggers": [
+   "abra o insomnia",
+   "abre o insomnia",
+   "abrir insomnia",
+   "iniciar insomnia"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Insomnia"
+   }
+  ]
+ },
+ {
+  "id": "app.dbeaver",
+  "name": "DBeaver",
+  "category": "app",
+  "description": "Abre o DBeaver.",
+  "triggers": [
+   "abra o dbeaver",
+   "abre o dbeaver",
+   "abrir dbeaver",
+   "iniciar dbeaver"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "DBeaver"
+   }
+  ]
+ },
+ {
+  "id": "app.mysql_workbench",
+  "name": "MySQL Workbench",
+  "category": "app",
+  "description": "Abre o MySQL Workbench.",
+  "triggers": [
+   "abra o mysql workbench",
+   "abre o mysql workbench",
+   "abrir mysql workbench",
+   "iniciar mysql workbench"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "MySQL Workbench"
+   }
+  ]
+ },
+ {
+  "id": "app.pgadmin",
+  "name": "pgAdmin",
+  "category": "app",
+  "description": "Abre o pgAdmin.",
+  "triggers": [
+   "abra o pgadmin",
+   "abre o pgadmin",
+   "abrir pgadmin",
+   "iniciar pgadmin"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "pgAdmin"
+   }
+  ]
+ },
+ {
+  "id": "app.mongodb_compass",
+  "name": "MongoDB Compass",
+  "category": "app",
+  "description": "Abre o MongoDB Compass.",
+  "triggers": [
+   "abra o mongodb compass",
+   "abre o mongodb compass",
+   "abrir mongodb compass",
+   "iniciar mongodb compass"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "MongoDB Compass"
+   }
+  ]
+ },
+ {
+  "id": "app.windows_terminal",
+  "name": "Windows Terminal",
+  "category": "app",
+  "description": "Abre o Windows Terminal.",
+  "triggers": [
+   "abra o windows terminal",
+   "abre o windows terminal",
+   "abrir windows terminal",
+   "iniciar windows terminal"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Windows Terminal"
+   }
+  ]
+ },
+ {
+  "id": "app.powershell",
+  "name": "PowerShell",
+  "category": "app",
+  "description": "Abre o PowerShell.",
+  "triggers": [
+   "abra o powershell",
+   "abre o powershell",
+   "abrir powershell",
+   "iniciar powershell"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "PowerShell"
+   }
+  ]
+ },
+ {
+  "id": "app.prompt_de_comando",
+  "name": "Prompt de Comando",
+  "category": "app",
+  "description": "Abre o Prompt de Comando.",
+  "triggers": [
+   "abra o prompt de comando",
+   "abre o prompt de comando",
+   "abrir prompt de comando",
+   "iniciar prompt de comando"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Prompt de Comando"
+   }
+  ]
+ },
+ {
+  "id": "app.wsl",
+  "name": "WSL",
+  "category": "app",
+  "description": "Abre o WSL.",
+  "triggers": [
+   "abra o wsl",
+   "abre o wsl",
+   "abrir wsl",
+   "iniciar wsl"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "WSL"
+   }
+  ]
+ },
+ {
+  "id": "app.ubuntu",
+  "name": "Ubuntu",
+  "category": "app",
+  "description": "Abre o Ubuntu.",
+  "triggers": [
+   "abra o ubuntu",
+   "abre o ubuntu",
+   "abrir ubuntu",
+   "iniciar ubuntu"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Ubuntu"
+   }
+  ]
+ },
+ {
+  "id": "app.filezilla",
+  "name": "FileZilla",
+  "category": "app",
+  "description": "Abre o FileZilla.",
+  "triggers": [
+   "abra o filezilla",
+   "abre o filezilla",
+   "abrir filezilla",
+   "iniciar filezilla"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "FileZilla"
+   }
+  ]
+ },
+ {
+  "id": "app.putty",
+  "name": "PuTTY",
+  "category": "app",
+  "description": "Abre o PuTTY.",
+  "triggers": [
+   "abra o putty",
+   "abre o putty",
+   "abrir putty",
+   "iniciar putty"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "PuTTY"
+   }
+  ]
+ },
+ {
+  "id": "app.winscp",
+  "name": "WinSCP",
+  "category": "app",
+  "description": "Abre o WinSCP.",
+  "triggers": [
+   "abra o winscp",
+   "abre o winscp",
+   "abrir winscp",
+   "iniciar winscp"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "WinSCP"
+   }
+  ]
+ },
+ {
+  "id": "app.virtualbox",
+  "name": "VirtualBox",
+  "category": "app",
+  "description": "Abre o VirtualBox.",
+  "triggers": [
+   "abra o virtualbox",
+   "abre o virtualbox",
+   "abrir virtualbox",
+   "iniciar virtualbox"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "VirtualBox"
+   }
+  ]
+ },
+ {
+  "id": "app.vmware_workstation",
+  "name": "VMware Workstation",
+  "category": "app",
+  "description": "Abre o VMware Workstation.",
+  "triggers": [
+   "abra o vmware workstation",
+   "abre o vmware workstation",
+   "abrir vmware workstation",
+   "iniciar vmware workstation"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "VMware Workstation"
+   }
+  ]
+ },
+ {
+  "id": "app.hyper_v_manager",
+  "name": "Hyper-V Manager",
+  "category": "app",
+  "description": "Abre o Hyper-V Manager.",
+  "triggers": [
+   "abra o hyper-v manager",
+   "abre o hyper-v manager",
+   "abrir hyper-v manager",
+   "iniciar hyper-v manager"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Hyper-V Manager"
+   }
+  ]
+ },
+ {
+  "id": "app.blender",
+  "name": "Blender",
+  "category": "app",
+  "description": "Abre o Blender.",
+  "triggers": [
+   "abra o blender",
+   "abre o blender",
+   "abrir blender",
+   "iniciar blender"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Blender"
+   }
+  ]
+ },
+ {
+  "id": "app.unity_hub",
+  "name": "Unity Hub",
+  "category": "app",
+  "description": "Abre o Unity Hub.",
+  "triggers": [
+   "abra o unity hub",
+   "abre o unity hub",
+   "abrir unity hub",
+   "iniciar unity hub"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Unity Hub"
+   }
+  ]
+ },
+ {
+  "id": "app.unreal_engine",
+  "name": "Unreal Engine",
+  "category": "app",
+  "description": "Abre o Unreal Engine.",
+  "triggers": [
+   "abra o unreal engine",
+   "abre o unreal engine",
+   "abrir unreal engine",
+   "iniciar unreal engine"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Unreal Engine"
+   }
+  ]
+ },
+ {
+  "id": "app.godot",
+  "name": "Godot",
+  "category": "app",
+  "description": "Abre o Godot.",
+  "triggers": [
+   "abra o godot",
+   "abre o godot",
+   "abrir godot",
+   "iniciar godot"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Godot"
+   }
+  ]
+ },
+ {
+  "id": "app.gimp",
+  "name": "GIMP",
+  "category": "app",
+  "description": "Abre o GIMP.",
+  "triggers": [
+   "abra o gimp",
+   "abre o gimp",
+   "abrir gimp",
+   "iniciar gimp"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "GIMP"
+   }
+  ]
+ },
+ {
+  "id": "app.inkscape",
+  "name": "Inkscape",
+  "category": "app",
+  "description": "Abre o Inkscape.",
+  "triggers": [
+   "abra o inkscape",
+   "abre o inkscape",
+   "abrir inkscape",
+   "iniciar inkscape"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Inkscape"
+   }
+  ]
+ },
+ {
+  "id": "app.krita",
+  "name": "Krita",
+  "category": "app",
+  "description": "Abre o Krita.",
+  "triggers": [
+   "abra o krita",
+   "abre o krita",
+   "abrir krita",
+   "iniciar krita"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Krita"
+   }
+  ]
+ },
+ {
+  "id": "app.paint_net",
+  "name": "Paint.NET",
+  "category": "app",
+  "description": "Abre o Paint.NET.",
+  "triggers": [
+   "abra o paint.net",
+   "abre o paint.net",
+   "abrir paint.net",
+   "iniciar paint.net"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Paint.NET"
+   }
+  ]
+ },
+ {
+  "id": "app.photoshop",
+  "name": "Photoshop",
+  "category": "app",
+  "description": "Abre o Photoshop.",
+  "triggers": [
+   "abra o photoshop",
+   "abre o photoshop",
+   "abrir photoshop",
+   "iniciar photoshop"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Photoshop"
+   }
+  ]
+ },
+ {
+  "id": "app.illustrator",
+  "name": "Illustrator",
+  "category": "app",
+  "description": "Abre o Illustrator.",
+  "triggers": [
+   "abra o illustrator",
+   "abre o illustrator",
+   "abrir illustrator",
+   "iniciar illustrator"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Illustrator"
+   }
+  ]
+ },
+ {
+  "id": "app.premiere_pro",
+  "name": "Premiere Pro",
+  "category": "app",
+  "description": "Abre o Premiere Pro.",
+  "triggers": [
+   "abra o premiere pro",
+   "abre o premiere pro",
+   "abrir premiere pro",
+   "iniciar premiere pro"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Premiere Pro"
+   }
+  ]
+ },
+ {
+  "id": "app.after_effects",
+  "name": "After Effects",
+  "category": "app",
+  "description": "Abre o After Effects.",
+  "triggers": [
+   "abra o after effects",
+   "abre o after effects",
+   "abrir after effects",
+   "iniciar after effects"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "After Effects"
+   }
+  ]
+ },
+ {
+  "id": "app.lightroom",
+  "name": "Lightroom",
+  "category": "app",
+  "description": "Abre o Lightroom.",
+  "triggers": [
+   "abra o lightroom",
+   "abre o lightroom",
+   "abrir lightroom",
+   "iniciar lightroom"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Lightroom"
+   }
+  ]
+ },
+ {
+  "id": "app.davinci_resolve",
+  "name": "DaVinci Resolve",
+  "category": "app",
+  "description": "Abre o DaVinci Resolve.",
+  "triggers": [
+   "abra o davinci resolve",
+   "abre o davinci resolve",
+   "abrir davinci resolve",
+   "iniciar davinci resolve"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "DaVinci Resolve"
+   }
+  ]
+ },
+ {
+  "id": "app.shotcut",
+  "name": "Shotcut",
+  "category": "app",
+  "description": "Abre o Shotcut.",
+  "triggers": [
+   "abra o shotcut",
+   "abre o shotcut",
+   "abrir shotcut",
+   "iniciar shotcut"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Shotcut"
+   }
+  ]
+ },
+ {
+  "id": "app.kdenlive",
+  "name": "Kdenlive",
+  "category": "app",
+  "description": "Abre o Kdenlive.",
+  "triggers": [
+   "abra o kdenlive",
+   "abre o kdenlive",
+   "abrir kdenlive",
+   "iniciar kdenlive"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Kdenlive"
+   }
+  ]
+ },
+ {
+  "id": "app.obs_studio",
+  "name": "OBS Studio",
+  "category": "app",
+  "description": "Abre o OBS Studio.",
+  "triggers": [
+   "abra o obs studio",
+   "abre o obs studio",
+   "abrir obs studio",
+   "iniciar obs studio"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "OBS Studio"
+   }
+  ]
+ },
+ {
+  "id": "app.streamlabs",
+  "name": "Streamlabs",
+  "category": "app",
+  "description": "Abre o Streamlabs.",
+  "triggers": [
+   "abra o streamlabs",
+   "abre o streamlabs",
+   "abrir streamlabs",
+   "iniciar streamlabs"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Streamlabs"
+   }
+  ]
+ },
+ {
+  "id": "app.camtasia",
+  "name": "Camtasia",
+  "category": "app",
+  "description": "Abre o Camtasia.",
+  "triggers": [
+   "abra o camtasia",
+   "abre o camtasia",
+   "abrir camtasia",
+   "iniciar camtasia"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Camtasia"
+   }
+  ]
+ },
+ {
+  "id": "app.capcut",
+  "name": "CapCut",
+  "category": "app",
+  "description": "Abre o CapCut.",
+  "triggers": [
+   "abra o capcut",
+   "abre o capcut",
+   "abrir capcut",
+   "iniciar capcut"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "CapCut"
+   }
+  ]
+ },
+ {
+  "id": "app.figma",
+  "name": "Figma",
+  "category": "app",
+  "description": "Abre o Figma.",
+  "triggers": [
+   "abra o figma",
+   "abre o figma",
+   "abrir figma",
+   "iniciar figma"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Figma"
+   }
+  ]
+ },
+ {
+  "id": "app.canva",
+  "name": "Canva",
+  "category": "app",
+  "description": "Abre o Canva.",
+  "triggers": [
+   "abra o canva",
+   "abre o canva",
+   "abrir canva",
+   "iniciar canva"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Canva"
+   }
+  ]
+ },
+ {
+  "id": "app.affinity_photo",
+  "name": "Affinity Photo",
+  "category": "app",
+  "description": "Abre o Affinity Photo.",
+  "triggers": [
+   "abra o affinity photo",
+   "abre o affinity photo",
+   "abrir affinity photo",
+   "iniciar affinity photo"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Affinity Photo"
+   }
+  ]
+ },
+ {
+  "id": "app.affinity_designer",
+  "name": "Affinity Designer",
+  "category": "app",
+  "description": "Abre o Affinity Designer.",
+  "triggers": [
+   "abra o affinity designer",
+   "abre o affinity designer",
+   "abrir affinity designer",
+   "iniciar affinity designer"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Affinity Designer"
+   }
+  ]
+ },
+ {
+  "id": "app.sketchup",
+  "name": "SketchUp",
+  "category": "app",
+  "description": "Abre o SketchUp.",
+  "triggers": [
+   "abra o sketchup",
+   "abre o sketchup",
+   "abrir sketchup",
+   "iniciar sketchup"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "SketchUp"
+   }
+  ]
+ },
+ {
+  "id": "app.autocad",
+  "name": "AutoCAD",
+  "category": "app",
+  "description": "Abre o AutoCAD.",
+  "triggers": [
+   "abra o autocad",
+   "abre o autocad",
+   "abrir autocad",
+   "iniciar autocad"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "AutoCAD"
+   }
+  ]
+ },
+ {
+  "id": "app.fusion_360",
+  "name": "Fusion 360",
+  "category": "app",
+  "description": "Abre o Fusion 360.",
+  "triggers": [
+   "abra o fusion 360",
+   "abre o fusion 360",
+   "abrir fusion 360",
+   "iniciar fusion 360"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Fusion 360"
+   }
+  ]
+ },
+ {
+  "id": "app.freecad",
+  "name": "FreeCAD",
+  "category": "app",
+  "description": "Abre o FreeCAD.",
+  "triggers": [
+   "abra o freecad",
+   "abre o freecad",
+   "abrir freecad",
+   "iniciar freecad"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "FreeCAD"
+   }
+  ]
+ },
+ {
+  "id": "app.cura",
+  "name": "Cura",
+  "category": "app",
+  "description": "Abre o Cura.",
+  "triggers": [
+   "abra o cura",
+   "abre o cura",
+   "abrir cura",
+   "iniciar cura"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Cura"
+   }
+  ]
+ },
+ {
+  "id": "app.prusaslicer",
+  "name": "PrusaSlicer",
+  "category": "app",
+  "description": "Abre o PrusaSlicer.",
+  "triggers": [
+   "abra o prusaslicer",
+   "abre o prusaslicer",
+   "abrir prusaslicer",
+   "iniciar prusaslicer"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "PrusaSlicer"
+   }
+  ]
+ },
+ {
+  "id": "app.steam",
+  "name": "Steam",
+  "category": "app",
+  "description": "Abre o Steam.",
+  "triggers": [
+   "abra o steam",
+   "abre o steam",
+   "abrir steam",
+   "iniciar steam"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Steam"
+   }
+  ]
+ },
+ {
+  "id": "app.epic_games_launcher",
+  "name": "Epic Games Launcher",
+  "category": "app",
+  "description": "Abre o Epic Games Launcher.",
+  "triggers": [
+   "abra o epic games launcher",
+   "abre o epic games launcher",
+   "abrir epic games launcher",
+   "iniciar epic games launcher"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Epic Games Launcher"
+   }
+  ]
+ },
+ {
+  "id": "app.gog_galaxy",
+  "name": "GOG Galaxy",
+  "category": "app",
+  "description": "Abre o GOG Galaxy.",
+  "triggers": [
+   "abra o gog galaxy",
+   "abre o gog galaxy",
+   "abrir gog galaxy",
+   "iniciar gog galaxy"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "GOG Galaxy"
+   }
+  ]
+ },
+ {
+  "id": "app.battle_net",
+  "name": "Battle.net",
+  "category": "app",
+  "description": "Abre o Battle.net.",
+  "triggers": [
+   "abra o battle.net",
+   "abre o battle.net",
+   "abrir battle.net",
+   "iniciar battle.net"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Battle.net"
+   }
+  ]
+ },
+ {
+  "id": "app.ea_app",
+  "name": "EA App",
+  "category": "app",
+  "description": "Abre o EA App.",
+  "triggers": [
+   "abra o ea app",
+   "abre o ea app",
+   "abrir ea app",
+   "iniciar ea app"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "EA App"
+   }
+  ]
+ },
+ {
+  "id": "app.ubisoft_connect",
+  "name": "Ubisoft Connect",
+  "category": "app",
+  "description": "Abre o Ubisoft Connect.",
+  "triggers": [
+   "abra o ubisoft connect",
+   "abre o ubisoft connect",
+   "abrir ubisoft connect",
+   "iniciar ubisoft connect"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Ubisoft Connect"
+   }
+  ]
+ },
+ {
+  "id": "app.xbox",
+  "name": "Xbox",
+  "category": "app",
+  "description": "Abre o Xbox.",
+  "triggers": [
+   "abra o xbox",
+   "abre o xbox",
+   "abrir xbox",
+   "iniciar xbox"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Xbox"
+   }
+  ]
+ },
+ {
+  "id": "app.riot_client",
+  "name": "Riot Client",
+  "category": "app",
+  "description": "Abre o Riot Client.",
+  "triggers": [
+   "abra o riot client",
+   "abre o riot client",
+   "abrir riot client",
+   "iniciar riot client"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Riot Client"
+   }
+  ]
+ },
+ {
+  "id": "app.minecraft_launcher",
+  "name": "Minecraft Launcher",
+  "category": "app",
+  "description": "Abre o Minecraft Launcher.",
+  "triggers": [
+   "abra o minecraft launcher",
+   "abre o minecraft launcher",
+   "abrir minecraft launcher",
+   "iniciar minecraft launcher"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Minecraft Launcher"
+   }
+  ]
+ },
+ {
+  "id": "app.roblox",
+  "name": "Roblox",
+  "category": "app",
+  "description": "Abre o Roblox.",
+  "triggers": [
+   "abra o roblox",
+   "abre o roblox",
+   "abrir roblox",
+   "iniciar roblox"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Roblox"
+   }
+  ]
+ },
+ {
+  "id": "app.bloco_de_notas",
+  "name": "Bloco de Notas",
+  "category": "app",
+  "description": "Abre o Bloco de Notas.",
+  "triggers": [
+   "abra o bloco de notas",
+   "abre o bloco de notas",
+   "abrir bloco de notas",
+   "iniciar bloco de notas"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Bloco de Notas"
+   }
+  ]
+ },
+ {
+  "id": "app.calculadora",
+  "name": "Calculadora",
+  "category": "app",
+  "description": "Abre o Calculadora.",
+  "triggers": [
+   "abra o calculadora",
+   "abre o calculadora",
+   "abrir calculadora",
+   "iniciar calculadora"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Calculadora"
+   }
+  ]
+ },
+ {
+  "id": "app.paint",
+  "name": "Paint",
+  "category": "app",
+  "description": "Abre o Paint.",
+  "triggers": [
+   "abra o paint",
+   "abre o paint",
+   "abrir paint",
+   "iniciar paint"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Paint"
+   }
+  ]
+ },
+ {
+  "id": "app.paint_3d",
+  "name": "Paint 3D",
+  "category": "app",
+  "description": "Abre o Paint 3D.",
+  "triggers": [
+   "abra o paint 3d",
+   "abre o paint 3d",
+   "abrir paint 3d",
+   "iniciar paint 3d"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Paint 3D"
+   }
+  ]
+ },
+ {
+  "id": "app.ferramenta_de_captura",
+  "name": "Ferramenta de Captura",
+  "category": "app",
+  "description": "Abre o Ferramenta de Captura.",
+  "triggers": [
+   "abra o ferramenta de captura",
+   "abre o ferramenta de captura",
+   "abrir ferramenta de captura",
+   "iniciar ferramenta de captura"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Ferramenta de Captura"
+   }
+  ]
+ },
+ {
+  "id": "app.explorador_de_arquivos",
+  "name": "Explorador de Arquivos",
+  "category": "app",
+  "description": "Abre o Explorador de Arquivos.",
+  "triggers": [
+   "abra o explorador de arquivos",
+   "abre o explorador de arquivos",
+   "abrir explorador de arquivos",
+   "iniciar explorador de arquivos"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Explorador de Arquivos"
+   }
+  ]
+ },
+ {
+  "id": "app.painel_de_controle",
+  "name": "Painel de Controle",
+  "category": "app",
+  "description": "Abre o Painel de Controle.",
+  "triggers": [
+   "abra o painel de controle",
+   "abre o painel de controle",
+   "abrir painel de controle",
+   "iniciar painel de controle"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Painel de Controle"
+   }
+  ]
+ },
+ {
+  "id": "app.gerenciador_de_tarefas",
+  "name": "Gerenciador de Tarefas",
+  "category": "app",
+  "description": "Abre o Gerenciador de Tarefas.",
+  "triggers": [
+   "abra o gerenciador de tarefas",
+   "abre o gerenciador de tarefas",
+   "abrir gerenciador de tarefas",
+   "iniciar gerenciador de tarefas"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Gerenciador de Tarefas"
+   }
+  ]
+ },
+ {
+  "id": "app.configuracoes",
+  "name": "Configurações",
+  "category": "app",
+  "description": "Abre o Configurações.",
+  "triggers": [
+   "abra o configurações",
+   "abre o configurações",
+   "abrir configurações",
+   "iniciar configurações"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Configurações"
+   }
+  ]
+ },
+ {
+  "id": "app.microsoft_store",
+  "name": "Microsoft Store",
+  "category": "app",
+  "description": "Abre o Microsoft Store.",
+  "triggers": [
+   "abra o microsoft store",
+   "abre o microsoft store",
+   "abrir microsoft store",
+   "iniciar microsoft store"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Microsoft Store"
+   }
+  ]
+ },
+ {
+  "id": "app.relogio",
+  "name": "Relógio",
+  "category": "app",
+  "description": "Abre o Relógio.",
+  "triggers": [
+   "abra o relógio",
+   "abre o relógio",
+   "abrir relógio",
+   "iniciar relógio"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Relógio"
+   }
+  ]
+ },
+ {
+  "id": "app.calendario",
+  "name": "Calendário",
+  "category": "app",
+  "description": "Abre o Calendário.",
+  "triggers": [
+   "abra o calendário",
+   "abre o calendário",
+   "abrir calendário",
+   "iniciar calendário"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Calendário"
+   }
+  ]
+ },
+ {
+  "id": "app.mapas",
+  "name": "Mapas",
+  "category": "app",
+  "description": "Abre o Mapas.",
+  "triggers": [
+   "abra o mapas",
+   "abre o mapas",
+   "abrir mapas",
+   "iniciar mapas"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Mapas"
+   }
+  ]
+ },
+ {
+  "id": "app.fotos",
+  "name": "Fotos",
+  "category": "app",
+  "description": "Abre o Fotos.",
+  "triggers": [
+   "abra o fotos",
+   "abre o fotos",
+   "abrir fotos",
+   "iniciar fotos"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Fotos"
+   }
+  ]
+ },
+ {
+  "id": "app.camera",
+  "name": "Câmera",
+  "category": "app",
+  "description": "Abre o Câmera.",
+  "triggers": [
+   "abra o câmera",
+   "abre o câmera",
+   "abrir câmera",
+   "iniciar câmera"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Câmera"
+   }
+  ]
+ },
+ {
+  "id": "app.gravador_de_voz",
+  "name": "Gravador de Voz",
+  "category": "app",
+  "description": "Abre o Gravador de Voz.",
+  "triggers": [
+   "abra o gravador de voz",
+   "abre o gravador de voz",
+   "abrir gravador de voz",
+   "iniciar gravador de voz"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Gravador de Voz"
+   }
+  ]
+ },
+ {
+  "id": "app.clima",
+  "name": "Clima",
+  "category": "app",
+  "description": "Abre o Clima.",
+  "triggers": [
+   "abra o clima",
+   "abre o clima",
+   "abrir clima",
+   "iniciar clima"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Clima"
+   }
+  ]
+ },
+ {
+  "id": "app.noticias",
+  "name": "Notícias",
+  "category": "app",
+  "description": "Abre o Notícias.",
+  "triggers": [
+   "abra o notícias",
+   "abre o notícias",
+   "abrir notícias",
+   "iniciar notícias"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Notícias"
+   }
+  ]
+ },
+ {
+  "id": "app.dicas",
+  "name": "Dicas",
+  "category": "app",
+  "description": "Abre o Dicas.",
+  "triggers": [
+   "abra o dicas",
+   "abre o dicas",
+   "abrir dicas",
+   "iniciar dicas"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Dicas"
+   }
+  ]
+ },
+ {
+  "id": "app.xbox_game_bar",
+  "name": "Xbox Game Bar",
+  "category": "app",
+  "description": "Abre o Xbox Game Bar.",
+  "triggers": [
+   "abra o xbox game bar",
+   "abre o xbox game bar",
+   "abrir xbox game bar",
+   "iniciar xbox game bar"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Xbox Game Bar"
+   }
+  ]
+ },
+ {
+  "id": "app.editor_do_registro",
+  "name": "Editor do Registro",
+  "category": "app",
+  "description": "Abre o Editor do Registro.",
+  "triggers": [
+   "abra o editor do registro",
+   "abre o editor do registro",
+   "abrir editor do registro",
+   "iniciar editor do registro"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Editor do Registro"
+   }
+  ]
+ },
+ {
+  "id": "app.gerenciador_de_dispositivos",
+  "name": "Gerenciador de Dispositivos",
+  "category": "app",
+  "description": "Abre o Gerenciador de Dispositivos.",
+  "triggers": [
+   "abra o gerenciador de dispositivos",
+   "abre o gerenciador de dispositivos",
+   "abrir gerenciador de dispositivos",
+   "iniciar gerenciador de dispositivos"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Gerenciador de Dispositivos"
+   }
+  ]
+ },
+ {
+  "id": "app.gerenciamento_de_disco",
+  "name": "Gerenciamento de Disco",
+  "category": "app",
+  "description": "Abre o Gerenciamento de Disco.",
+  "triggers": [
+   "abra o gerenciamento de disco",
+   "abre o gerenciamento de disco",
+   "abrir gerenciamento de disco",
+   "iniciar gerenciamento de disco"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Gerenciamento de Disco"
+   }
+  ]
+ },
+ {
+  "id": "app.visualizador_de_eventos",
+  "name": "Visualizador de Eventos",
+  "category": "app",
+  "description": "Abre o Visualizador de Eventos.",
+  "triggers": [
+   "abra o visualizador de eventos",
+   "abre o visualizador de eventos",
+   "abrir visualizador de eventos",
+   "iniciar visualizador de eventos"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Visualizador de Eventos"
+   }
+  ]
+ },
+ {
+  "id": "app.monitor_de_recursos",
+  "name": "Monitor de Recursos",
+  "category": "app",
+  "description": "Abre o Monitor de Recursos.",
+  "triggers": [
+   "abra o monitor de recursos",
+   "abre o monitor de recursos",
+   "abrir monitor de recursos",
+   "iniciar monitor de recursos"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Monitor de Recursos"
+   }
+  ]
+ },
+ {
+  "id": "app.informacoes_do_sistema",
+  "name": "Informações do Sistema",
+  "category": "app",
+  "description": "Abre o Informações do Sistema.",
+  "triggers": [
+   "abra o informações do sistema",
+   "abre o informações do sistema",
+   "abrir informações do sistema",
+   "iniciar informações do sistema"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Informações do Sistema"
+   }
+  ]
+ },
+ {
+  "id": "app.servicos",
+  "name": "Serviços",
+  "category": "app",
+  "description": "Abre o Serviços.",
+  "triggers": [
+   "abra o serviços",
+   "abre o serviços",
+   "abrir serviços",
+   "iniciar serviços"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Serviços"
+   }
+  ]
+ },
+ {
+  "id": "app.agendador_de_tarefas",
+  "name": "Agendador de Tarefas",
+  "category": "app",
+  "description": "Abre o Agendador de Tarefas.",
+  "triggers": [
+   "abra o agendador de tarefas",
+   "abre o agendador de tarefas",
+   "abrir agendador de tarefas",
+   "iniciar agendador de tarefas"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Agendador de Tarefas"
+   }
+  ]
+ },
+ {
+  "id": "app.limpeza_de_disco",
+  "name": "Limpeza de Disco",
+  "category": "app",
+  "description": "Abre o Limpeza de Disco.",
+  "triggers": [
+   "abra o limpeza de disco",
+   "abre o limpeza de disco",
+   "abrir limpeza de disco",
+   "iniciar limpeza de disco"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Limpeza de Disco"
+   }
+  ]
+ },
+ {
+  "id": "app.desfragmentador",
+  "name": "Desfragmentador",
+  "category": "app",
+  "description": "Abre o Desfragmentador.",
+  "triggers": [
+   "abra o desfragmentador",
+   "abre o desfragmentador",
+   "abrir desfragmentador",
+   "iniciar desfragmentador"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Desfragmentador"
+   }
+  ]
+ },
+ {
+  "id": "app.lupa",
+  "name": "Lupa",
+  "category": "app",
+  "description": "Abre o Lupa.",
+  "triggers": [
+   "abra o lupa",
+   "abre o lupa",
+   "abrir lupa",
+   "iniciar lupa"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Lupa"
+   }
+  ]
+ },
+ {
+  "id": "app.teclado_virtual",
+  "name": "Teclado Virtual",
+  "category": "app",
+  "description": "Abre o Teclado Virtual.",
+  "triggers": [
+   "abra o teclado virtual",
+   "abre o teclado virtual",
+   "abrir teclado virtual",
+   "iniciar teclado virtual"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Teclado Virtual"
+   }
+  ]
+ },
+ {
+  "id": "app.narrador",
+  "name": "Narrador",
+  "category": "app",
+  "description": "Abre o Narrador.",
+  "triggers": [
+   "abra o narrador",
+   "abre o narrador",
+   "abrir narrador",
+   "iniciar narrador"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Narrador"
+   }
+  ]
+ },
+ {
+  "id": "app.mapa_de_caracteres",
+  "name": "Mapa de Caracteres",
+  "category": "app",
+  "description": "Abre o Mapa de Caracteres.",
+  "triggers": [
+   "abra o mapa de caracteres",
+   "abre o mapa de caracteres",
+   "abrir mapa de caracteres",
+   "iniciar mapa de caracteres"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Mapa de Caracteres"
+   }
+  ]
+ },
+ {
+  "id": "app.conexao_de_area_de_trabalho_remota",
+  "name": "Conexão de Área de Trabalho Remota",
+  "category": "app",
+  "description": "Abre o Conexão de Área de Trabalho Remota.",
+  "triggers": [
+   "abra o conexão de área de trabalho remota",
+   "abre o conexão de área de trabalho remota",
+   "abrir conexão de área de trabalho remota",
+   "iniciar conexão de área de trabalho remota"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Conexão de Área de Trabalho Remota"
+   }
+  ]
+ },
+ {
+  "id": "app.assistencia_rapida",
+  "name": "Assistência Rápida",
+  "category": "app",
+  "description": "Abre o Assistência Rápida.",
+  "triggers": [
+   "abra o assistência rápida",
+   "abre o assistência rápida",
+   "abrir assistência rápida",
+   "iniciar assistência rápida"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Assistência Rápida"
+   }
+  ]
+ },
+ {
+  "id": "app.windows_security",
+  "name": "Windows Security",
+  "category": "app",
+  "description": "Abre o Windows Security.",
+  "triggers": [
+   "abra o windows security",
+   "abre o windows security",
+   "abrir windows security",
+   "iniciar windows security"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Windows Security"
+   }
+  ]
+ },
+ {
+  "id": "app.firewall_do_windows",
+  "name": "Firewall do Windows",
+  "category": "app",
+  "description": "Abre o Firewall do Windows.",
+  "triggers": [
+   "abra o firewall do windows",
+   "abre o firewall do windows",
+   "abrir firewall do windows",
+   "iniciar firewall do windows"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Firewall do Windows"
+   }
+  ]
+ },
+ {
+  "id": "app.backup",
+  "name": "Backup",
+  "category": "app",
+  "description": "Abre o Backup.",
+  "triggers": [
+   "abra o backup",
+   "abre o backup",
+   "abrir backup",
+   "iniciar backup"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Backup"
+   }
+  ]
+ },
+ {
+  "id": "app.restauracao_do_sistema",
+  "name": "Restauração do Sistema",
+  "category": "app",
+  "description": "Abre o Restauração do Sistema.",
+  "triggers": [
+   "abra o restauração do sistema",
+   "abre o restauração do sistema",
+   "abrir restauração do sistema",
+   "iniciar restauração do sistema"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Restauração do Sistema"
+   }
+  ]
+ },
+ {
+  "id": "app.7_zip",
+  "name": "7-Zip",
+  "category": "app",
+  "description": "Abre o 7-Zip.",
+  "triggers": [
+   "abra o 7-zip",
+   "abre o 7-zip",
+   "abrir 7-zip",
+   "iniciar 7-zip"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "7-Zip"
+   }
+  ]
+ },
+ {
+  "id": "app.winrar",
+  "name": "WinRAR",
+  "category": "app",
+  "description": "Abre o WinRAR.",
+  "triggers": [
+   "abra o winrar",
+   "abre o winrar",
+   "abrir winrar",
+   "iniciar winrar"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "WinRAR"
+   }
+  ]
+ },
+ {
+  "id": "app.qbittorrent",
+  "name": "qBittorrent",
+  "category": "app",
+  "description": "Abre o qBittorrent.",
+  "triggers": [
+   "abra o qbittorrent",
+   "abre o qbittorrent",
+   "abrir qbittorrent",
+   "iniciar qbittorrent"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "qBittorrent"
+   }
+  ]
+ },
+ {
+  "id": "app.utorrent",
+  "name": "uTorrent",
+  "category": "app",
+  "description": "Abre o uTorrent.",
+  "triggers": [
+   "abra o utorrent",
+   "abre o utorrent",
+   "abrir utorrent",
+   "iniciar utorrent"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "uTorrent"
+   }
+  ]
+ },
+ {
+  "id": "app.idm",
+  "name": "IDM",
+  "category": "app",
+  "description": "Abre o IDM.",
+  "triggers": [
+   "abra o idm",
+   "abre o idm",
+   "abrir idm",
+   "iniciar idm"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "IDM"
+   }
+  ]
+ },
+ {
+  "id": "app.free_download_manager",
+  "name": "Free Download Manager",
+  "category": "app",
+  "description": "Abre o Free Download Manager.",
+  "triggers": [
+   "abra o free download manager",
+   "abre o free download manager",
+   "abrir free download manager",
+   "iniciar free download manager"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Free Download Manager"
+   }
+  ]
+ },
+ {
+  "id": "app.bitwarden",
+  "name": "Bitwarden",
+  "category": "app",
+  "description": "Abre o Bitwarden.",
+  "triggers": [
+   "abra o bitwarden",
+   "abre o bitwarden",
+   "abrir bitwarden",
+   "iniciar bitwarden"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Bitwarden"
+   }
+  ]
+ },
+ {
+  "id": "app.keepass",
+  "name": "KeePass",
+  "category": "app",
+  "description": "Abre o KeePass.",
+  "triggers": [
+   "abra o keepass",
+   "abre o keepass",
+   "abrir keepass",
+   "iniciar keepass"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "KeePass"
+   }
+  ]
+ },
+ {
+  "id": "app.1password",
+  "name": "1Password",
+  "category": "app",
+  "description": "Abre o 1Password.",
+  "triggers": [
+   "abra o 1password",
+   "abre o 1password",
+   "abrir 1password",
+   "iniciar 1password"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "1Password"
+   }
+  ]
+ },
+ {
+  "id": "app.nordvpn",
+  "name": "NordVPN",
+  "category": "app",
+  "description": "Abre o NordVPN.",
+  "triggers": [
+   "abra o nordvpn",
+   "abre o nordvpn",
+   "abrir nordvpn",
+   "iniciar nordvpn"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "NordVPN"
+   }
+  ]
+ },
+ {
+  "id": "app.protonvpn",
+  "name": "ProtonVPN",
+  "category": "app",
+  "description": "Abre o ProtonVPN.",
+  "triggers": [
+   "abra o protonvpn",
+   "abre o protonvpn",
+   "abrir protonvpn",
+   "iniciar protonvpn"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "ProtonVPN"
+   }
+  ]
+ },
+ {
+  "id": "app.malwarebytes",
+  "name": "Malwarebytes",
+  "category": "app",
+  "description": "Abre o Malwarebytes.",
+  "triggers": [
+   "abra o malwarebytes",
+   "abre o malwarebytes",
+   "abrir malwarebytes",
+   "iniciar malwarebytes"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Malwarebytes"
+   }
+  ]
+ },
+ {
+  "id": "app.ccleaner",
+  "name": "CCleaner",
+  "category": "app",
+  "description": "Abre o CCleaner.",
+  "triggers": [
+   "abra o ccleaner",
+   "abre o ccleaner",
+   "abrir ccleaner",
+   "iniciar ccleaner"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "CCleaner"
+   }
+  ]
+ },
+ {
+  "id": "app.cpu_z",
+  "name": "CPU-Z",
+  "category": "app",
+  "description": "Abre o CPU-Z.",
+  "triggers": [
+   "abra o cpu-z",
+   "abre o cpu-z",
+   "abrir cpu-z",
+   "iniciar cpu-z"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "CPU-Z"
+   }
+  ]
+ },
+ {
+  "id": "app.gpu_z",
+  "name": "GPU-Z",
+  "category": "app",
+  "description": "Abre o GPU-Z.",
+  "triggers": [
+   "abra o gpu-z",
+   "abre o gpu-z",
+   "abrir gpu-z",
+   "iniciar gpu-z"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "GPU-Z"
+   }
+  ]
+ },
+ {
+  "id": "app.hwmonitor",
+  "name": "HWMonitor",
+  "category": "app",
+  "description": "Abre o HWMonitor.",
+  "triggers": [
+   "abra o hwmonitor",
+   "abre o hwmonitor",
+   "abrir hwmonitor",
+   "iniciar hwmonitor"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "HWMonitor"
+   }
+  ]
+ },
+ {
+  "id": "app.msi_afterburner",
+  "name": "MSI Afterburner",
+  "category": "app",
+  "description": "Abre o MSI Afterburner.",
+  "triggers": [
+   "abra o msi afterburner",
+   "abre o msi afterburner",
+   "abrir msi afterburner",
+   "iniciar msi afterburner"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "MSI Afterburner"
+   }
+  ]
+ },
+ {
+  "id": "app.crystaldiskinfo",
+  "name": "CrystalDiskInfo",
+  "category": "app",
+  "description": "Abre o CrystalDiskInfo.",
+  "triggers": [
+   "abra o crystaldiskinfo",
+   "abre o crystaldiskinfo",
+   "abrir crystaldiskinfo",
+   "iniciar crystaldiskinfo"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "CrystalDiskInfo"
+   }
+  ]
+ },
+ {
+  "id": "app.rufus",
+  "name": "Rufus",
+  "category": "app",
+  "description": "Abre o Rufus.",
+  "triggers": [
+   "abra o rufus",
+   "abre o rufus",
+   "abrir rufus",
+   "iniciar rufus"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Rufus"
+   }
+  ]
+ },
+ {
+  "id": "app.ventoy",
+  "name": "Ventoy",
+  "category": "app",
+  "description": "Abre o Ventoy.",
+  "triggers": [
+   "abra o ventoy",
+   "abre o ventoy",
+   "abrir ventoy",
+   "iniciar ventoy"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Ventoy"
+   }
+  ]
+ },
+ {
+  "id": "app.anydesk",
+  "name": "AnyDesk",
+  "category": "app",
+  "description": "Abre o AnyDesk.",
+  "triggers": [
+   "abra o anydesk",
+   "abre o anydesk",
+   "abrir anydesk",
+   "iniciar anydesk"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "AnyDesk"
+   }
+  ]
+ },
+ {
+  "id": "app.teamviewer",
+  "name": "TeamViewer",
+  "category": "app",
+  "description": "Abre o TeamViewer.",
+  "triggers": [
+   "abra o teamviewer",
+   "abre o teamviewer",
+   "abrir teamviewer",
+   "iniciar teamviewer"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "TeamViewer"
+   }
+  ]
+ },
+ {
+  "id": "app.parsec",
+  "name": "Parsec",
+  "category": "app",
+  "description": "Abre o Parsec.",
+  "triggers": [
+   "abra o parsec",
+   "abre o parsec",
+   "abrir parsec",
+   "iniciar parsec"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Parsec"
+   }
+  ]
+ },
+ {
+  "id": "app.moonlight",
+  "name": "Moonlight",
+  "category": "app",
+  "description": "Abre o Moonlight.",
+  "triggers": [
+   "abra o moonlight",
+   "abre o moonlight",
+   "abrir moonlight",
+   "iniciar moonlight"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Moonlight"
+   }
+  ]
+ },
+ {
+  "id": "app.sunshine",
+  "name": "Sunshine",
+  "category": "app",
+  "description": "Abre o Sunshine.",
+  "triggers": [
+   "abra o sunshine",
+   "abre o sunshine",
+   "abrir sunshine",
+   "iniciar sunshine"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Sunshine"
+   }
+  ]
+ },
+ {
+  "id": "app.sharex",
+  "name": "ShareX",
+  "category": "app",
+  "description": "Abre o ShareX.",
+  "triggers": [
+   "abra o sharex",
+   "abre o sharex",
+   "abrir sharex",
+   "iniciar sharex"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "ShareX"
+   }
+  ]
+ },
+ {
+  "id": "app.lightshot",
+  "name": "Lightshot",
+  "category": "app",
+  "description": "Abre o Lightshot.",
+  "triggers": [
+   "abra o lightshot",
+   "abre o lightshot",
+   "abrir lightshot",
+   "iniciar lightshot"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Lightshot"
+   }
+  ]
+ },
+ {
+  "id": "app.greenshot",
+  "name": "Greenshot",
+  "category": "app",
+  "description": "Abre o Greenshot.",
+  "triggers": [
+   "abra o greenshot",
+   "abre o greenshot",
+   "abrir greenshot",
+   "iniciar greenshot"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Greenshot"
+   }
+  ]
+ },
+ {
+  "id": "app.everything",
+  "name": "Everything",
+  "category": "app",
+  "description": "Abre o Everything.",
+  "triggers": [
+   "abra o everything",
+   "abre o everything",
+   "abrir everything",
+   "iniciar everything"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Everything"
+   }
+  ]
+ },
+ {
+  "id": "app.powertoys",
+  "name": "PowerToys",
+  "category": "app",
+  "description": "Abre o PowerToys.",
+  "triggers": [
+   "abra o powertoys",
+   "abre o powertoys",
+   "abrir powertoys",
+   "iniciar powertoys"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "PowerToys"
+   }
+  ]
+ },
+ {
+  "id": "app.adobe_acrobat",
+  "name": "Adobe Acrobat",
+  "category": "app",
+  "description": "Abre o Adobe Acrobat.",
+  "triggers": [
+   "abra o adobe acrobat",
+   "abre o adobe acrobat",
+   "abrir adobe acrobat",
+   "iniciar adobe acrobat"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Adobe Acrobat"
+   }
+  ]
+ },
+ {
+  "id": "app.foxit_reader",
+  "name": "Foxit Reader",
+  "category": "app",
+  "description": "Abre o Foxit Reader.",
+  "triggers": [
+   "abra o foxit reader",
+   "abre o foxit reader",
+   "abrir foxit reader",
+   "iniciar foxit reader"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Foxit Reader"
+   }
+  ]
+ },
+ {
+  "id": "app.sumatrapdf",
+  "name": "SumatraPDF",
+  "category": "app",
+  "description": "Abre o SumatraPDF.",
+  "triggers": [
+   "abra o sumatrapdf",
+   "abre o sumatrapdf",
+   "abrir sumatrapdf",
+   "iniciar sumatrapdf"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "SumatraPDF"
+   }
+  ]
+ },
+ {
+  "id": "app.calibre",
+  "name": "Calibre",
+  "category": "app",
+  "description": "Abre o Calibre.",
+  "triggers": [
+   "abra o calibre",
+   "abre o calibre",
+   "abrir calibre",
+   "iniciar calibre"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Calibre"
+   }
+  ]
+ },
+ {
+  "id": "app.kindle",
+  "name": "Kindle",
+  "category": "app",
+  "description": "Abre o Kindle.",
+  "triggers": [
+   "abra o kindle",
+   "abre o kindle",
+   "abrir kindle",
+   "iniciar kindle"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Kindle"
+   }
+  ]
+ },
+ {
+  "id": "app.audible",
+  "name": "Audible",
+  "category": "app",
+  "description": "Abre o Audible.",
+  "triggers": [
+   "abra o audible",
+   "abre o audible",
+   "abrir audible",
+   "iniciar audible"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Audible"
+   }
+  ]
+ },
+ {
+  "id": "app.netflix",
+  "name": "Netflix",
+  "category": "app",
+  "description": "Abre o Netflix.",
+  "triggers": [
+   "abra o netflix",
+   "abre o netflix",
+   "abrir netflix",
+   "iniciar netflix"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Netflix"
+   }
+  ]
+ },
+ {
+  "id": "app.prime_video",
+  "name": "Prime Video",
+  "category": "app",
+  "description": "Abre o Prime Video.",
+  "triggers": [
+   "abra o prime video",
+   "abre o prime video",
+   "abrir prime video",
+   "iniciar prime video"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Prime Video"
+   }
+  ]
+ },
+ {
+  "id": "app.disney_plus",
+  "name": "Disney Plus",
+  "category": "app",
+  "description": "Abre o Disney Plus.",
+  "triggers": [
+   "abra o disney plus",
+   "abre o disney plus",
+   "abrir disney plus",
+   "iniciar disney plus"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Disney Plus"
+   }
+  ]
+ },
+ {
+  "id": "app.plex",
+  "name": "Plex",
+  "category": "app",
+  "description": "Abre o Plex.",
+  "triggers": [
+   "abra o plex",
+   "abre o plex",
+   "abrir plex",
+   "iniciar plex"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Plex"
+   }
+  ]
+ },
+ {
+  "id": "app.kodi",
+  "name": "Kodi",
+  "category": "app",
+  "description": "Abre o Kodi.",
+  "triggers": [
+   "abra o kodi",
+   "abre o kodi",
+   "abrir kodi",
+   "iniciar kodi"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Kodi"
+   }
+  ]
+ },
+ {
+  "id": "app.stremio",
+  "name": "Stremio",
+  "category": "app",
+  "description": "Abre o Stremio.",
+  "triggers": [
+   "abra o stremio",
+   "abre o stremio",
+   "abrir stremio",
+   "iniciar stremio"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Stremio"
+   }
+  ]
+ },
+ {
+  "id": "app.hbo_max",
+  "name": "HBO Max",
+  "category": "app",
+  "description": "Abre o HBO Max.",
+  "triggers": [
+   "abra o hbo max",
+   "abre o hbo max",
+   "abrir hbo max",
+   "iniciar hbo max"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "HBO Max"
+   }
+  ]
+ },
+ {
+  "id": "app.globoplay",
+  "name": "Globoplay",
+  "category": "app",
+  "description": "Abre o Globoplay.",
+  "triggers": [
+   "abra o globoplay",
+   "abre o globoplay",
+   "abrir globoplay",
+   "iniciar globoplay"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Globoplay"
+   }
+  ]
+ },
+ {
+  "id": "app.crunchyroll",
+  "name": "Crunchyroll",
+  "category": "app",
+  "description": "Abre o Crunchyroll.",
+  "triggers": [
+   "abra o crunchyroll",
+   "abre o crunchyroll",
+   "abrir crunchyroll",
+   "iniciar crunchyroll"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Crunchyroll"
+   }
+  ]
+ },
+ {
+  "id": "app.twitch",
+  "name": "Twitch",
+  "category": "app",
+  "description": "Abre o Twitch.",
+  "triggers": [
+   "abra o twitch",
+   "abre o twitch",
+   "abrir twitch",
+   "iniciar twitch"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Twitch"
+   }
+  ]
+ },
+ {
+  "id": "app.youtube_music",
+  "name": "YouTube Music",
+  "category": "app",
+  "description": "Abre o YouTube Music.",
+  "triggers": [
+   "abra o youtube music",
+   "abre o youtube music",
+   "abrir youtube music",
+   "iniciar youtube music"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "YouTube Music"
+   }
+  ]
+ },
+ {
+  "id": "app.spotify_podcasts",
+  "name": "Spotify Podcasts",
+  "category": "app",
+  "description": "Abre o Spotify Podcasts.",
+  "triggers": [
+   "abra o spotify podcasts",
+   "abre o spotify podcasts",
+   "abrir spotify podcasts",
+   "iniciar spotify podcasts"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Spotify Podcasts"
+   }
+  ]
+ },
+ {
+  "id": "app.pocket_casts",
+  "name": "Pocket Casts",
+  "category": "app",
+  "description": "Abre o Pocket Casts.",
+  "triggers": [
+   "abra o pocket casts",
+   "abre o pocket casts",
+   "abrir pocket casts",
+   "iniciar pocket casts"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Pocket Casts"
+   }
+  ]
+ },
+ {
+  "id": "app.deezer_podcasts",
+  "name": "Deezer Podcasts",
+  "category": "app",
+  "description": "Abre o Deezer Podcasts.",
+  "triggers": [
+   "abra o deezer podcasts",
+   "abre o deezer podcasts",
+   "abrir deezer podcasts",
+   "iniciar deezer podcasts"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Deezer Podcasts"
+   }
+  ]
+ },
+ {
+  "id": "app.locally_uncensored",
+  "name": "Locally Uncensored",
+  "category": "app",
+  "description": "Abre o Locally Uncensored.",
+  "triggers": [
+   "abra o locally uncensored",
+   "abre o locally uncensored",
+   "abrir locally uncensored",
+   "iniciar locally uncensored"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Locally Uncensored"
+   }
+  ]
+ },
+ {
+  "id": "app.lm_studio",
+  "name": "LM Studio",
+  "category": "app",
+  "description": "Abre o LM Studio.",
+  "triggers": [
+   "abra o lm studio",
+   "abre o lm studio",
+   "abrir lm studio",
+   "iniciar lm studio"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "LM Studio"
+   }
+  ]
+ },
+ {
+  "id": "app.ollama",
+  "name": "Ollama",
+  "category": "app",
+  "description": "Abre o Ollama.",
+  "triggers": [
+   "abra o ollama",
+   "abre o ollama",
+   "abrir ollama",
+   "iniciar ollama"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Ollama"
+   }
+  ]
+ },
+ {
+  "id": "app.jan",
+  "name": "Jan",
+  "category": "app",
+  "description": "Abre o Jan.",
+  "triggers": [
+   "abra o jan",
+   "abre o jan",
+   "abrir jan",
+   "iniciar jan"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Jan"
+   }
+  ]
+ },
+ {
+  "id": "app.chatgpt",
+  "name": "ChatGPT",
+  "category": "app",
+  "description": "Abre o ChatGPT.",
+  "triggers": [
+   "abra o chatgpt",
+   "abre o chatgpt",
+   "abrir chatgpt",
+   "iniciar chatgpt"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "ChatGPT"
+   }
+  ]
+ },
+ {
+  "id": "app.claude",
+  "name": "Claude",
+  "category": "app",
+  "description": "Abre o Claude.",
+  "triggers": [
+   "abra o claude",
+   "abre o claude",
+   "abrir claude",
+   "iniciar claude"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Claude"
+   }
+  ]
+ },
+ {
+  "id": "app.copilot",
+  "name": "Copilot",
+  "category": "app",
+  "description": "Abre o Copilot.",
+  "triggers": [
+   "abra o copilot",
+   "abre o copilot",
+   "abrir copilot",
+   "iniciar copilot"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Copilot"
+   }
+  ]
+ },
+ {
+  "id": "app.perplexity",
+  "name": "Perplexity",
+  "category": "app",
+  "description": "Abre o Perplexity.",
+  "triggers": [
+   "abra o perplexity",
+   "abre o perplexity",
+   "abrir perplexity",
+   "iniciar perplexity"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Perplexity"
+   }
+  ]
+ },
+ {
+  "id": "app.gemini",
+  "name": "Gemini",
+  "category": "app",
+  "description": "Abre o Gemini.",
+  "triggers": [
+   "abra o gemini",
+   "abre o gemini",
+   "abrir gemini",
+   "iniciar gemini"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Gemini"
+   }
+  ]
+ },
+ {
+  "id": "app.poe",
+  "name": "Poe",
+  "category": "app",
+  "description": "Abre o Poe.",
+  "triggers": [
+   "abra o poe",
+   "abre o poe",
+   "abrir poe",
+   "iniciar poe"
+  ],
+  "steps": [
+   {
+    "kind": "app",
+    "value": "Poe"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1192 @@
+[
+ {
+  "id": "search.google",
+  "name": "Google",
+  "category": "search",
+  "description": "Pesquisa no Google.",
+  "triggers": [
+   "buscar no google {q}",
+   "pesquisar no google {q}",
+   "procure no google {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.google.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.youtube",
+  "name": "YouTube",
+  "category": "search",
+  "description": "Pesquisa no YouTube.",
+  "triggers": [
+   "buscar no youtube {q}",
+   "pesquisar no youtube {q}",
+   "procure no youtube {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.youtube.com/results?search_query={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.wikipedia",
+  "name": "Wikipedia",
+  "category": "search",
+  "description": "Pesquisa no Wikipedia.",
+  "triggers": [
+   "buscar no wikipedia {q}",
+   "pesquisar no wikipedia {q}",
+   "procure no wikipedia {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://pt.wikipedia.org/w/index.php?search={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.google_imagens",
+  "name": "Google Imagens",
+  "category": "search",
+  "description": "Pesquisa no Google Imagens.",
+  "triggers": [
+   "buscar no google imagens {q}",
+   "pesquisar no google imagens {q}",
+   "procure no google imagens {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.google.com/search?tbm=isch&q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.google_noticias",
+  "name": "Google Notícias",
+  "category": "search",
+  "description": "Pesquisa no Google Notícias.",
+  "triggers": [
+   "buscar no google notícias {q}",
+   "pesquisar no google notícias {q}",
+   "procure no google notícias {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://news.google.com/search?q={q}&hl=pt-BR"
+   }
+  ]
+ },
+ {
+  "id": "search.google_maps",
+  "name": "Google Maps",
+  "category": "search",
+  "description": "Pesquisa no Google Maps.",
+  "triggers": [
+   "buscar no google maps {q}",
+   "pesquisar no google maps {q}",
+   "procure no google maps {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.google.com/maps/search/{q}"
+   }
+  ]
+ },
+ {
+  "id": "search.bing",
+  "name": "Bing",
+  "category": "search",
+  "description": "Pesquisa no Bing.",
+  "triggers": [
+   "buscar no bing {q}",
+   "pesquisar no bing {q}",
+   "procure no bing {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.bing.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.duckduckgo",
+  "name": "DuckDuckGo",
+  "category": "search",
+  "description": "Pesquisa no DuckDuckGo.",
+  "triggers": [
+   "buscar no duckduckgo {q}",
+   "pesquisar no duckduckgo {q}",
+   "procure no duckduckgo {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://duckduckgo.com/?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.amazon",
+  "name": "Amazon",
+  "category": "search",
+  "description": "Pesquisa no Amazon.",
+  "triggers": [
+   "buscar no amazon {q}",
+   "pesquisar no amazon {q}",
+   "procure no amazon {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.amazon.com.br/s?k={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.mercado_livre",
+  "name": "Mercado Livre",
+  "category": "search",
+  "description": "Pesquisa no Mercado Livre.",
+  "triggers": [
+   "buscar no mercado livre {q}",
+   "pesquisar no mercado livre {q}",
+   "procure no mercado livre {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://lista.mercadolivre.com.br/{q}"
+   }
+  ]
+ },
+ {
+  "id": "search.shopee",
+  "name": "Shopee",
+  "category": "search",
+  "description": "Pesquisa no Shopee.",
+  "triggers": [
+   "buscar no shopee {q}",
+   "pesquisar no shopee {q}",
+   "procure no shopee {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://shopee.com.br/search?keyword={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.aliexpress",
+  "name": "AliExpress",
+  "category": "search",
+  "description": "Pesquisa no AliExpress.",
+  "triggers": [
+   "buscar no aliexpress {q}",
+   "pesquisar no aliexpress {q}",
+   "procure no aliexpress {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://pt.aliexpress.com/w/wholesale-{q}.html"
+   }
+  ]
+ },
+ {
+  "id": "search.kabum",
+  "name": "Kabum",
+  "category": "search",
+  "description": "Pesquisa no Kabum.",
+  "triggers": [
+   "buscar no kabum {q}",
+   "pesquisar no kabum {q}",
+   "procure no kabum {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.kabum.com.br/busca/{q}"
+   }
+  ]
+ },
+ {
+  "id": "search.magazine_luiza",
+  "name": "Magazine Luiza",
+  "category": "search",
+  "description": "Pesquisa no Magazine Luiza.",
+  "triggers": [
+   "buscar no magazine luiza {q}",
+   "pesquisar no magazine luiza {q}",
+   "procure no magazine luiza {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.magazineluiza.com.br/busca/{q}"
+   }
+  ]
+ },
+ {
+  "id": "search.zoom",
+  "name": "Zoom",
+  "category": "search",
+  "description": "Pesquisa no Zoom.",
+  "triggers": [
+   "buscar no zoom {q}",
+   "pesquisar no zoom {q}",
+   "procure no zoom {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.zoom.com.br/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.buscape",
+  "name": "Buscapé",
+  "category": "search",
+  "description": "Pesquisa no Buscapé.",
+  "triggers": [
+   "buscar no buscapé {q}",
+   "pesquisar no buscapé {q}",
+   "procure no buscapé {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.buscape.com.br/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.olx",
+  "name": "OLX",
+  "category": "search",
+  "description": "Pesquisa no OLX.",
+  "triggers": [
+   "buscar no olx {q}",
+   "pesquisar no olx {q}",
+   "procure no olx {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.olx.com.br/brasil?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.github",
+  "name": "GitHub",
+  "category": "search",
+  "description": "Pesquisa no GitHub.",
+  "triggers": [
+   "buscar no github {q}",
+   "pesquisar no github {q}",
+   "procure no github {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://github.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.stack_overflow",
+  "name": "Stack Overflow",
+  "category": "search",
+  "description": "Pesquisa no Stack Overflow.",
+  "triggers": [
+   "buscar no stack overflow {q}",
+   "pesquisar no stack overflow {q}",
+   "procure no stack overflow {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://stackoverflow.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.mdn",
+  "name": "MDN",
+  "category": "search",
+  "description": "Pesquisa no MDN.",
+  "triggers": [
+   "buscar no mdn {q}",
+   "pesquisar no mdn {q}",
+   "procure no mdn {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://developer.mozilla.org/pt-BR/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.pypi",
+  "name": "PyPI",
+  "category": "search",
+  "description": "Pesquisa no PyPI.",
+  "triggers": [
+   "buscar no pypi {q}",
+   "pesquisar no pypi {q}",
+   "procure no pypi {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://pypi.org/search/?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.npm",
+  "name": "npm",
+  "category": "search",
+  "description": "Pesquisa no npm.",
+  "triggers": [
+   "buscar no npm {q}",
+   "pesquisar no npm {q}",
+   "procure no npm {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.npmjs.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.docker_hub",
+  "name": "Docker Hub",
+  "category": "search",
+  "description": "Pesquisa no Docker Hub.",
+  "triggers": [
+   "buscar no docker hub {q}",
+   "pesquisar no docker hub {q}",
+   "procure no docker hub {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://hub.docker.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.hugging_face",
+  "name": "Hugging Face",
+  "category": "search",
+  "description": "Pesquisa no Hugging Face.",
+  "triggers": [
+   "buscar no hugging face {q}",
+   "pesquisar no hugging face {q}",
+   "procure no hugging face {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://huggingface.co/search/full-text?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.arxiv",
+  "name": "arXiv",
+  "category": "search",
+  "description": "Pesquisa no arXiv.",
+  "triggers": [
+   "buscar no arxiv {q}",
+   "pesquisar no arxiv {q}",
+   "procure no arxiv {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://arxiv.org/search/?query={q}&searchtype=all"
+   }
+  ]
+ },
+ {
+  "id": "search.google_scholar",
+  "name": "Google Scholar",
+  "category": "search",
+  "description": "Pesquisa no Google Scholar.",
+  "triggers": [
+   "buscar no google scholar {q}",
+   "pesquisar no google scholar {q}",
+   "procure no google scholar {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://scholar.google.com/scholar?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.reddit",
+  "name": "Reddit",
+  "category": "search",
+  "description": "Pesquisa no Reddit.",
+  "triggers": [
+   "buscar no reddit {q}",
+   "pesquisar no reddit {q}",
+   "procure no reddit {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.reddit.com/search/?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.x_twitter",
+  "name": "X Twitter",
+  "category": "search",
+  "description": "Pesquisa no X Twitter.",
+  "triggers": [
+   "buscar no x twitter {q}",
+   "pesquisar no x twitter {q}",
+   "procure no x twitter {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://x.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.tiktok",
+  "name": "TikTok",
+  "category": "search",
+  "description": "Pesquisa no TikTok.",
+  "triggers": [
+   "buscar no tiktok {q}",
+   "pesquisar no tiktok {q}",
+   "procure no tiktok {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.tiktok.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.instagram",
+  "name": "Instagram",
+  "category": "search",
+  "description": "Pesquisa no Instagram.",
+  "triggers": [
+   "buscar no instagram {q}",
+   "pesquisar no instagram {q}",
+   "procure no instagram {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.instagram.com/explore/search/keyword/?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.linkedin",
+  "name": "LinkedIn",
+  "category": "search",
+  "description": "Pesquisa no LinkedIn.",
+  "triggers": [
+   "buscar no linkedin {q}",
+   "pesquisar no linkedin {q}",
+   "procure no linkedin {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.linkedin.com/search/results/all/?keywords={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.pinterest",
+  "name": "Pinterest",
+  "category": "search",
+  "description": "Pesquisa no Pinterest.",
+  "triggers": [
+   "buscar no pinterest {q}",
+   "pesquisar no pinterest {q}",
+   "procure no pinterest {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://br.pinterest.com/search/pins/?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.spotify",
+  "name": "Spotify",
+  "category": "search",
+  "description": "Pesquisa no Spotify.",
+  "triggers": [
+   "buscar no spotify {q}",
+   "pesquisar no spotify {q}",
+   "procure no spotify {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://open.spotify.com/search/{q}"
+   }
+  ]
+ },
+ {
+  "id": "search.youtube_music",
+  "name": "YouTube Music",
+  "category": "search",
+  "description": "Pesquisa no YouTube Music.",
+  "triggers": [
+   "buscar no youtube music {q}",
+   "pesquisar no youtube music {q}",
+   "procure no youtube music {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://music.youtube.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.soundcloud",
+  "name": "SoundCloud",
+  "category": "search",
+  "description": "Pesquisa no SoundCloud.",
+  "triggers": [
+   "buscar no soundcloud {q}",
+   "pesquisar no soundcloud {q}",
+   "procure no soundcloud {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://soundcloud.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.letras",
+  "name": "Letras",
+  "category": "search",
+  "description": "Pesquisa no Letras.",
+  "triggers": [
+   "buscar no letras {q}",
+   "pesquisar no letras {q}",
+   "procure no letras {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.letras.mus.br/?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.cifra_club",
+  "name": "Cifra Club",
+  "category": "search",
+  "description": "Pesquisa no Cifra Club.",
+  "triggers": [
+   "buscar no cifra club {q}",
+   "pesquisar no cifra club {q}",
+   "procure no cifra club {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.cifraclub.com.br/?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.genius",
+  "name": "Genius",
+  "category": "search",
+  "description": "Pesquisa no Genius.",
+  "triggers": [
+   "buscar no genius {q}",
+   "pesquisar no genius {q}",
+   "procure no genius {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://genius.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.imdb",
+  "name": "IMDb",
+  "category": "search",
+  "description": "Pesquisa no IMDb.",
+  "triggers": [
+   "buscar no imdb {q}",
+   "pesquisar no imdb {q}",
+   "procure no imdb {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.imdb.com/find/?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.justwatch",
+  "name": "JustWatch",
+  "category": "search",
+  "description": "Pesquisa no JustWatch.",
+  "triggers": [
+   "buscar no justwatch {q}",
+   "pesquisar no justwatch {q}",
+   "procure no justwatch {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.justwatch.com/br/busca?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.netflix",
+  "name": "Netflix",
+  "category": "search",
+  "description": "Pesquisa no Netflix.",
+  "triggers": [
+   "buscar no netflix {q}",
+   "pesquisar no netflix {q}",
+   "procure no netflix {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.netflix.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.twitch",
+  "name": "Twitch",
+  "category": "search",
+  "description": "Pesquisa no Twitch.",
+  "triggers": [
+   "buscar no twitch {q}",
+   "pesquisar no twitch {q}",
+   "procure no twitch {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.twitch.tv/search?term={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.steam",
+  "name": "Steam",
+  "category": "search",
+  "description": "Pesquisa no Steam.",
+  "triggers": [
+   "buscar no steam {q}",
+   "pesquisar no steam {q}",
+   "procure no steam {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://store.steampowered.com/search/?term={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.steamdb",
+  "name": "SteamDB",
+  "category": "search",
+  "description": "Pesquisa no SteamDB.",
+  "triggers": [
+   "buscar no steamdb {q}",
+   "pesquisar no steamdb {q}",
+   "procure no steamdb {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://steamdb.info/search/?a=all&q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.nexus_mods",
+  "name": "Nexus Mods",
+  "category": "search",
+  "description": "Pesquisa no Nexus Mods.",
+  "triggers": [
+   "buscar no nexus mods {q}",
+   "pesquisar no nexus mods {q}",
+   "procure no nexus mods {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.nexusmods.com/search/?gsearch={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.sketchfab",
+  "name": "Sketchfab",
+  "category": "search",
+  "description": "Pesquisa no Sketchfab.",
+  "triggers": [
+   "buscar no sketchfab {q}",
+   "pesquisar no sketchfab {q}",
+   "procure no sketchfab {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://sketchfab.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.thingiverse",
+  "name": "Thingiverse",
+  "category": "search",
+  "description": "Pesquisa no Thingiverse.",
+  "triggers": [
+   "buscar no thingiverse {q}",
+   "pesquisar no thingiverse {q}",
+   "procure no thingiverse {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.thingiverse.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.printables",
+  "name": "Printables",
+  "category": "search",
+  "description": "Pesquisa no Printables.",
+  "triggers": [
+   "buscar no printables {q}",
+   "pesquisar no printables {q}",
+   "procure no printables {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.printables.com/search/models?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.unsplash",
+  "name": "Unsplash",
+  "category": "search",
+  "description": "Pesquisa no Unsplash.",
+  "triggers": [
+   "buscar no unsplash {q}",
+   "pesquisar no unsplash {q}",
+   "procure no unsplash {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://unsplash.com/s/photos/{q}"
+   }
+  ]
+ },
+ {
+  "id": "search.pexels",
+  "name": "Pexels",
+  "category": "search",
+  "description": "Pesquisa no Pexels.",
+  "triggers": [
+   "buscar no pexels {q}",
+   "pesquisar no pexels {q}",
+   "procure no pexels {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.pexels.com/search/{q}"
+   }
+  ]
+ },
+ {
+  "id": "search.freepik",
+  "name": "Freepik",
+  "category": "search",
+  "description": "Pesquisa no Freepik.",
+  "triggers": [
+   "buscar no freepik {q}",
+   "pesquisar no freepik {q}",
+   "procure no freepik {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.freepik.com/search?query={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.flaticon",
+  "name": "Flaticon",
+  "category": "search",
+  "description": "Pesquisa no Flaticon.",
+  "triggers": [
+   "buscar no flaticon {q}",
+   "pesquisar no flaticon {q}",
+   "procure no flaticon {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.flaticon.com/search?word={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.google_fonts",
+  "name": "Google Fonts",
+  "category": "search",
+  "description": "Pesquisa no Google Fonts.",
+  "triggers": [
+   "buscar no google fonts {q}",
+   "pesquisar no google fonts {q}",
+   "procure no google fonts {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://fonts.google.com/?query={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.dicio",
+  "name": "Dicio",
+  "category": "search",
+  "description": "Pesquisa no Dicio.",
+  "triggers": [
+   "buscar no dicio {q}",
+   "pesquisar no dicio {q}",
+   "procure no dicio {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.dicio.com.br/pesquisa.php?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.sinonimos",
+  "name": "Sinônimos",
+  "category": "search",
+  "description": "Pesquisa no Sinônimos.",
+  "triggers": [
+   "buscar no sinônimos {q}",
+   "pesquisar no sinônimos {q}",
+   "procure no sinônimos {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.sinonimos.com.br/busca.php?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.google_tradutor",
+  "name": "Google Tradutor",
+  "category": "search",
+  "description": "Pesquisa no Google Tradutor.",
+  "triggers": [
+   "buscar no google tradutor {q}",
+   "pesquisar no google tradutor {q}",
+   "procure no google tradutor {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://translate.google.com/?sl=auto&tl=pt&text={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.deepl",
+  "name": "DeepL",
+  "category": "search",
+  "description": "Pesquisa no DeepL.",
+  "triggers": [
+   "buscar no deepl {q}",
+   "pesquisar no deepl {q}",
+   "procure no deepl {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.deepl.com/translator#auto/pt/{q}"
+   }
+  ]
+ },
+ {
+  "id": "search.linguee",
+  "name": "Linguee",
+  "category": "search",
+  "description": "Pesquisa no Linguee.",
+  "triggers": [
+   "buscar no linguee {q}",
+   "pesquisar no linguee {q}",
+   "procure no linguee {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.linguee.com.br/portugues-ingles/search?query={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.wolfram_alpha",
+  "name": "Wolfram Alpha",
+  "category": "search",
+  "description": "Pesquisa no Wolfram Alpha.",
+  "triggers": [
+   "buscar no wolfram alpha {q}",
+   "pesquisar no wolfram alpha {q}",
+   "procure no wolfram alpha {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.wolframalpha.com/input?i={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.tudogostoso",
+  "name": "TudoGostoso",
+  "category": "search",
+  "description": "Pesquisa no TudoGostoso.",
+  "triggers": [
+   "buscar no tudogostoso {q}",
+   "pesquisar no tudogostoso {q}",
+   "procure no tudogostoso {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.tudogostoso.com.br/busca?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.correios",
+  "name": "Correios",
+  "category": "search",
+  "description": "Pesquisa no Correios.",
+  "triggers": [
+   "buscar no correios {q}",
+   "pesquisar no correios {q}",
+   "procure no correios {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://rastreamento.correios.com.br/app/index.php?objeto={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.booking",
+  "name": "Booking",
+  "category": "search",
+  "description": "Pesquisa no Booking.",
+  "triggers": [
+   "buscar no booking {q}",
+   "pesquisar no booking {q}",
+   "procure no booking {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.booking.com/searchresults.pt-br.html?ss={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.airbnb",
+  "name": "Airbnb",
+  "category": "search",
+  "description": "Pesquisa no Airbnb.",
+  "triggers": [
+   "buscar no airbnb {q}",
+   "pesquisar no airbnb {q}",
+   "procure no airbnb {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.airbnb.com.br/s/{q}/homes"
+   }
+  ]
+ },
+ {
+  "id": "search.google_voos",
+  "name": "Google Voos",
+  "category": "search",
+  "description": "Pesquisa no Google Voos.",
+  "triggers": [
+   "buscar no google voos {q}",
+   "pesquisar no google voos {q}",
+   "procure no google voos {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.google.com/travel/flights?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.archive_org",
+  "name": "Archive.org",
+  "category": "search",
+  "description": "Pesquisa no Archive.org.",
+  "triggers": [
+   "buscar no archive.org {q}",
+   "pesquisar no archive.org {q}",
+   "procure no archive.org {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://archive.org/search?query={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.perplexity",
+  "name": "Perplexity",
+  "category": "search",
+  "description": "Pesquisa no Perplexity.",
+  "triggers": [
+   "buscar no perplexity {q}",
+   "pesquisar no perplexity {q}",
+   "procure no perplexity {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://www.perplexity.ai/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.chatgpt",
+  "name": "ChatGPT",
+  "category": "search",
+  "description": "Pesquisa no ChatGPT.",
+  "triggers": [
+   "buscar no chatgpt {q}",
+   "pesquisar no chatgpt {q}",
+   "procure no chatgpt {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://chatgpt.com/?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.blender_manual",
+  "name": "Blender Manual",
+  "category": "search",
+  "description": "Pesquisa no Blender Manual.",
+  "triggers": [
+   "buscar no blender manual {q}",
+   "pesquisar no blender manual {q}",
+   "procure no blender manual {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://docs.blender.org/manual/pt/latest/search.html?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.python_docs",
+  "name": "Python Docs",
+  "category": "search",
+  "description": "Pesquisa no Python Docs.",
+  "triggers": [
+   "buscar no python docs {q}",
+   "pesquisar no python docs {q}",
+   "procure no python docs {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://docs.python.org/3/search.html?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.microsoft_learn",
+  "name": "Microsoft Learn",
+  "category": "search",
+  "description": "Pesquisa no Microsoft Learn.",
+  "triggers": [
+   "buscar no microsoft learn {q}",
+   "pesquisar no microsoft learn {q}",
+   "procure no microsoft learn {q}"
+  ],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://learn.microsoft.com/pt-br/search/?terms={q}"
+   }
+  ]
+ }
+]

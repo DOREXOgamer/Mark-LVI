@@ -35,20 +35,14 @@ import json
 import sys
 import threading
 import time
-from pathlib import Path
 from typing import Callable, Optional
 
 import numpy as np
+from core.storage import base_dir
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-SETTINGS_FILE = _base_dir() / "memory" / "presence.json"
-SECURITY_DIR  = _base_dir() / "memory" / "security"
+SETTINGS_FILE = base_dir() / "memory" / "presence.json"
+SECURITY_DIR  = base_dir() / "memory" / "security"
 
 DEFAULTS = {
     "enabled": False, "welcome": True, "away_minutes": 3, "lock_minutes": 7,

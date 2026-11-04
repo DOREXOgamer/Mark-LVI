@@ -15,19 +15,13 @@ from __future__ import annotations
 
 import json
 import re
-import sys
 import threading
 import time
 from pathlib import Path
+from core.storage import base_dir, read_json, write_json
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-PEOPLE_DIR = _base_dir() / "memory" / "people"
+PEOPLE_DIR = base_dir() / "memory" / "people"
 _MAX_FACTS = 60
 _lock = threading.Lock()
 _current = {"name": "", "source": "", "at": 0.0}
@@ -39,22 +33,15 @@ def _file(name: str) -> Path:
 
 
 def _load(name: str) -> dict:
-    try:
-        d = json.loads(_file(name).read_text(encoding="utf-8"))
-        if isinstance(d, dict):
-            d.setdefault("facts", {})
-            return d
-    except Exception:
-        pass
-    return {"name": name, "facts": {}, "first_seen": time.strftime("%Y-%m-%d %H:%M")}
+    d = read_json(_file(name), {})
+    if not d:
+        return {"name": name, "facts": {}, "first_seen": time.strftime("%Y-%m-%d %H:%M")}
+    d.setdefault("facts", {})
+    return d
 
 
 def _save(d: dict) -> None:
-    path = _file(d["name"])
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(path)
+    write_json(_file(d["name"]), d)
 
 
 # ── current person ───────────────────────────────────────────────────────────

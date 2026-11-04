@@ -1,0 +1,3742 @@
+[
+ {
+  "id": "close.google_chrome",
+  "name": "Google Chrome",
+  "category": "close",
+  "description": "Fecha o Google Chrome.",
+  "triggers": [
+   "fecha o google chrome",
+   "fechar google chrome",
+   "feche o google chrome"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Google Chrome"
+   }
+  ]
+ },
+ {
+  "id": "close.firefox",
+  "name": "Firefox",
+  "category": "close",
+  "description": "Fecha o Firefox.",
+  "triggers": [
+   "fecha o firefox",
+   "fechar firefox",
+   "feche o firefox"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Firefox"
+   }
+  ]
+ },
+ {
+  "id": "close.microsoft_edge",
+  "name": "Microsoft Edge",
+  "category": "close",
+  "description": "Fecha o Microsoft Edge.",
+  "triggers": [
+   "fecha o microsoft edge",
+   "fechar microsoft edge",
+   "feche o microsoft edge"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Microsoft Edge"
+   }
+  ]
+ },
+ {
+  "id": "close.opera",
+  "name": "Opera",
+  "category": "close",
+  "description": "Fecha o Opera.",
+  "triggers": [
+   "fecha o opera",
+   "fechar opera",
+   "feche o opera"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Opera"
+   }
+  ]
+ },
+ {
+  "id": "close.opera_gx",
+  "name": "Opera GX",
+  "category": "close",
+  "description": "Fecha o Opera GX.",
+  "triggers": [
+   "fecha o opera gx",
+   "fechar opera gx",
+   "feche o opera gx"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Opera GX"
+   }
+  ]
+ },
+ {
+  "id": "close.brave",
+  "name": "Brave",
+  "category": "close",
+  "description": "Fecha o Brave.",
+  "triggers": [
+   "fecha o brave",
+   "fechar brave",
+   "feche o brave"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Brave"
+   }
+  ]
+ },
+ {
+  "id": "close.vivaldi",
+  "name": "Vivaldi",
+  "category": "close",
+  "description": "Fecha o Vivaldi.",
+  "triggers": [
+   "fecha o vivaldi",
+   "fechar vivaldi",
+   "feche o vivaldi"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Vivaldi"
+   }
+  ]
+ },
+ {
+  "id": "close.tor_browser",
+  "name": "Tor Browser",
+  "category": "close",
+  "description": "Fecha o Tor Browser.",
+  "triggers": [
+   "fecha o tor browser",
+   "fechar tor browser",
+   "feche o tor browser"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Tor Browser"
+   }
+  ]
+ },
+ {
+  "id": "close.spotify",
+  "name": "Spotify",
+  "category": "close",
+  "description": "Fecha o Spotify.",
+  "triggers": [
+   "fecha o spotify",
+   "fechar spotify",
+   "feche o spotify"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Spotify"
+   }
+  ]
+ },
+ {
+  "id": "close.deezer",
+  "name": "Deezer",
+  "category": "close",
+  "description": "Fecha o Deezer.",
+  "triggers": [
+   "fecha o deezer",
+   "fechar deezer",
+   "feche o deezer"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Deezer"
+   }
+  ]
+ },
+ {
+  "id": "close.apple_music",
+  "name": "Apple Music",
+  "category": "close",
+  "description": "Fecha o Apple Music.",
+  "triggers": [
+   "fecha o apple music",
+   "fechar apple music",
+   "feche o apple music"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Apple Music"
+   }
+  ]
+ },
+ {
+  "id": "close.amazon_music",
+  "name": "Amazon Music",
+  "category": "close",
+  "description": "Fecha o Amazon Music.",
+  "triggers": [
+   "fecha o amazon music",
+   "fechar amazon music",
+   "feche o amazon music"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Amazon Music"
+   }
+  ]
+ },
+ {
+  "id": "close.tidal",
+  "name": "Tidal",
+  "category": "close",
+  "description": "Fecha o Tidal.",
+  "triggers": [
+   "fecha o tidal",
+   "fechar tidal",
+   "feche o tidal"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Tidal"
+   }
+  ]
+ },
+ {
+  "id": "close.vlc",
+  "name": "VLC",
+  "category": "close",
+  "description": "Fecha o VLC.",
+  "triggers": [
+   "fecha o vlc",
+   "fechar vlc",
+   "feche o vlc"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "VLC"
+   }
+  ]
+ },
+ {
+  "id": "close.windows_media_player",
+  "name": "Windows Media Player",
+  "category": "close",
+  "description": "Fecha o Windows Media Player.",
+  "triggers": [
+   "fecha o windows media player",
+   "fechar windows media player",
+   "feche o windows media player"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Windows Media Player"
+   }
+  ]
+ },
+ {
+  "id": "close.foobar2000",
+  "name": "Foobar2000",
+  "category": "close",
+  "description": "Fecha o Foobar2000.",
+  "triggers": [
+   "fecha o foobar2000",
+   "fechar foobar2000",
+   "feche o foobar2000"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Foobar2000"
+   }
+  ]
+ },
+ {
+  "id": "close.audacity",
+  "name": "Audacity",
+  "category": "close",
+  "description": "Fecha o Audacity.",
+  "triggers": [
+   "fecha o audacity",
+   "fechar audacity",
+   "feche o audacity"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Audacity"
+   }
+  ]
+ },
+ {
+  "id": "close.aimp",
+  "name": "AIMP",
+  "category": "close",
+  "description": "Fecha o AIMP.",
+  "triggers": [
+   "fecha o aimp",
+   "fechar aimp",
+   "feche o aimp"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "AIMP"
+   }
+  ]
+ },
+ {
+  "id": "close.itunes",
+  "name": "iTunes",
+  "category": "close",
+  "description": "Fecha o iTunes.",
+  "triggers": [
+   "fecha o itunes",
+   "fechar itunes",
+   "feche o itunes"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "iTunes"
+   }
+  ]
+ },
+ {
+  "id": "close.discord",
+  "name": "Discord",
+  "category": "close",
+  "description": "Fecha o Discord.",
+  "triggers": [
+   "fecha o discord",
+   "fechar discord",
+   "feche o discord"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Discord"
+   }
+  ]
+ },
+ {
+  "id": "close.slack",
+  "name": "Slack",
+  "category": "close",
+  "description": "Fecha o Slack.",
+  "triggers": [
+   "fecha o slack",
+   "fechar slack",
+   "feche o slack"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Slack"
+   }
+  ]
+ },
+ {
+  "id": "close.microsoft_teams",
+  "name": "Microsoft Teams",
+  "category": "close",
+  "description": "Fecha o Microsoft Teams.",
+  "triggers": [
+   "fecha o microsoft teams",
+   "fechar microsoft teams",
+   "feche o microsoft teams"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Microsoft Teams"
+   }
+  ]
+ },
+ {
+  "id": "close.zoom",
+  "name": "Zoom",
+  "category": "close",
+  "description": "Fecha o Zoom.",
+  "triggers": [
+   "fecha o zoom",
+   "fechar zoom",
+   "feche o zoom"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Zoom"
+   }
+  ]
+ },
+ {
+  "id": "close.skype",
+  "name": "Skype",
+  "category": "close",
+  "description": "Fecha o Skype.",
+  "triggers": [
+   "fecha o skype",
+   "fechar skype",
+   "feche o skype"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Skype"
+   }
+  ]
+ },
+ {
+  "id": "close.telegram",
+  "name": "Telegram",
+  "category": "close",
+  "description": "Fecha o Telegram.",
+  "triggers": [
+   "fecha o telegram",
+   "fechar telegram",
+   "feche o telegram"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Telegram"
+   }
+  ]
+ },
+ {
+  "id": "close.whatsapp",
+  "name": "WhatsApp",
+  "category": "close",
+  "description": "Fecha o WhatsApp.",
+  "triggers": [
+   "fecha o whatsapp",
+   "fechar whatsapp",
+   "feche o whatsapp"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "WhatsApp"
+   }
+  ]
+ },
+ {
+  "id": "close.signal",
+  "name": "Signal",
+  "category": "close",
+  "description": "Fecha o Signal.",
+  "triggers": [
+   "fecha o signal",
+   "fechar signal",
+   "feche o signal"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Signal"
+   }
+  ]
+ },
+ {
+  "id": "close.messenger",
+  "name": "Messenger",
+  "category": "close",
+  "description": "Fecha o Messenger.",
+  "triggers": [
+   "fecha o messenger",
+   "fechar messenger",
+   "feche o messenger"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Messenger"
+   }
+  ]
+ },
+ {
+  "id": "close.element",
+  "name": "Element",
+  "category": "close",
+  "description": "Fecha o Element.",
+  "triggers": [
+   "fecha o element",
+   "fechar element",
+   "feche o element"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Element"
+   }
+  ]
+ },
+ {
+  "id": "close.word",
+  "name": "Word",
+  "category": "close",
+  "description": "Fecha o Word.",
+  "triggers": [
+   "fecha o word",
+   "fechar word",
+   "feche o word"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Word"
+   }
+  ]
+ },
+ {
+  "id": "close.excel",
+  "name": "Excel",
+  "category": "close",
+  "description": "Fecha o Excel.",
+  "triggers": [
+   "fecha o excel",
+   "fechar excel",
+   "feche o excel"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Excel"
+   }
+  ]
+ },
+ {
+  "id": "close.powerpoint",
+  "name": "PowerPoint",
+  "category": "close",
+  "description": "Fecha o PowerPoint.",
+  "triggers": [
+   "fecha o powerpoint",
+   "fechar powerpoint",
+   "feche o powerpoint"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "PowerPoint"
+   }
+  ]
+ },
+ {
+  "id": "close.outlook",
+  "name": "Outlook",
+  "category": "close",
+  "description": "Fecha o Outlook.",
+  "triggers": [
+   "fecha o outlook",
+   "fechar outlook",
+   "feche o outlook"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Outlook"
+   }
+  ]
+ },
+ {
+  "id": "close.onenote",
+  "name": "OneNote",
+  "category": "close",
+  "description": "Fecha o OneNote.",
+  "triggers": [
+   "fecha o onenote",
+   "fechar onenote",
+   "feche o onenote"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "OneNote"
+   }
+  ]
+ },
+ {
+  "id": "close.access",
+  "name": "Access",
+  "category": "close",
+  "description": "Fecha o Access.",
+  "triggers": [
+   "fecha o access",
+   "fechar access",
+   "feche o access"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Access"
+   }
+  ]
+ },
+ {
+  "id": "close.publisher",
+  "name": "Publisher",
+  "category": "close",
+  "description": "Fecha o Publisher.",
+  "triggers": [
+   "fecha o publisher",
+   "fechar publisher",
+   "feche o publisher"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Publisher"
+   }
+  ]
+ },
+ {
+  "id": "close.onedrive",
+  "name": "OneDrive",
+  "category": "close",
+  "description": "Fecha o OneDrive.",
+  "triggers": [
+   "fecha o onedrive",
+   "fechar onedrive",
+   "feche o onedrive"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "OneDrive"
+   }
+  ]
+ },
+ {
+  "id": "close.libreoffice_writer",
+  "name": "LibreOffice Writer",
+  "category": "close",
+  "description": "Fecha o LibreOffice Writer.",
+  "triggers": [
+   "fecha o libreoffice writer",
+   "fechar libreoffice writer",
+   "feche o libreoffice writer"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "LibreOffice Writer"
+   }
+  ]
+ },
+ {
+  "id": "close.libreoffice_calc",
+  "name": "LibreOffice Calc",
+  "category": "close",
+  "description": "Fecha o LibreOffice Calc.",
+  "triggers": [
+   "fecha o libreoffice calc",
+   "fechar libreoffice calc",
+   "feche o libreoffice calc"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "LibreOffice Calc"
+   }
+  ]
+ },
+ {
+  "id": "close.libreoffice_impress",
+  "name": "LibreOffice Impress",
+  "category": "close",
+  "description": "Fecha o LibreOffice Impress.",
+  "triggers": [
+   "fecha o libreoffice impress",
+   "fechar libreoffice impress",
+   "feche o libreoffice impress"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "LibreOffice Impress"
+   }
+  ]
+ },
+ {
+  "id": "close.notion",
+  "name": "Notion",
+  "category": "close",
+  "description": "Fecha o Notion.",
+  "triggers": [
+   "fecha o notion",
+   "fechar notion",
+   "feche o notion"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Notion"
+   }
+  ]
+ },
+ {
+  "id": "close.obsidian",
+  "name": "Obsidian",
+  "category": "close",
+  "description": "Fecha o Obsidian.",
+  "triggers": [
+   "fecha o obsidian",
+   "fechar obsidian",
+   "feche o obsidian"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Obsidian"
+   }
+  ]
+ },
+ {
+  "id": "close.evernote",
+  "name": "Evernote",
+  "category": "close",
+  "description": "Fecha o Evernote.",
+  "triggers": [
+   "fecha o evernote",
+   "fechar evernote",
+   "feche o evernote"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Evernote"
+   }
+  ]
+ },
+ {
+  "id": "close.todoist",
+  "name": "Todoist",
+  "category": "close",
+  "description": "Fecha o Todoist.",
+  "triggers": [
+   "fecha o todoist",
+   "fechar todoist",
+   "feche o todoist"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Todoist"
+   }
+  ]
+ },
+ {
+  "id": "close.trello",
+  "name": "Trello",
+  "category": "close",
+  "description": "Fecha o Trello.",
+  "triggers": [
+   "fecha o trello",
+   "fechar trello",
+   "feche o trello"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Trello"
+   }
+  ]
+ },
+ {
+  "id": "close.microsoft_to_do",
+  "name": "Microsoft To Do",
+  "category": "close",
+  "description": "Fecha o Microsoft To Do.",
+  "triggers": [
+   "fecha o microsoft to do",
+   "fechar microsoft to do",
+   "feche o microsoft to do"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Microsoft To Do"
+   }
+  ]
+ },
+ {
+  "id": "close.joplin",
+  "name": "Joplin",
+  "category": "close",
+  "description": "Fecha o Joplin.",
+  "triggers": [
+   "fecha o joplin",
+   "fechar joplin",
+   "feche o joplin"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Joplin"
+   }
+  ]
+ },
+ {
+  "id": "close.logseq",
+  "name": "Logseq",
+  "category": "close",
+  "description": "Fecha o Logseq.",
+  "triggers": [
+   "fecha o logseq",
+   "fechar logseq",
+   "feche o logseq"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Logseq"
+   }
+  ]
+ },
+ {
+  "id": "close.anki",
+  "name": "Anki",
+  "category": "close",
+  "description": "Fecha o Anki.",
+  "triggers": [
+   "fecha o anki",
+   "fechar anki",
+   "feche o anki"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Anki"
+   }
+  ]
+ },
+ {
+  "id": "close.xmind",
+  "name": "Xmind",
+  "category": "close",
+  "description": "Fecha o Xmind.",
+  "triggers": [
+   "fecha o xmind",
+   "fechar xmind",
+   "feche o xmind"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Xmind"
+   }
+  ]
+ },
+ {
+  "id": "close.visual_studio_code",
+  "name": "Visual Studio Code",
+  "category": "close",
+  "description": "Fecha o Visual Studio Code.",
+  "triggers": [
+   "fecha o visual studio code",
+   "fechar visual studio code",
+   "feche o visual studio code"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Visual Studio Code"
+   }
+  ]
+ },
+ {
+  "id": "close.visual_studio",
+  "name": "Visual Studio",
+  "category": "close",
+  "description": "Fecha o Visual Studio.",
+  "triggers": [
+   "fecha o visual studio",
+   "fechar visual studio",
+   "feche o visual studio"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Visual Studio"
+   }
+  ]
+ },
+ {
+  "id": "close.pycharm",
+  "name": "PyCharm",
+  "category": "close",
+  "description": "Fecha o PyCharm.",
+  "triggers": [
+   "fecha o pycharm",
+   "fechar pycharm",
+   "feche o pycharm"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "PyCharm"
+   }
+  ]
+ },
+ {
+  "id": "close.intellij_idea",
+  "name": "IntelliJ IDEA",
+  "category": "close",
+  "description": "Fecha o IntelliJ IDEA.",
+  "triggers": [
+   "fecha o intellij idea",
+   "fechar intellij idea",
+   "feche o intellij idea"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "IntelliJ IDEA"
+   }
+  ]
+ },
+ {
+  "id": "close.webstorm",
+  "name": "WebStorm",
+  "category": "close",
+  "description": "Fecha o WebStorm.",
+  "triggers": [
+   "fecha o webstorm",
+   "fechar webstorm",
+   "feche o webstorm"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "WebStorm"
+   }
+  ]
+ },
+ {
+  "id": "close.android_studio",
+  "name": "Android Studio",
+  "category": "close",
+  "description": "Fecha o Android Studio.",
+  "triggers": [
+   "fecha o android studio",
+   "fechar android studio",
+   "feche o android studio"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Android Studio"
+   }
+  ]
+ },
+ {
+  "id": "close.sublime_text",
+  "name": "Sublime Text",
+  "category": "close",
+  "description": "Fecha o Sublime Text.",
+  "triggers": [
+   "fecha o sublime text",
+   "fechar sublime text",
+   "feche o sublime text"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Sublime Text"
+   }
+  ]
+ },
+ {
+  "id": "close.notepad",
+  "name": "Notepad++",
+  "category": "close",
+  "description": "Fecha o Notepad++.",
+  "triggers": [
+   "fecha o notepad++",
+   "fechar notepad++",
+   "feche o notepad++"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Notepad++"
+   }
+  ]
+ },
+ {
+  "id": "close.atom",
+  "name": "Atom",
+  "category": "close",
+  "description": "Fecha o Atom.",
+  "triggers": [
+   "fecha o atom",
+   "fechar atom",
+   "feche o atom"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Atom"
+   }
+  ]
+ },
+ {
+  "id": "close.cursor",
+  "name": "Cursor",
+  "category": "close",
+  "description": "Fecha o Cursor.",
+  "triggers": [
+   "fecha o cursor",
+   "fechar cursor",
+   "feche o cursor"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Cursor"
+   }
+  ]
+ },
+ {
+  "id": "close.git_bash",
+  "name": "Git Bash",
+  "category": "close",
+  "description": "Fecha o Git Bash.",
+  "triggers": [
+   "fecha o git bash",
+   "fechar git bash",
+   "feche o git bash"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Git Bash"
+   }
+  ]
+ },
+ {
+  "id": "close.github_desktop",
+  "name": "GitHub Desktop",
+  "category": "close",
+  "description": "Fecha o GitHub Desktop.",
+  "triggers": [
+   "fecha o github desktop",
+   "fechar github desktop",
+   "feche o github desktop"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "GitHub Desktop"
+   }
+  ]
+ },
+ {
+  "id": "close.docker_desktop",
+  "name": "Docker Desktop",
+  "category": "close",
+  "description": "Fecha o Docker Desktop.",
+  "triggers": [
+   "fecha o docker desktop",
+   "fechar docker desktop",
+   "feche o docker desktop"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Docker Desktop"
+   }
+  ]
+ },
+ {
+  "id": "close.postman",
+  "name": "Postman",
+  "category": "close",
+  "description": "Fecha o Postman.",
+  "triggers": [
+   "fecha o postman",
+   "fechar postman",
+   "feche o postman"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Postman"
+   }
+  ]
+ },
+ {
+  "id": "close.insomnia",
+  "name": "Insomnia",
+  "category": "close",
+  "description": "Fecha o Insomnia.",
+  "triggers": [
+   "fecha o insomnia",
+   "fechar insomnia",
+   "feche o insomnia"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Insomnia"
+   }
+  ]
+ },
+ {
+  "id": "close.dbeaver",
+  "name": "DBeaver",
+  "category": "close",
+  "description": "Fecha o DBeaver.",
+  "triggers": [
+   "fecha o dbeaver",
+   "fechar dbeaver",
+   "feche o dbeaver"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "DBeaver"
+   }
+  ]
+ },
+ {
+  "id": "close.mysql_workbench",
+  "name": "MySQL Workbench",
+  "category": "close",
+  "description": "Fecha o MySQL Workbench.",
+  "triggers": [
+   "fecha o mysql workbench",
+   "fechar mysql workbench",
+   "feche o mysql workbench"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "MySQL Workbench"
+   }
+  ]
+ },
+ {
+  "id": "close.pgadmin",
+  "name": "pgAdmin",
+  "category": "close",
+  "description": "Fecha o pgAdmin.",
+  "triggers": [
+   "fecha o pgadmin",
+   "fechar pgadmin",
+   "feche o pgadmin"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "pgAdmin"
+   }
+  ]
+ },
+ {
+  "id": "close.mongodb_compass",
+  "name": "MongoDB Compass",
+  "category": "close",
+  "description": "Fecha o MongoDB Compass.",
+  "triggers": [
+   "fecha o mongodb compass",
+   "fechar mongodb compass",
+   "feche o mongodb compass"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "MongoDB Compass"
+   }
+  ]
+ },
+ {
+  "id": "close.windows_terminal",
+  "name": "Windows Terminal",
+  "category": "close",
+  "description": "Fecha o Windows Terminal.",
+  "triggers": [
+   "fecha o windows terminal",
+   "fechar windows terminal",
+   "feche o windows terminal"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Windows Terminal"
+   }
+  ]
+ },
+ {
+  "id": "close.powershell",
+  "name": "PowerShell",
+  "category": "close",
+  "description": "Fecha o PowerShell.",
+  "triggers": [
+   "fecha o powershell",
+   "fechar powershell",
+   "feche o powershell"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "PowerShell"
+   }
+  ]
+ },
+ {
+  "id": "close.prompt_de_comando",
+  "name": "Prompt de Comando",
+  "category": "close",
+  "description": "Fecha o Prompt de Comando.",
+  "triggers": [
+   "fecha o prompt de comando",
+   "fechar prompt de comando",
+   "feche o prompt de comando"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Prompt de Comando"
+   }
+  ]
+ },
+ {
+  "id": "close.wsl",
+  "name": "WSL",
+  "category": "close",
+  "description": "Fecha o WSL.",
+  "triggers": [
+   "fecha o wsl",
+   "fechar wsl",
+   "feche o wsl"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "WSL"
+   }
+  ]
+ },
+ {
+  "id": "close.ubuntu",
+  "name": "Ubuntu",
+  "category": "close",
+  "description": "Fecha o Ubuntu.",
+  "triggers": [
+   "fecha o ubuntu",
+   "fechar ubuntu",
+   "feche o ubuntu"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Ubuntu"
+   }
+  ]
+ },
+ {
+  "id": "close.filezilla",
+  "name": "FileZilla",
+  "category": "close",
+  "description": "Fecha o FileZilla.",
+  "triggers": [
+   "fecha o filezilla",
+   "fechar filezilla",
+   "feche o filezilla"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "FileZilla"
+   }
+  ]
+ },
+ {
+  "id": "close.putty",
+  "name": "PuTTY",
+  "category": "close",
+  "description": "Fecha o PuTTY.",
+  "triggers": [
+   "fecha o putty",
+   "fechar putty",
+   "feche o putty"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "PuTTY"
+   }
+  ]
+ },
+ {
+  "id": "close.winscp",
+  "name": "WinSCP",
+  "category": "close",
+  "description": "Fecha o WinSCP.",
+  "triggers": [
+   "fecha o winscp",
+   "fechar winscp",
+   "feche o winscp"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "WinSCP"
+   }
+  ]
+ },
+ {
+  "id": "close.virtualbox",
+  "name": "VirtualBox",
+  "category": "close",
+  "description": "Fecha o VirtualBox.",
+  "triggers": [
+   "fecha o virtualbox",
+   "fechar virtualbox",
+   "feche o virtualbox"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "VirtualBox"
+   }
+  ]
+ },
+ {
+  "id": "close.vmware_workstation",
+  "name": "VMware Workstation",
+  "category": "close",
+  "description": "Fecha o VMware Workstation.",
+  "triggers": [
+   "fecha o vmware workstation",
+   "fechar vmware workstation",
+   "feche o vmware workstation"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "VMware Workstation"
+   }
+  ]
+ },
+ {
+  "id": "close.hyper_v_manager",
+  "name": "Hyper-V Manager",
+  "category": "close",
+  "description": "Fecha o Hyper-V Manager.",
+  "triggers": [
+   "fecha o hyper-v manager",
+   "fechar hyper-v manager",
+   "feche o hyper-v manager"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Hyper-V Manager"
+   }
+  ]
+ },
+ {
+  "id": "close.blender",
+  "name": "Blender",
+  "category": "close",
+  "description": "Fecha o Blender.",
+  "triggers": [
+   "fecha o blender",
+   "fechar blender",
+   "feche o blender"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Blender"
+   }
+  ]
+ },
+ {
+  "id": "close.unity_hub",
+  "name": "Unity Hub",
+  "category": "close",
+  "description": "Fecha o Unity Hub.",
+  "triggers": [
+   "fecha o unity hub",
+   "fechar unity hub",
+   "feche o unity hub"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Unity Hub"
+   }
+  ]
+ },
+ {
+  "id": "close.unreal_engine",
+  "name": "Unreal Engine",
+  "category": "close",
+  "description": "Fecha o Unreal Engine.",
+  "triggers": [
+   "fecha o unreal engine",
+   "fechar unreal engine",
+   "feche o unreal engine"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Unreal Engine"
+   }
+  ]
+ },
+ {
+  "id": "close.godot",
+  "name": "Godot",
+  "category": "close",
+  "description": "Fecha o Godot.",
+  "triggers": [
+   "fecha o godot",
+   "fechar godot",
+   "feche o godot"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Godot"
+   }
+  ]
+ },
+ {
+  "id": "close.gimp",
+  "name": "GIMP",
+  "category": "close",
+  "description": "Fecha o GIMP.",
+  "triggers": [
+   "fecha o gimp",
+   "fechar gimp",
+   "feche o gimp"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "GIMP"
+   }
+  ]
+ },
+ {
+  "id": "close.inkscape",
+  "name": "Inkscape",
+  "category": "close",
+  "description": "Fecha o Inkscape.",
+  "triggers": [
+   "fecha o inkscape",
+   "fechar inkscape",
+   "feche o inkscape"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Inkscape"
+   }
+  ]
+ },
+ {
+  "id": "close.krita",
+  "name": "Krita",
+  "category": "close",
+  "description": "Fecha o Krita.",
+  "triggers": [
+   "fecha o krita",
+   "fechar krita",
+   "feche o krita"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Krita"
+   }
+  ]
+ },
+ {
+  "id": "close.paint_net",
+  "name": "Paint.NET",
+  "category": "close",
+  "description": "Fecha o Paint.NET.",
+  "triggers": [
+   "fecha o paint.net",
+   "fechar paint.net",
+   "feche o paint.net"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Paint.NET"
+   }
+  ]
+ },
+ {
+  "id": "close.photoshop",
+  "name": "Photoshop",
+  "category": "close",
+  "description": "Fecha o Photoshop.",
+  "triggers": [
+   "fecha o photoshop",
+   "fechar photoshop",
+   "feche o photoshop"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Photoshop"
+   }
+  ]
+ },
+ {
+  "id": "close.illustrator",
+  "name": "Illustrator",
+  "category": "close",
+  "description": "Fecha o Illustrator.",
+  "triggers": [
+   "fecha o illustrator",
+   "fechar illustrator",
+   "feche o illustrator"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Illustrator"
+   }
+  ]
+ },
+ {
+  "id": "close.premiere_pro",
+  "name": "Premiere Pro",
+  "category": "close",
+  "description": "Fecha o Premiere Pro.",
+  "triggers": [
+   "fecha o premiere pro",
+   "fechar premiere pro",
+   "feche o premiere pro"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Premiere Pro"
+   }
+  ]
+ },
+ {
+  "id": "close.after_effects",
+  "name": "After Effects",
+  "category": "close",
+  "description": "Fecha o After Effects.",
+  "triggers": [
+   "fecha o after effects",
+   "fechar after effects",
+   "feche o after effects"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "After Effects"
+   }
+  ]
+ },
+ {
+  "id": "close.lightroom",
+  "name": "Lightroom",
+  "category": "close",
+  "description": "Fecha o Lightroom.",
+  "triggers": [
+   "fecha o lightroom",
+   "fechar lightroom",
+   "feche o lightroom"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Lightroom"
+   }
+  ]
+ },
+ {
+  "id": "close.davinci_resolve",
+  "name": "DaVinci Resolve",
+  "category": "close",
+  "description": "Fecha o DaVinci Resolve.",
+  "triggers": [
+   "fecha o davinci resolve",
+   "fechar davinci resolve",
+   "feche o davinci resolve"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "DaVinci Resolve"
+   }
+  ]
+ },
+ {
+  "id": "close.shotcut",
+  "name": "Shotcut",
+  "category": "close",
+  "description": "Fecha o Shotcut.",
+  "triggers": [
+   "fecha o shotcut",
+   "fechar shotcut",
+   "feche o shotcut"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Shotcut"
+   }
+  ]
+ },
+ {
+  "id": "close.kdenlive",
+  "name": "Kdenlive",
+  "category": "close",
+  "description": "Fecha o Kdenlive.",
+  "triggers": [
+   "fecha o kdenlive",
+   "fechar kdenlive",
+   "feche o kdenlive"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Kdenlive"
+   }
+  ]
+ },
+ {
+  "id": "close.obs_studio",
+  "name": "OBS Studio",
+  "category": "close",
+  "description": "Fecha o OBS Studio.",
+  "triggers": [
+   "fecha o obs studio",
+   "fechar obs studio",
+   "feche o obs studio"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "OBS Studio"
+   }
+  ]
+ },
+ {
+  "id": "close.streamlabs",
+  "name": "Streamlabs",
+  "category": "close",
+  "description": "Fecha o Streamlabs.",
+  "triggers": [
+   "fecha o streamlabs",
+   "fechar streamlabs",
+   "feche o streamlabs"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Streamlabs"
+   }
+  ]
+ },
+ {
+  "id": "close.camtasia",
+  "name": "Camtasia",
+  "category": "close",
+  "description": "Fecha o Camtasia.",
+  "triggers": [
+   "fecha o camtasia",
+   "fechar camtasia",
+   "feche o camtasia"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Camtasia"
+   }
+  ]
+ },
+ {
+  "id": "close.capcut",
+  "name": "CapCut",
+  "category": "close",
+  "description": "Fecha o CapCut.",
+  "triggers": [
+   "fecha o capcut",
+   "fechar capcut",
+   "feche o capcut"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "CapCut"
+   }
+  ]
+ },
+ {
+  "id": "close.figma",
+  "name": "Figma",
+  "category": "close",
+  "description": "Fecha o Figma.",
+  "triggers": [
+   "fecha o figma",
+   "fechar figma",
+   "feche o figma"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Figma"
+   }
+  ]
+ },
+ {
+  "id": "close.canva",
+  "name": "Canva",
+  "category": "close",
+  "description": "Fecha o Canva.",
+  "triggers": [
+   "fecha o canva",
+   "fechar canva",
+   "feche o canva"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Canva"
+   }
+  ]
+ },
+ {
+  "id": "close.affinity_photo",
+  "name": "Affinity Photo",
+  "category": "close",
+  "description": "Fecha o Affinity Photo.",
+  "triggers": [
+   "fecha o affinity photo",
+   "fechar affinity photo",
+   "feche o affinity photo"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Affinity Photo"
+   }
+  ]
+ },
+ {
+  "id": "close.affinity_designer",
+  "name": "Affinity Designer",
+  "category": "close",
+  "description": "Fecha o Affinity Designer.",
+  "triggers": [
+   "fecha o affinity designer",
+   "fechar affinity designer",
+   "feche o affinity designer"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Affinity Designer"
+   }
+  ]
+ },
+ {
+  "id": "close.sketchup",
+  "name": "SketchUp",
+  "category": "close",
+  "description": "Fecha o SketchUp.",
+  "triggers": [
+   "fecha o sketchup",
+   "fechar sketchup",
+   "feche o sketchup"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "SketchUp"
+   }
+  ]
+ },
+ {
+  "id": "close.autocad",
+  "name": "AutoCAD",
+  "category": "close",
+  "description": "Fecha o AutoCAD.",
+  "triggers": [
+   "fecha o autocad",
+   "fechar autocad",
+   "feche o autocad"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "AutoCAD"
+   }
+  ]
+ },
+ {
+  "id": "close.fusion_360",
+  "name": "Fusion 360",
+  "category": "close",
+  "description": "Fecha o Fusion 360.",
+  "triggers": [
+   "fecha o fusion 360",
+   "fechar fusion 360",
+   "feche o fusion 360"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Fusion 360"
+   }
+  ]
+ },
+ {
+  "id": "close.freecad",
+  "name": "FreeCAD",
+  "category": "close",
+  "description": "Fecha o FreeCAD.",
+  "triggers": [
+   "fecha o freecad",
+   "fechar freecad",
+   "feche o freecad"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "FreeCAD"
+   }
+  ]
+ },
+ {
+  "id": "close.cura",
+  "name": "Cura",
+  "category": "close",
+  "description": "Fecha o Cura.",
+  "triggers": [
+   "fecha o cura",
+   "fechar cura",
+   "feche o cura"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Cura"
+   }
+  ]
+ },
+ {
+  "id": "close.prusaslicer",
+  "name": "PrusaSlicer",
+  "category": "close",
+  "description": "Fecha o PrusaSlicer.",
+  "triggers": [
+   "fecha o prusaslicer",
+   "fechar prusaslicer",
+   "feche o prusaslicer"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "PrusaSlicer"
+   }
+  ]
+ },
+ {
+  "id": "close.steam",
+  "name": "Steam",
+  "category": "close",
+  "description": "Fecha o Steam.",
+  "triggers": [
+   "fecha o steam",
+   "fechar steam",
+   "feche o steam"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Steam"
+   }
+  ]
+ },
+ {
+  "id": "close.epic_games_launcher",
+  "name": "Epic Games Launcher",
+  "category": "close",
+  "description": "Fecha o Epic Games Launcher.",
+  "triggers": [
+   "fecha o epic games launcher",
+   "fechar epic games launcher",
+   "feche o epic games launcher"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Epic Games Launcher"
+   }
+  ]
+ },
+ {
+  "id": "close.gog_galaxy",
+  "name": "GOG Galaxy",
+  "category": "close",
+  "description": "Fecha o GOG Galaxy.",
+  "triggers": [
+   "fecha o gog galaxy",
+   "fechar gog galaxy",
+   "feche o gog galaxy"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "GOG Galaxy"
+   }
+  ]
+ },
+ {
+  "id": "close.battle_net",
+  "name": "Battle.net",
+  "category": "close",
+  "description": "Fecha o Battle.net.",
+  "triggers": [
+   "fecha o battle.net",
+   "fechar battle.net",
+   "feche o battle.net"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Battle.net"
+   }
+  ]
+ },
+ {
+  "id": "close.ea_app",
+  "name": "EA App",
+  "category": "close",
+  "description": "Fecha o EA App.",
+  "triggers": [
+   "fecha o ea app",
+   "fechar ea app",
+   "feche o ea app"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "EA App"
+   }
+  ]
+ },
+ {
+  "id": "close.ubisoft_connect",
+  "name": "Ubisoft Connect",
+  "category": "close",
+  "description": "Fecha o Ubisoft Connect.",
+  "triggers": [
+   "fecha o ubisoft connect",
+   "fechar ubisoft connect",
+   "feche o ubisoft connect"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Ubisoft Connect"
+   }
+  ]
+ },
+ {
+  "id": "close.xbox",
+  "name": "Xbox",
+  "category": "close",
+  "description": "Fecha o Xbox.",
+  "triggers": [
+   "fecha o xbox",
+   "fechar xbox",
+   "feche o xbox"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Xbox"
+   }
+  ]
+ },
+ {
+  "id": "close.riot_client",
+  "name": "Riot Client",
+  "category": "close",
+  "description": "Fecha o Riot Client.",
+  "triggers": [
+   "fecha o riot client",
+   "fechar riot client",
+   "feche o riot client"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Riot Client"
+   }
+  ]
+ },
+ {
+  "id": "close.minecraft_launcher",
+  "name": "Minecraft Launcher",
+  "category": "close",
+  "description": "Fecha o Minecraft Launcher.",
+  "triggers": [
+   "fecha o minecraft launcher",
+   "fechar minecraft launcher",
+   "feche o minecraft launcher"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Minecraft Launcher"
+   }
+  ]
+ },
+ {
+  "id": "close.roblox",
+  "name": "Roblox",
+  "category": "close",
+  "description": "Fecha o Roblox.",
+  "triggers": [
+   "fecha o roblox",
+   "fechar roblox",
+   "feche o roblox"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Roblox"
+   }
+  ]
+ },
+ {
+  "id": "close.bloco_de_notas",
+  "name": "Bloco de Notas",
+  "category": "close",
+  "description": "Fecha o Bloco de Notas.",
+  "triggers": [
+   "fecha o bloco de notas",
+   "fechar bloco de notas",
+   "feche o bloco de notas"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Bloco de Notas"
+   }
+  ]
+ },
+ {
+  "id": "close.calculadora",
+  "name": "Calculadora",
+  "category": "close",
+  "description": "Fecha o Calculadora.",
+  "triggers": [
+   "fecha o calculadora",
+   "fechar calculadora",
+   "feche o calculadora"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Calculadora"
+   }
+  ]
+ },
+ {
+  "id": "close.paint",
+  "name": "Paint",
+  "category": "close",
+  "description": "Fecha o Paint.",
+  "triggers": [
+   "fecha o paint",
+   "fechar paint",
+   "feche o paint"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Paint"
+   }
+  ]
+ },
+ {
+  "id": "close.paint_3d",
+  "name": "Paint 3D",
+  "category": "close",
+  "description": "Fecha o Paint 3D.",
+  "triggers": [
+   "fecha o paint 3d",
+   "fechar paint 3d",
+   "feche o paint 3d"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Paint 3D"
+   }
+  ]
+ },
+ {
+  "id": "close.ferramenta_de_captura",
+  "name": "Ferramenta de Captura",
+  "category": "close",
+  "description": "Fecha o Ferramenta de Captura.",
+  "triggers": [
+   "fecha o ferramenta de captura",
+   "fechar ferramenta de captura",
+   "feche o ferramenta de captura"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Ferramenta de Captura"
+   }
+  ]
+ },
+ {
+  "id": "close.explorador_de_arquivos",
+  "name": "Explorador de Arquivos",
+  "category": "close",
+  "description": "Fecha o Explorador de Arquivos.",
+  "triggers": [
+   "fecha o explorador de arquivos",
+   "fechar explorador de arquivos",
+   "feche o explorador de arquivos"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Explorador de Arquivos"
+   }
+  ]
+ },
+ {
+  "id": "close.painel_de_controle",
+  "name": "Painel de Controle",
+  "category": "close",
+  "description": "Fecha o Painel de Controle.",
+  "triggers": [
+   "fecha o painel de controle",
+   "fechar painel de controle",
+   "feche o painel de controle"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Painel de Controle"
+   }
+  ]
+ },
+ {
+  "id": "close.gerenciador_de_tarefas",
+  "name": "Gerenciador de Tarefas",
+  "category": "close",
+  "description": "Fecha o Gerenciador de Tarefas.",
+  "triggers": [
+   "fecha o gerenciador de tarefas",
+   "fechar gerenciador de tarefas",
+   "feche o gerenciador de tarefas"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Gerenciador de Tarefas"
+   }
+  ]
+ },
+ {
+  "id": "close.configuracoes",
+  "name": "Configurações",
+  "category": "close",
+  "description": "Fecha o Configurações.",
+  "triggers": [
+   "fecha o configurações",
+   "fechar configurações",
+   "feche o configurações"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Configurações"
+   }
+  ]
+ },
+ {
+  "id": "close.microsoft_store",
+  "name": "Microsoft Store",
+  "category": "close",
+  "description": "Fecha o Microsoft Store.",
+  "triggers": [
+   "fecha o microsoft store",
+   "fechar microsoft store",
+   "feche o microsoft store"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Microsoft Store"
+   }
+  ]
+ },
+ {
+  "id": "close.relogio",
+  "name": "Relógio",
+  "category": "close",
+  "description": "Fecha o Relógio.",
+  "triggers": [
+   "fecha o relógio",
+   "fechar relógio",
+   "feche o relógio"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Relógio"
+   }
+  ]
+ },
+ {
+  "id": "close.calendario",
+  "name": "Calendário",
+  "category": "close",
+  "description": "Fecha o Calendário.",
+  "triggers": [
+   "fecha o calendário",
+   "fechar calendário",
+   "feche o calendário"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Calendário"
+   }
+  ]
+ },
+ {
+  "id": "close.mapas",
+  "name": "Mapas",
+  "category": "close",
+  "description": "Fecha o Mapas.",
+  "triggers": [
+   "fecha o mapas",
+   "fechar mapas",
+   "feche o mapas"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Mapas"
+   }
+  ]
+ },
+ {
+  "id": "close.fotos",
+  "name": "Fotos",
+  "category": "close",
+  "description": "Fecha o Fotos.",
+  "triggers": [
+   "fecha o fotos",
+   "fechar fotos",
+   "feche o fotos"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Fotos"
+   }
+  ]
+ },
+ {
+  "id": "close.camera",
+  "name": "Câmera",
+  "category": "close",
+  "description": "Fecha o Câmera.",
+  "triggers": [
+   "fecha o câmera",
+   "fechar câmera",
+   "feche o câmera"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Câmera"
+   }
+  ]
+ },
+ {
+  "id": "close.gravador_de_voz",
+  "name": "Gravador de Voz",
+  "category": "close",
+  "description": "Fecha o Gravador de Voz.",
+  "triggers": [
+   "fecha o gravador de voz",
+   "fechar gravador de voz",
+   "feche o gravador de voz"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Gravador de Voz"
+   }
+  ]
+ },
+ {
+  "id": "close.clima",
+  "name": "Clima",
+  "category": "close",
+  "description": "Fecha o Clima.",
+  "triggers": [
+   "fecha o clima",
+   "fechar clima",
+   "feche o clima"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Clima"
+   }
+  ]
+ },
+ {
+  "id": "close.noticias",
+  "name": "Notícias",
+  "category": "close",
+  "description": "Fecha o Notícias.",
+  "triggers": [
+   "fecha o notícias",
+   "fechar notícias",
+   "feche o notícias"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Notícias"
+   }
+  ]
+ },
+ {
+  "id": "close.dicas",
+  "name": "Dicas",
+  "category": "close",
+  "description": "Fecha o Dicas.",
+  "triggers": [
+   "fecha o dicas",
+   "fechar dicas",
+   "feche o dicas"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Dicas"
+   }
+  ]
+ },
+ {
+  "id": "close.xbox_game_bar",
+  "name": "Xbox Game Bar",
+  "category": "close",
+  "description": "Fecha o Xbox Game Bar.",
+  "triggers": [
+   "fecha o xbox game bar",
+   "fechar xbox game bar",
+   "feche o xbox game bar"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Xbox Game Bar"
+   }
+  ]
+ },
+ {
+  "id": "close.editor_do_registro",
+  "name": "Editor do Registro",
+  "category": "close",
+  "description": "Fecha o Editor do Registro.",
+  "triggers": [
+   "fecha o editor do registro",
+   "fechar editor do registro",
+   "feche o editor do registro"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Editor do Registro"
+   }
+  ]
+ },
+ {
+  "id": "close.gerenciador_de_dispositivos",
+  "name": "Gerenciador de Dispositivos",
+  "category": "close",
+  "description": "Fecha o Gerenciador de Dispositivos.",
+  "triggers": [
+   "fecha o gerenciador de dispositivos",
+   "fechar gerenciador de dispositivos",
+   "feche o gerenciador de dispositivos"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Gerenciador de Dispositivos"
+   }
+  ]
+ },
+ {
+  "id": "close.gerenciamento_de_disco",
+  "name": "Gerenciamento de Disco",
+  "category": "close",
+  "description": "Fecha o Gerenciamento de Disco.",
+  "triggers": [
+   "fecha o gerenciamento de disco",
+   "fechar gerenciamento de disco",
+   "feche o gerenciamento de disco"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Gerenciamento de Disco"
+   }
+  ]
+ },
+ {
+  "id": "close.visualizador_de_eventos",
+  "name": "Visualizador de Eventos",
+  "category": "close",
+  "description": "Fecha o Visualizador de Eventos.",
+  "triggers": [
+   "fecha o visualizador de eventos",
+   "fechar visualizador de eventos",
+   "feche o visualizador de eventos"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Visualizador de Eventos"
+   }
+  ]
+ },
+ {
+  "id": "close.monitor_de_recursos",
+  "name": "Monitor de Recursos",
+  "category": "close",
+  "description": "Fecha o Monitor de Recursos.",
+  "triggers": [
+   "fecha o monitor de recursos",
+   "fechar monitor de recursos",
+   "feche o monitor de recursos"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Monitor de Recursos"
+   }
+  ]
+ },
+ {
+  "id": "close.informacoes_do_sistema",
+  "name": "Informações do Sistema",
+  "category": "close",
+  "description": "Fecha o Informações do Sistema.",
+  "triggers": [
+   "fecha o informações do sistema",
+   "fechar informações do sistema",
+   "feche o informações do sistema"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Informações do Sistema"
+   }
+  ]
+ },
+ {
+  "id": "close.servicos",
+  "name": "Serviços",
+  "category": "close",
+  "description": "Fecha o Serviços.",
+  "triggers": [
+   "fecha o serviços",
+   "fechar serviços",
+   "feche o serviços"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Serviços"
+   }
+  ]
+ },
+ {
+  "id": "close.agendador_de_tarefas",
+  "name": "Agendador de Tarefas",
+  "category": "close",
+  "description": "Fecha o Agendador de Tarefas.",
+  "triggers": [
+   "fecha o agendador de tarefas",
+   "fechar agendador de tarefas",
+   "feche o agendador de tarefas"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Agendador de Tarefas"
+   }
+  ]
+ },
+ {
+  "id": "close.limpeza_de_disco",
+  "name": "Limpeza de Disco",
+  "category": "close",
+  "description": "Fecha o Limpeza de Disco.",
+  "triggers": [
+   "fecha o limpeza de disco",
+   "fechar limpeza de disco",
+   "feche o limpeza de disco"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Limpeza de Disco"
+   }
+  ]
+ },
+ {
+  "id": "close.desfragmentador",
+  "name": "Desfragmentador",
+  "category": "close",
+  "description": "Fecha o Desfragmentador.",
+  "triggers": [
+   "fecha o desfragmentador",
+   "fechar desfragmentador",
+   "feche o desfragmentador"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Desfragmentador"
+   }
+  ]
+ },
+ {
+  "id": "close.lupa",
+  "name": "Lupa",
+  "category": "close",
+  "description": "Fecha o Lupa.",
+  "triggers": [
+   "fecha o lupa",
+   "fechar lupa",
+   "feche o lupa"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Lupa"
+   }
+  ]
+ },
+ {
+  "id": "close.teclado_virtual",
+  "name": "Teclado Virtual",
+  "category": "close",
+  "description": "Fecha o Teclado Virtual.",
+  "triggers": [
+   "fecha o teclado virtual",
+   "fechar teclado virtual",
+   "feche o teclado virtual"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Teclado Virtual"
+   }
+  ]
+ },
+ {
+  "id": "close.narrador",
+  "name": "Narrador",
+  "category": "close",
+  "description": "Fecha o Narrador.",
+  "triggers": [
+   "fecha o narrador",
+   "fechar narrador",
+   "feche o narrador"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Narrador"
+   }
+  ]
+ },
+ {
+  "id": "close.mapa_de_caracteres",
+  "name": "Mapa de Caracteres",
+  "category": "close",
+  "description": "Fecha o Mapa de Caracteres.",
+  "triggers": [
+   "fecha o mapa de caracteres",
+   "fechar mapa de caracteres",
+   "feche o mapa de caracteres"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Mapa de Caracteres"
+   }
+  ]
+ },
+ {
+  "id": "close.conexao_de_area_de_trabalho_remota",
+  "name": "Conexão de Área de Trabalho Remota",
+  "category": "close",
+  "description": "Fecha o Conexão de Área de Trabalho Remota.",
+  "triggers": [
+   "fecha o conexão de área de trabalho remota",
+   "fechar conexão de área de trabalho remota",
+   "feche o conexão de área de trabalho remota"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Conexão de Área de Trabalho Remota"
+   }
+  ]
+ },
+ {
+  "id": "close.assistencia_rapida",
+  "name": "Assistência Rápida",
+  "category": "close",
+  "description": "Fecha o Assistência Rápida.",
+  "triggers": [
+   "fecha o assistência rápida",
+   "fechar assistência rápida",
+   "feche o assistência rápida"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Assistência Rápida"
+   }
+  ]
+ },
+ {
+  "id": "close.windows_security",
+  "name": "Windows Security",
+  "category": "close",
+  "description": "Fecha o Windows Security.",
+  "triggers": [
+   "fecha o windows security",
+   "fechar windows security",
+   "feche o windows security"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Windows Security"
+   }
+  ]
+ },
+ {
+  "id": "close.firewall_do_windows",
+  "name": "Firewall do Windows",
+  "category": "close",
+  "description": "Fecha o Firewall do Windows.",
+  "triggers": [
+   "fecha o firewall do windows",
+   "fechar firewall do windows",
+   "feche o firewall do windows"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Firewall do Windows"
+   }
+  ]
+ },
+ {
+  "id": "close.backup",
+  "name": "Backup",
+  "category": "close",
+  "description": "Fecha o Backup.",
+  "triggers": [
+   "fecha o backup",
+   "fechar backup",
+   "feche o backup"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Backup"
+   }
+  ]
+ },
+ {
+  "id": "close.restauracao_do_sistema",
+  "name": "Restauração do Sistema",
+  "category": "close",
+  "description": "Fecha o Restauração do Sistema.",
+  "triggers": [
+   "fecha o restauração do sistema",
+   "fechar restauração do sistema",
+   "feche o restauração do sistema"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Restauração do Sistema"
+   }
+  ]
+ },
+ {
+  "id": "close.7_zip",
+  "name": "7-Zip",
+  "category": "close",
+  "description": "Fecha o 7-Zip.",
+  "triggers": [
+   "fecha o 7-zip",
+   "fechar 7-zip",
+   "feche o 7-zip"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "7-Zip"
+   }
+  ]
+ },
+ {
+  "id": "close.winrar",
+  "name": "WinRAR",
+  "category": "close",
+  "description": "Fecha o WinRAR.",
+  "triggers": [
+   "fecha o winrar",
+   "fechar winrar",
+   "feche o winrar"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "WinRAR"
+   }
+  ]
+ },
+ {
+  "id": "close.qbittorrent",
+  "name": "qBittorrent",
+  "category": "close",
+  "description": "Fecha o qBittorrent.",
+  "triggers": [
+   "fecha o qbittorrent",
+   "fechar qbittorrent",
+   "feche o qbittorrent"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "qBittorrent"
+   }
+  ]
+ },
+ {
+  "id": "close.utorrent",
+  "name": "uTorrent",
+  "category": "close",
+  "description": "Fecha o uTorrent.",
+  "triggers": [
+   "fecha o utorrent",
+   "fechar utorrent",
+   "feche o utorrent"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "uTorrent"
+   }
+  ]
+ },
+ {
+  "id": "close.idm",
+  "name": "IDM",
+  "category": "close",
+  "description": "Fecha o IDM.",
+  "triggers": [
+   "fecha o idm",
+   "fechar idm",
+   "feche o idm"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "IDM"
+   }
+  ]
+ },
+ {
+  "id": "close.free_download_manager",
+  "name": "Free Download Manager",
+  "category": "close",
+  "description": "Fecha o Free Download Manager.",
+  "triggers": [
+   "fecha o free download manager",
+   "fechar free download manager",
+   "feche o free download manager"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Free Download Manager"
+   }
+  ]
+ },
+ {
+  "id": "close.bitwarden",
+  "name": "Bitwarden",
+  "category": "close",
+  "description": "Fecha o Bitwarden.",
+  "triggers": [
+   "fecha o bitwarden",
+   "fechar bitwarden",
+   "feche o bitwarden"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Bitwarden"
+   }
+  ]
+ },
+ {
+  "id": "close.keepass",
+  "name": "KeePass",
+  "category": "close",
+  "description": "Fecha o KeePass.",
+  "triggers": [
+   "fecha o keepass",
+   "fechar keepass",
+   "feche o keepass"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "KeePass"
+   }
+  ]
+ },
+ {
+  "id": "close.1password",
+  "name": "1Password",
+  "category": "close",
+  "description": "Fecha o 1Password.",
+  "triggers": [
+   "fecha o 1password",
+   "fechar 1password",
+   "feche o 1password"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "1Password"
+   }
+  ]
+ },
+ {
+  "id": "close.nordvpn",
+  "name": "NordVPN",
+  "category": "close",
+  "description": "Fecha o NordVPN.",
+  "triggers": [
+   "fecha o nordvpn",
+   "fechar nordvpn",
+   "feche o nordvpn"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "NordVPN"
+   }
+  ]
+ },
+ {
+  "id": "close.protonvpn",
+  "name": "ProtonVPN",
+  "category": "close",
+  "description": "Fecha o ProtonVPN.",
+  "triggers": [
+   "fecha o protonvpn",
+   "fechar protonvpn",
+   "feche o protonvpn"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "ProtonVPN"
+   }
+  ]
+ },
+ {
+  "id": "close.malwarebytes",
+  "name": "Malwarebytes",
+  "category": "close",
+  "description": "Fecha o Malwarebytes.",
+  "triggers": [
+   "fecha o malwarebytes",
+   "fechar malwarebytes",
+   "feche o malwarebytes"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Malwarebytes"
+   }
+  ]
+ },
+ {
+  "id": "close.ccleaner",
+  "name": "CCleaner",
+  "category": "close",
+  "description": "Fecha o CCleaner.",
+  "triggers": [
+   "fecha o ccleaner",
+   "fechar ccleaner",
+   "feche o ccleaner"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "CCleaner"
+   }
+  ]
+ },
+ {
+  "id": "close.cpu_z",
+  "name": "CPU-Z",
+  "category": "close",
+  "description": "Fecha o CPU-Z.",
+  "triggers": [
+   "fecha o cpu-z",
+   "fechar cpu-z",
+   "feche o cpu-z"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "CPU-Z"
+   }
+  ]
+ },
+ {
+  "id": "close.gpu_z",
+  "name": "GPU-Z",
+  "category": "close",
+  "description": "Fecha o GPU-Z.",
+  "triggers": [
+   "fecha o gpu-z",
+   "fechar gpu-z",
+   "feche o gpu-z"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "GPU-Z"
+   }
+  ]
+ },
+ {
+  "id": "close.hwmonitor",
+  "name": "HWMonitor",
+  "category": "close",
+  "description": "Fecha o HWMonitor.",
+  "triggers": [
+   "fecha o hwmonitor",
+   "fechar hwmonitor",
+   "feche o hwmonitor"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "HWMonitor"
+   }
+  ]
+ },
+ {
+  "id": "close.msi_afterburner",
+  "name": "MSI Afterburner",
+  "category": "close",
+  "description": "Fecha o MSI Afterburner.",
+  "triggers": [
+   "fecha o msi afterburner",
+   "fechar msi afterburner",
+   "feche o msi afterburner"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "MSI Afterburner"
+   }
+  ]
+ },
+ {
+  "id": "close.crystaldiskinfo",
+  "name": "CrystalDiskInfo",
+  "category": "close",
+  "description": "Fecha o CrystalDiskInfo.",
+  "triggers": [
+   "fecha o crystaldiskinfo",
+   "fechar crystaldiskinfo",
+   "feche o crystaldiskinfo"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "CrystalDiskInfo"
+   }
+  ]
+ },
+ {
+  "id": "close.rufus",
+  "name": "Rufus",
+  "category": "close",
+  "description": "Fecha o Rufus.",
+  "triggers": [
+   "fecha o rufus",
+   "fechar rufus",
+   "feche o rufus"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Rufus"
+   }
+  ]
+ },
+ {
+  "id": "close.ventoy",
+  "name": "Ventoy",
+  "category": "close",
+  "description": "Fecha o Ventoy.",
+  "triggers": [
+   "fecha o ventoy",
+   "fechar ventoy",
+   "feche o ventoy"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Ventoy"
+   }
+  ]
+ },
+ {
+  "id": "close.anydesk",
+  "name": "AnyDesk",
+  "category": "close",
+  "description": "Fecha o AnyDesk.",
+  "triggers": [
+   "fecha o anydesk",
+   "fechar anydesk",
+   "feche o anydesk"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "AnyDesk"
+   }
+  ]
+ },
+ {
+  "id": "close.teamviewer",
+  "name": "TeamViewer",
+  "category": "close",
+  "description": "Fecha o TeamViewer.",
+  "triggers": [
+   "fecha o teamviewer",
+   "fechar teamviewer",
+   "feche o teamviewer"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "TeamViewer"
+   }
+  ]
+ },
+ {
+  "id": "close.parsec",
+  "name": "Parsec",
+  "category": "close",
+  "description": "Fecha o Parsec.",
+  "triggers": [
+   "fecha o parsec",
+   "fechar parsec",
+   "feche o parsec"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Parsec"
+   }
+  ]
+ },
+ {
+  "id": "close.moonlight",
+  "name": "Moonlight",
+  "category": "close",
+  "description": "Fecha o Moonlight.",
+  "triggers": [
+   "fecha o moonlight",
+   "fechar moonlight",
+   "feche o moonlight"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Moonlight"
+   }
+  ]
+ },
+ {
+  "id": "close.sunshine",
+  "name": "Sunshine",
+  "category": "close",
+  "description": "Fecha o Sunshine.",
+  "triggers": [
+   "fecha o sunshine",
+   "fechar sunshine",
+   "feche o sunshine"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Sunshine"
+   }
+  ]
+ },
+ {
+  "id": "close.sharex",
+  "name": "ShareX",
+  "category": "close",
+  "description": "Fecha o ShareX.",
+  "triggers": [
+   "fecha o sharex",
+   "fechar sharex",
+   "feche o sharex"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "ShareX"
+   }
+  ]
+ },
+ {
+  "id": "close.lightshot",
+  "name": "Lightshot",
+  "category": "close",
+  "description": "Fecha o Lightshot.",
+  "triggers": [
+   "fecha o lightshot",
+   "fechar lightshot",
+   "feche o lightshot"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Lightshot"
+   }
+  ]
+ },
+ {
+  "id": "close.greenshot",
+  "name": "Greenshot",
+  "category": "close",
+  "description": "Fecha o Greenshot.",
+  "triggers": [
+   "fecha o greenshot",
+   "fechar greenshot",
+   "feche o greenshot"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Greenshot"
+   }
+  ]
+ },
+ {
+  "id": "close.everything",
+  "name": "Everything",
+  "category": "close",
+  "description": "Fecha o Everything.",
+  "triggers": [
+   "fecha o everything",
+   "fechar everything",
+   "feche o everything"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Everything"
+   }
+  ]
+ },
+ {
+  "id": "close.powertoys",
+  "name": "PowerToys",
+  "category": "close",
+  "description": "Fecha o PowerToys.",
+  "triggers": [
+   "fecha o powertoys",
+   "fechar powertoys",
+   "feche o powertoys"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "PowerToys"
+   }
+  ]
+ },
+ {
+  "id": "close.adobe_acrobat",
+  "name": "Adobe Acrobat",
+  "category": "close",
+  "description": "Fecha o Adobe Acrobat.",
+  "triggers": [
+   "fecha o adobe acrobat",
+   "fechar adobe acrobat",
+   "feche o adobe acrobat"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Adobe Acrobat"
+   }
+  ]
+ },
+ {
+  "id": "close.foxit_reader",
+  "name": "Foxit Reader",
+  "category": "close",
+  "description": "Fecha o Foxit Reader.",
+  "triggers": [
+   "fecha o foxit reader",
+   "fechar foxit reader",
+   "feche o foxit reader"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Foxit Reader"
+   }
+  ]
+ },
+ {
+  "id": "close.sumatrapdf",
+  "name": "SumatraPDF",
+  "category": "close",
+  "description": "Fecha o SumatraPDF.",
+  "triggers": [
+   "fecha o sumatrapdf",
+   "fechar sumatrapdf",
+   "feche o sumatrapdf"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "SumatraPDF"
+   }
+  ]
+ },
+ {
+  "id": "close.calibre",
+  "name": "Calibre",
+  "category": "close",
+  "description": "Fecha o Calibre.",
+  "triggers": [
+   "fecha o calibre",
+   "fechar calibre",
+   "feche o calibre"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Calibre"
+   }
+  ]
+ },
+ {
+  "id": "close.kindle",
+  "name": "Kindle",
+  "category": "close",
+  "description": "Fecha o Kindle.",
+  "triggers": [
+   "fecha o kindle",
+   "fechar kindle",
+   "feche o kindle"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Kindle"
+   }
+  ]
+ },
+ {
+  "id": "close.audible",
+  "name": "Audible",
+  "category": "close",
+  "description": "Fecha o Audible.",
+  "triggers": [
+   "fecha o audible",
+   "fechar audible",
+   "feche o audible"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Audible"
+   }
+  ]
+ },
+ {
+  "id": "close.netflix",
+  "name": "Netflix",
+  "category": "close",
+  "description": "Fecha o Netflix.",
+  "triggers": [
+   "fecha o netflix",
+   "fechar netflix",
+   "feche o netflix"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Netflix"
+   }
+  ]
+ },
+ {
+  "id": "close.prime_video",
+  "name": "Prime Video",
+  "category": "close",
+  "description": "Fecha o Prime Video.",
+  "triggers": [
+   "fecha o prime video",
+   "fechar prime video",
+   "feche o prime video"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Prime Video"
+   }
+  ]
+ },
+ {
+  "id": "close.disney_plus",
+  "name": "Disney Plus",
+  "category": "close",
+  "description": "Fecha o Disney Plus.",
+  "triggers": [
+   "fecha o disney plus",
+   "fechar disney plus",
+   "feche o disney plus"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Disney Plus"
+   }
+  ]
+ },
+ {
+  "id": "close.plex",
+  "name": "Plex",
+  "category": "close",
+  "description": "Fecha o Plex.",
+  "triggers": [
+   "fecha o plex",
+   "fechar plex",
+   "feche o plex"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Plex"
+   }
+  ]
+ },
+ {
+  "id": "close.kodi",
+  "name": "Kodi",
+  "category": "close",
+  "description": "Fecha o Kodi.",
+  "triggers": [
+   "fecha o kodi",
+   "fechar kodi",
+   "feche o kodi"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Kodi"
+   }
+  ]
+ },
+ {
+  "id": "close.stremio",
+  "name": "Stremio",
+  "category": "close",
+  "description": "Fecha o Stremio.",
+  "triggers": [
+   "fecha o stremio",
+   "fechar stremio",
+   "feche o stremio"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Stremio"
+   }
+  ]
+ },
+ {
+  "id": "close.hbo_max",
+  "name": "HBO Max",
+  "category": "close",
+  "description": "Fecha o HBO Max.",
+  "triggers": [
+   "fecha o hbo max",
+   "fechar hbo max",
+   "feche o hbo max"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "HBO Max"
+   }
+  ]
+ },
+ {
+  "id": "close.globoplay",
+  "name": "Globoplay",
+  "category": "close",
+  "description": "Fecha o Globoplay.",
+  "triggers": [
+   "fecha o globoplay",
+   "fechar globoplay",
+   "feche o globoplay"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Globoplay"
+   }
+  ]
+ },
+ {
+  "id": "close.crunchyroll",
+  "name": "Crunchyroll",
+  "category": "close",
+  "description": "Fecha o Crunchyroll.",
+  "triggers": [
+   "fecha o crunchyroll",
+   "fechar crunchyroll",
+   "feche o crunchyroll"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Crunchyroll"
+   }
+  ]
+ },
+ {
+  "id": "close.twitch",
+  "name": "Twitch",
+  "category": "close",
+  "description": "Fecha o Twitch.",
+  "triggers": [
+   "fecha o twitch",
+   "fechar twitch",
+   "feche o twitch"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Twitch"
+   }
+  ]
+ },
+ {
+  "id": "close.youtube_music",
+  "name": "YouTube Music",
+  "category": "close",
+  "description": "Fecha o YouTube Music.",
+  "triggers": [
+   "fecha o youtube music",
+   "fechar youtube music",
+   "feche o youtube music"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "YouTube Music"
+   }
+  ]
+ },
+ {
+  "id": "close.spotify_podcasts",
+  "name": "Spotify Podcasts",
+  "category": "close",
+  "description": "Fecha o Spotify Podcasts.",
+  "triggers": [
+   "fecha o spotify podcasts",
+   "fechar spotify podcasts",
+   "feche o spotify podcasts"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Spotify Podcasts"
+   }
+  ]
+ },
+ {
+  "id": "close.pocket_casts",
+  "name": "Pocket Casts",
+  "category": "close",
+  "description": "Fecha o Pocket Casts.",
+  "triggers": [
+   "fecha o pocket casts",
+   "fechar pocket casts",
+   "feche o pocket casts"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Pocket Casts"
+   }
+  ]
+ },
+ {
+  "id": "close.deezer_podcasts",
+  "name": "Deezer Podcasts",
+  "category": "close",
+  "description": "Fecha o Deezer Podcasts.",
+  "triggers": [
+   "fecha o deezer podcasts",
+   "fechar deezer podcasts",
+   "feche o deezer podcasts"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Deezer Podcasts"
+   }
+  ]
+ },
+ {
+  "id": "close.locally_uncensored",
+  "name": "Locally Uncensored",
+  "category": "close",
+  "description": "Fecha o Locally Uncensored.",
+  "triggers": [
+   "fecha o locally uncensored",
+   "fechar locally uncensored",
+   "feche o locally uncensored"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Locally Uncensored"
+   }
+  ]
+ },
+ {
+  "id": "close.lm_studio",
+  "name": "LM Studio",
+  "category": "close",
+  "description": "Fecha o LM Studio.",
+  "triggers": [
+   "fecha o lm studio",
+   "fechar lm studio",
+   "feche o lm studio"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "LM Studio"
+   }
+  ]
+ },
+ {
+  "id": "close.ollama",
+  "name": "Ollama",
+  "category": "close",
+  "description": "Fecha o Ollama.",
+  "triggers": [
+   "fecha o ollama",
+   "fechar ollama",
+   "feche o ollama"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Ollama"
+   }
+  ]
+ },
+ {
+  "id": "close.jan",
+  "name": "Jan",
+  "category": "close",
+  "description": "Fecha o Jan.",
+  "triggers": [
+   "fecha o jan",
+   "fechar jan",
+   "feche o jan"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Jan"
+   }
+  ]
+ },
+ {
+  "id": "close.chatgpt",
+  "name": "ChatGPT",
+  "category": "close",
+  "description": "Fecha o ChatGPT.",
+  "triggers": [
+   "fecha o chatgpt",
+   "fechar chatgpt",
+   "feche o chatgpt"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "ChatGPT"
+   }
+  ]
+ },
+ {
+  "id": "close.claude",
+  "name": "Claude",
+  "category": "close",
+  "description": "Fecha o Claude.",
+  "triggers": [
+   "fecha o claude",
+   "fechar claude",
+   "feche o claude"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Claude"
+   }
+  ]
+ },
+ {
+  "id": "close.copilot",
+  "name": "Copilot",
+  "category": "close",
+  "description": "Fecha o Copilot.",
+  "triggers": [
+   "fecha o copilot",
+   "fechar copilot",
+   "feche o copilot"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Copilot"
+   }
+  ]
+ },
+ {
+  "id": "close.perplexity",
+  "name": "Perplexity",
+  "category": "close",
+  "description": "Fecha o Perplexity.",
+  "triggers": [
+   "fecha o perplexity",
+   "fechar perplexity",
+   "feche o perplexity"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Perplexity"
+   }
+  ]
+ },
+ {
+  "id": "close.gemini",
+  "name": "Gemini",
+  "category": "close",
+  "description": "Fecha o Gemini.",
+  "triggers": [
+   "fecha o gemini",
+   "fechar gemini",
+   "feche o gemini"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Gemini"
+   }
+  ]
+ },
+ {
+  "id": "close.poe",
+  "name": "Poe",
+  "category": "close",
+  "description": "Fecha o Poe.",
+  "triggers": [
+   "fecha o poe",
+   "fechar poe",
+   "feche o poe"
+  ],
+  "steps": [
+   {
+    "kind": "close",
+    "value": "Poe"
+   }
+  ]
+ }
+]

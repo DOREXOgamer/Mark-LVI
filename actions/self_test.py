@@ -27,15 +27,10 @@ import time
 from pathlib import Path
 
 from core import outcome
+from core.storage import base_dir
 
 
-def _base_dir() -> Path:
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).parent
-    return Path(__file__).resolve().parent.parent
-
-
-BASE_DIR = _base_dir()
+BASE_DIR = base_dir()
 RESULT_FILE = BASE_DIR / "memory" / "self_test.json"
 _WEEK = 7 * 24 * 3600
 _running = threading.Lock()
