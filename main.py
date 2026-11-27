@@ -251,7 +251,7 @@ def _pcm_visemes(samples, sr: int = 24000):
         return []
 
 
-def _describe_tools(declarations) -> str:
+def _describe_tools(declarations, brief: bool = False) -> str:
     """One line per capability, straight from the live tool declarations.
 
     Derived rather than written down: the action and plugin registries are
@@ -270,6 +270,13 @@ def _describe_tools(declarations) -> str:
         if not name:
             continue
         desc = " ".join(str(desc).split())
+        if brief:
+            # The local engine sends each turn's full declarations anyway; the
+            # prompt only needs to know what exists. 64 tools x 150 characters
+            # was ~10,000 characters the server read again on every cold start.
+            first = re.split(r"(?<=[.;:])\s", desc, 1)[0][:60] if desc else ""
+            lines.append(f"- {name}: {first}" if first else f"- {name}")
+            continue
         lines.append(f"- {name}: {desc[:150]}" if desc else f"- {name}")
     return "\n".join(lines)
 
@@ -642,6 +649,7 @@ class JarvisLive:
         self._screen_live_until    = 0.0     # monotonic deadline of live screen vision; 0 = off
         self._screen_live_goal     = ""      # what the user asked the live view to watch for
         self._screen_live_noted    = None    # session object already told that live vision is on
+        self._screen_live_kick_at  = 0.0     # monotonic time an action asked for a fresh frame
         self._interrupted          = False   # True while draining audio after user interrupt
         # Which engine is holding the conversation, and what it can do.
         # None means Gemini Live — the default and, unless somebody has gone to
@@ -649,6 +657,7 @@ class JarvisLive:
         # branch below that reads it treats None as "everything is available",
         # so the Live path is exactly what it was.
         self._engine_caps          = None
+        self._engine_ready         = False   # local engine checked and answering (once per run)
         # Set only when a local pipeline is running, so push-to-talk can tell it
         # the turn is over. Live decides that on the server; nothing does here.
         self._engine               = None
@@ -747,6 +756,9 @@ class JarvisLive:
         self.ui.get_plugins = self._plugin_registry.list_for_ui
         self.ui.get_plugin_settings = self._plugin_registry.settings_schemas  # ⚙ settings tab
         self.ui.request_say = self.plugin_say   # plugins: mid-task speech channel
+        # mouse_control etc.: "I just changed the screen — send a frame now".
+        # A plain float write, safe from the plugin's worker thread.
+        self.ui.screen_live_kick = lambda: setattr(self, "_screen_live_kick_at", time.monotonic())
 
         # ── Wake word ────────────────────────────────────────────────────────
         # _awake gates the mic (see _listen_audio) and the background speakers.
@@ -1226,7 +1238,10 @@ class JarvisLive:
         sys_prompt = _render_prompt(sys_prompt, {
             "assistant_name": self._asst_name,
             "platform": f"{_platform.system()} {_platform.release()}".strip(),
-            "capabilities": _describe_tools(_all_decls),
+            "capabilities": _describe_tools(
+                _all_decls,
+                brief=bool(self._engine_caps and (self._engine_caps.get("max_tools")
+                                                  or self._engine_caps.get("max_tool_chars")))),
             "limits": _describe_limits(
                 has_vision="screen_process" in _names,
                 has_mic=True,
@@ -1744,7 +1759,11 @@ class JarvisLive:
                     "or something clearly needs their attention.")
             return (f"Live screen vision is ON for {minutes:.0f} minutes: frames of the "
                     "user's screen (about one per second, only when it changes) now "
-                    "arrive in this conversation. Confirm in one short sentence." + goal)
+                    "arrive in this conversation. Confirm in one short sentence." + goal
+                    + " To click something you see, call mouse_control with 'alvo' = a short "
+                    "description of it (most reliable), or x,y on a 0-1000 grid of the "
+                    "frame (0,0 top-left) — never pixels; frames are smaller than the screen. "
+                    "After each mouse action a fresh frame arrives: check it before the next step.")
         left = self._screen_live_until - time.monotonic()
         return (f"Live screen vision is on, {left / 60:.0f} more minutes."
                 if left > 0 else "Live screen vision is off.")
@@ -1753,8 +1772,17 @@ class JarvisLive:
         """Stream the screen into the current session while live vision is on."""
         from actions.screen_processor import capture_screen_live
         last_sig, last_sent, errors, was_on = None, 0.0, 0, False
+        kick_seen = self._screen_live_kick_at
         while True:
-            await asyncio.sleep(self._SCREEN_LIVE_INTERVAL)
+            # Wait out the interval, but wake early when an action (a mouse
+            # click) asks for a fresh frame: the model should see the result
+            # within a fraction of a second, not up to a second later.
+            waited = 0.0
+            while waited < self._SCREEN_LIVE_INTERVAL and self._screen_live_kick_at == kick_seen:
+                await asyncio.sleep(0.05)
+                waited += 0.05
+            kicked = self._screen_live_kick_at != kick_seen
+            kick_seen = self._screen_live_kick_at
             on = self._screen_live_on()
             if was_on and not on and self._screen_live_until:
                 # Ran out of time (a manual stop sets the deadline to 0).
@@ -1796,7 +1824,7 @@ class JarvisLive:
                 continue
 
             now = time.monotonic()
-            moved = (last_sig is None
+            moved = (kicked or last_sig is None
                      or float(np.mean(np.abs(sig - last_sig))) >= self._SCREEN_LIVE_CHANGE)
             if not moved and now - last_sent < self._SCREEN_LIVE_REFRESH:
                 continue
@@ -2667,10 +2695,29 @@ class JarvisLive:
             llm_id = str(pipe.get("llm") or "").strip()
             if not llm_id:
                 raise RuntimeError("no language model is chosen")
+            self._ensure_local_server(llm_id)
+            # No model chosen yet: a local server usually has exactly one loaded,
+            # so ask it before calling the field "missing".
+            if not get_provider_config(llm_id).get("model"):
+                self._fill_model_from_server(llm_id)
             missing = registry.missing_fields(llm_id, get_provider_config(llm_id))
             if missing:
-                raise RuntimeError(f"{llm_id} needs: {', '.join(missing)}")
+                if [m.lower() for m in missing] == ["model"]:
+                    raise RuntimeError("o servidor do modelo local não respondeu — abra o "
+                                       "Locally Uncensored (ou escolha o modelo em ⚙ → ENGINE & PROVIDERS)")
+                raise RuntimeError(f"{llm_id} precisa de: {', '.join(missing)}")
             llm = registry.build(llm_id, get_provider_config(llm_id))
+
+            # Ready, not just configured. A local server without its key builds
+            # fine and then answers 401 to the first sentence; Whisper without
+            # faster-whisper hears nothing. Either would leave an assistant that
+            # looks alive and cannot talk — so check once, and fall back to Gemini
+            # (the except below) saying exactly what is missing.
+            if not self._engine_ready:
+                problem = self._local_engine_problem(llm, llm_id, pipe)
+                if problem:
+                    raise RuntimeError(problem)
+                self._engine_ready = True
 
             # Ask the model whether it can see, once, and remember the answer.
             #
@@ -2698,10 +2745,110 @@ class JarvisLive:
             # A local engine that will not start must never mean no assistant.
             # Falling back to Live is the whole reason the ladder exists, and
             # the reason is said out loud rather than left in a console.
-            self.ui.write_log(f"SYS: local engine unavailable ({e}) — "
-                              f"using Gemini Live.")
+            self.ui.write_log(f"SYS: Motor local indisponível — {e}. Usando o Gemini nesta sessão.")
             print(f"[JARVIS] Pipeline engine unavailable: {e}")
             return None
+
+    def _ensure_local_server(self, llm_id: str) -> None:
+        """Use the server that answers, or start ANA's own (providers/local_server).
+
+        A loopback address that does not answer, or answers 401 because its key
+        was never pasted, used to mean "fall back to Gemini until somebody opens
+        Locally Uncensored". The llama.cpp binary and the models are already on
+        disk, so ANA starts one herself on 127.0.0.1:8130 — loopback only, no
+        key — and remembers it. `auto_server: "0"` in the settings turns this off.
+        """
+        if llm_id != "openai_compat":
+            return
+        from memory.config_manager import get_provider_config, save_provider_config
+        from providers import local_server as ls
+        from providers import registry
+        from providers.llm_openai import _is_loopback
+        cfg = get_provider_config(llm_id)
+        if str(cfg.get("auto_server", "1")).strip().lower() in ("0", "false", "off", "no"):
+            return
+        base = str(cfg.get("base_url") or "").strip().rstrip("/")
+        if base and not _is_loopback(base):
+            return                      # a cloud endpoint: nothing to start
+        if base and base != ls.BASE_URL:
+            # Someone else's server on this computer: keep it if it serves.
+            try:
+                llm = registry.build(llm_id, cfg)
+                if not getattr(llm, "model", ""):
+                    names = list(llm.models(timeout=3) or [])
+                    if names:
+                        llm.model = names[0]
+                ok, why = llm.probe(check_vision=False)
+            except Exception as e:
+                ok, why = False, str(e)
+            if ok:
+                return
+            self.ui.write_log(f"SYS: o servidor local em {base} não serviu ({str(why)[:80]}) — "
+                              f"ligando o servidor próprio da ANA.")
+        try:
+            url, model = ls.ensure_running(str(cfg.get("gguf") or ""),
+                                           server_path=str(cfg.get("server_path") or ""),
+                                           models_dir=str(cfg.get("models_dir") or ""),
+                                           log=self.ui.write_log)
+        except Exception as e:
+            print(f"[JARVIS] own model server not started: {e}")
+            if base == ls.BASE_URL or not base:
+                raise RuntimeError(str(e)) from None
+            return                      # let the usual check explain the other server
+        if url != base or model != cfg.get("model"):
+            save_provider_config(llm_id, {"base_url": url, "model": model})
+
+    @staticmethod
+    def _fill_model_from_server(llm_id: str) -> None:
+        """Take the first model the server lists and remember it."""
+        try:
+            from memory.config_manager import get_provider_config, save_provider_config
+            from providers import registry
+            names = list(registry.build(llm_id, get_provider_config(llm_id)).models() or [])
+            if names:
+                save_provider_config(llm_id, {"model": names[0]})
+                print(f"[JARVIS] local model chosen automatically: {names[0]}")
+        except Exception as e:
+            print(f"[JARVIS] could not list the local server's models: {e}")
+
+    def _local_engine_problem(self, llm, llm_id: str, pipe: dict) -> str:
+        """'' when the local engine can hold a conversation, else what is missing
+        (in Portuguese, for the activity log)."""
+        from importlib.util import find_spec
+        from memory.config_manager import get_provider_config, save_provider_config
+        stt_id = str(pipe.get("stt") or "").strip()
+        if stt_id == "whisper":
+            backend = str(get_provider_config("whisper").get("backend") or "local")
+            if backend != "api" and find_spec("faster_whisper") is None:
+                return "falta instalar o reconhecimento de fala (pip install faster-whisper)"
+        # A server with one model needs no choice: take it and remember it.
+        if hasattr(llm, "model") and not getattr(llm, "model", ""):
+            try:
+                names = list(llm.models() or [])
+            except Exception:
+                names = []
+            if len(names) >= 1:
+                llm.model = names[0]
+                save_provider_config(llm_id, {"model": names[0]})
+        probe = getattr(llm, "probe", None)
+        if probe is None:
+            return ""
+        try:
+            ok, msg = probe(check_vision=False)
+        except TypeError:
+            ok, msg = probe()
+        except Exception as e:
+            ok, msg = False, str(e)
+        if ok:
+            return ""
+        if "refused the key" in msg:
+            return ("o servidor do modelo local recusou a chave — cole a chave do Locally "
+                    "Uncensored em ⚙ → ENGINE & PROVIDERS")
+        if "Nothing answered" in msg:
+            return "o servidor do modelo local não respondeu — abra o Locally Uncensored"
+        if "No model" in msg:
+            return "nenhum modelo escolhido no servidor local"
+        return f"o modelo local não respondeu ({msg})"
 
     @asynccontextmanager
     async def _open_session(self, live_model: str, config):

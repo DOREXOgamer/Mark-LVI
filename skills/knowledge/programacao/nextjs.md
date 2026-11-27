@@ -3,6 +3,7 @@ title: Next.js
 aliases: [next, nextjs, next.js]
 tags: [react, fullstack, ssr]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Next.js
 

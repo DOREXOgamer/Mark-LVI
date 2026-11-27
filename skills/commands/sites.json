@@ -1,5 +1,100 @@
 [
  {
+  "id": "site.unity_manual",
+  "name": "Unity Manual",
+  "category": "site",
+  "description": "Abre https://docs.unity3d.com/Manual/index.html.",
+  "triggers": [
+   "abra o site unity manual",
+   "abrir unity manual",
+   "entrar no unity manual",
+   "ir para o unity manual"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://docs.unity3d.com/Manual/index.html"
+   }
+  ]
+ },
+ {
+  "id": "site.unity_scripting_api",
+  "name": "Unity Scripting API",
+  "category": "site",
+  "description": "Abre https://docs.unity3d.com/ScriptReference/index.html.",
+  "triggers": [
+   "abra o site unity scripting api",
+   "abrir unity scripting api",
+   "entrar no unity scripting api",
+   "ir para o unity scripting api"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://docs.unity3d.com/ScriptReference/index.html"
+   }
+  ]
+ },
+ {
+  "id": "site.unity_learn",
+  "name": "Unity Learn",
+  "category": "site",
+  "description": "Abre https://learn.unity.com.",
+  "triggers": [
+   "abra o site unity learn",
+   "abrir unity learn",
+   "entrar no unity learn",
+   "ir para o unity learn"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://learn.unity.com"
+   }
+  ]
+ },
+ {
+  "id": "site.unity_discussions",
+  "name": "Unity Discussions",
+  "category": "site",
+  "description": "Abre https://discussions.unity.com.",
+  "triggers": [
+   "abra o site unity discussions",
+   "abrir unity discussions",
+   "entrar no unity discussions",
+   "ir para o unity discussions"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://discussions.unity.com"
+   }
+  ]
+ },
+ {
+  "id": "site.unity_dashboard",
+  "name": "Unity Dashboard",
+  "category": "site",
+  "description": "Abre https://cloud.unity.com.",
+  "triggers": [
+   "abra o site unity dashboard",
+   "abrir unity dashboard",
+   "entrar no unity dashboard",
+   "ir para o unity dashboard"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://cloud.unity.com"
+   }
+  ]
+ },
+ {
   "id": "site.youtube",
   "name": "YouTube",
   "category": "site",
@@ -9,6 +104,9 @@
    "abrir youtube",
    "entrar no youtube",
    "ir para o youtube"
+  ],
+  "aliases": [
+   "yt"
   ],
   "steps": [
    {
@@ -28,6 +126,10 @@
    "entrar no gmail",
    "ir para o gmail"
   ],
+  "aliases": [
+   "email",
+   "meu email"
+  ],
   "steps": [
    {
     "kind": "url",
@@ -46,6 +148,7 @@
    "entrar no google",
    "ir para o google"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -63,6 +166,9 @@
    "abrir google drive",
    "entrar no google drive",
    "ir para o google drive"
+  ],
+  "aliases": [
+   "drive"
   ],
   "steps": [
    {
@@ -82,6 +188,7 @@
    "entrar no google docs",
    "ir para o google docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -100,6 +207,7 @@
    "entrar no google planilhas",
    "ir para o google planilhas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -118,6 +226,7 @@
    "entrar no google slides",
    "ir para o google slides"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -135,6 +244,9 @@
    "abrir google agenda",
    "entrar no google agenda",
    "ir para o google agenda"
+  ],
+  "aliases": [
+   "agenda"
   ],
   "steps": [
    {
@@ -154,6 +266,9 @@
    "entrar no google maps",
    "ir para o google maps"
   ],
+  "aliases": [
+   "maps"
+  ],
   "steps": [
    {
     "kind": "url",
@@ -172,6 +287,7 @@
    "entrar no google fotos",
    "ir para o google fotos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -189,6 +305,9 @@
    "abrir google tradutor",
    "entrar no google tradutor",
    "ir para o google tradutor"
+  ],
+  "aliases": [
+   "tradutor"
   ],
   "steps": [
    {
@@ -208,6 +327,7 @@
    "entrar no google keep",
    "ir para o google keep"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -226,6 +346,7 @@
    "entrar no google meet",
    "ir para o google meet"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -244,6 +365,7 @@
    "entrar no google notícias",
    "ir para o google notícias"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -262,6 +384,7 @@
    "entrar no google earth",
    "ir para o google earth"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -280,6 +403,7 @@
    "entrar no google classroom",
    "ir para o google classroom"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -298,6 +422,7 @@
    "entrar no google forms",
    "ir para o google forms"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -316,6 +441,7 @@
    "entrar no google analytics",
    "ir para o google analytics"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -334,6 +460,7 @@
    "entrar no google play",
    "ir para o google play"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -352,6 +479,7 @@
    "entrar no google scholar",
    "ir para o google scholar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -370,6 +498,7 @@
    "entrar no outlook web",
    "ir para o outlook web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -388,6 +517,7 @@
    "entrar no onedrive web",
    "ir para o onedrive web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -406,6 +536,7 @@
    "entrar no office online",
    "ir para o office online"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -424,6 +555,7 @@
    "entrar no microsoft 365",
    "ir para o microsoft 365"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -442,6 +574,7 @@
    "entrar no bing",
    "ir para o bing"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -459,6 +592,10 @@
    "abrir facebook",
    "entrar no facebook",
    "ir para o facebook"
+  ],
+  "aliases": [
+   "face",
+   "fb"
   ],
   "steps": [
    {
@@ -478,6 +615,9 @@
    "entrar no instagram",
    "ir para o instagram"
   ],
+  "aliases": [
+   "insta"
+  ],
   "steps": [
    {
     "kind": "url",
@@ -495,6 +635,9 @@
    "abrir x twitter",
    "entrar no x twitter",
    "ir para o x twitter"
+  ],
+  "aliases": [
+   "twitter"
   ],
   "steps": [
    {
@@ -514,6 +657,7 @@
    "entrar no tiktok",
    "ir para o tiktok"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -532,6 +676,7 @@
    "entrar no linkedin",
    "ir para o linkedin"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -550,6 +695,7 @@
    "entrar no reddit",
    "ir para o reddit"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -568,6 +714,7 @@
    "entrar no pinterest",
    "ir para o pinterest"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -586,6 +733,7 @@
    "entrar no tumblr",
    "ir para o tumblr"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -604,6 +752,7 @@
    "entrar no threads",
    "ir para o threads"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -622,6 +771,7 @@
    "entrar no bluesky",
    "ir para o bluesky"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -639,6 +789,10 @@
    "abrir whatsapp web",
    "entrar no whatsapp web",
    "ir para o whatsapp web"
+  ],
+  "aliases": [
+   "zap web",
+   "whats web"
   ],
   "steps": [
    {
@@ -658,6 +812,7 @@
    "entrar no telegram web",
    "ir para o telegram web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -676,6 +831,7 @@
    "entrar no discord web",
    "ir para o discord web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -694,6 +850,7 @@
    "entrar no messenger web",
    "ir para o messenger web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -712,6 +869,7 @@
    "entrar no snapchat web",
    "ir para o snapchat web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -730,6 +888,7 @@
    "entrar no netflix",
    "ir para o netflix"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -747,6 +906,10 @@
    "abrir prime video",
    "entrar no prime video",
    "ir para o prime video"
+  ],
+  "aliases": [
+   "amazon prime",
+   "prime"
   ],
   "steps": [
    {
@@ -766,6 +929,10 @@
    "entrar no disney plus",
    "ir para o disney plus"
   ],
+  "aliases": [
+   "disney",
+   "disney+"
+  ],
   "steps": [
    {
     "kind": "url",
@@ -784,6 +951,7 @@
    "entrar no max",
    "ir para o max"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -802,6 +970,7 @@
    "entrar no globoplay",
    "ir para o globoplay"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -820,6 +989,7 @@
    "entrar no crunchyroll",
    "ir para o crunchyroll"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -838,6 +1008,7 @@
    "entrar no twitch",
    "ir para o twitch"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -856,6 +1027,7 @@
    "entrar no kick",
    "ir para o kick"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -874,6 +1046,7 @@
    "entrar no spotify web",
    "ir para o spotify web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -892,6 +1065,7 @@
    "entrar no deezer web",
    "ir para o deezer web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -910,6 +1084,7 @@
    "entrar no youtube music",
    "ir para o youtube music"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -928,6 +1103,7 @@
    "entrar no soundcloud",
    "ir para o soundcloud"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -946,6 +1122,7 @@
    "entrar no apple music web",
    "ir para o apple music web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -964,6 +1141,7 @@
    "entrar no letterboxd",
    "ir para o letterboxd"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -982,6 +1160,7 @@
    "entrar no imdb",
    "ir para o imdb"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1000,6 +1179,7 @@
    "entrar no rotten tomatoes",
    "ir para o rotten tomatoes"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1018,6 +1198,7 @@
    "entrar no justwatch",
    "ir para o justwatch"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1036,6 +1217,7 @@
    "entrar no filmow",
    "ir para o filmow"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1054,6 +1236,7 @@
    "entrar no myanimelist",
    "ir para o myanimelist"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1072,6 +1255,7 @@
    "entrar no goodreads",
    "ir para o goodreads"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1090,6 +1274,7 @@
    "entrar no g1",
    "ir para o g1"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1108,6 +1293,7 @@
    "entrar no uol",
    "ir para o uol"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1126,6 +1312,7 @@
    "entrar no folha de s.paulo",
    "ir para o folha de s.paulo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1144,6 +1331,7 @@
    "entrar no estadão",
    "ir para o estadão"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1162,6 +1350,7 @@
    "entrar no cnn brasil",
    "ir para o cnn brasil"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1180,6 +1369,7 @@
    "entrar no bbc brasil",
    "ir para o bbc brasil"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1198,6 +1388,7 @@
    "entrar no o globo",
    "ir para o o globo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1216,6 +1407,7 @@
    "entrar no terra",
    "ir para o terra"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1234,6 +1426,7 @@
    "entrar no r7",
    "ir para o r7"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1252,6 +1445,7 @@
    "entrar no metrópoles",
    "ir para o metrópoles"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1270,6 +1464,7 @@
    "entrar no ge globo",
    "ir para o ge globo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1288,6 +1483,7 @@
    "entrar no espn brasil",
    "ir para o espn brasil"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1306,6 +1502,7 @@
    "entrar no lance",
    "ir para o lance"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1324,6 +1521,7 @@
    "entrar no placar",
    "ir para o placar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1342,6 +1540,7 @@
    "entrar no sofascore",
    "ir para o sofascore"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1360,6 +1559,7 @@
    "entrar no valor econômico",
    "ir para o valor econômico"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1378,6 +1578,7 @@
    "entrar no infomoney",
    "ir para o infomoney"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1396,6 +1597,7 @@
    "entrar no exame",
    "ir para o exame"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1414,6 +1616,7 @@
    "entrar no investing",
    "ir para o investing"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1432,6 +1635,7 @@
    "entrar no tradingview",
    "ir para o tradingview"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1450,6 +1654,7 @@
    "entrar no tecmundo",
    "ir para o tecmundo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1468,6 +1673,7 @@
    "entrar no olhar digital",
    "ir para o olhar digital"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1486,6 +1692,7 @@
    "entrar no canaltech",
    "ir para o canaltech"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1504,6 +1711,7 @@
    "entrar no tecnoblog",
    "ir para o tecnoblog"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1522,6 +1730,7 @@
    "entrar no the verge",
    "ir para o the verge"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1540,6 +1749,7 @@
    "entrar no ars technica",
    "ir para o ars technica"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1558,6 +1768,7 @@
    "entrar no hacker news",
    "ir para o hacker news"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1576,6 +1787,7 @@
    "entrar no techcrunch",
    "ir para o techcrunch"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1594,6 +1806,7 @@
    "entrar no wired",
    "ir para o wired"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1612,6 +1825,7 @@
    "entrar no engadget",
    "ir para o engadget"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1630,6 +1844,7 @@
    "entrar no amazon",
    "ir para o amazon"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1647,6 +1862,9 @@
    "abrir mercado livre",
    "entrar no mercado livre",
    "ir para o mercado livre"
+  ],
+  "aliases": [
+   "mercadolivre"
   ],
   "steps": [
    {
@@ -1666,6 +1884,7 @@
    "entrar no shopee",
    "ir para o shopee"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1684,6 +1903,7 @@
    "entrar no aliexpress",
    "ir para o aliexpress"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1701,6 +1921,9 @@
    "abrir magazine luiza",
    "entrar no magazine luiza",
    "ir para o magazine luiza"
+  ],
+  "aliases": [
+   "magalu"
   ],
   "steps": [
    {
@@ -1720,6 +1943,7 @@
    "entrar no americanas",
    "ir para o americanas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1738,6 +1962,7 @@
    "entrar no casas bahia",
    "ir para o casas bahia"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1756,6 +1981,7 @@
    "entrar no kabum",
    "ir para o kabum"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1774,6 +2000,7 @@
    "entrar no pichau",
    "ir para o pichau"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1792,6 +2019,7 @@
    "entrar no terabyte",
    "ir para o terabyte"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1810,6 +2038,7 @@
    "entrar no olx",
    "ir para o olx"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1828,6 +2057,7 @@
    "entrar no enjoei",
    "ir para o enjoei"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1846,6 +2076,7 @@
    "entrar no shein",
    "ir para o shein"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1864,6 +2095,7 @@
    "entrar no netshoes",
    "ir para o netshoes"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1882,6 +2114,7 @@
    "entrar no zoom comparador",
    "ir para o zoom comparador"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1900,6 +2133,7 @@
    "entrar no buscapé",
    "ir para o buscapé"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1918,6 +2152,7 @@
    "entrar no pelando",
    "ir para o pelando"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1936,6 +2171,7 @@
    "entrar no ifood",
    "ir para o ifood"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1954,6 +2190,7 @@
    "entrar no rappi",
    "ir para o rappi"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1965,17 +2202,18 @@
   "id": "site.uber",
   "name": "Uber",
   "category": "site",
-  "description": "Abre https://m.uber.com.",
+  "description": "Abre https://www.uber.com/br/pt-br/.",
   "triggers": [
    "abra o site uber",
    "abrir uber",
    "entrar no uber",
    "ir para o uber"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
-    "value": "https://m.uber.com"
+    "value": "https://www.uber.com/br/pt-br/"
    }
   ]
  },
@@ -1990,6 +2228,7 @@
    "entrar no 99",
    "ir para o 99"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2008,6 +2247,7 @@
    "entrar no booking",
    "ir para o booking"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2026,6 +2266,7 @@
    "entrar no airbnb",
    "ir para o airbnb"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2044,6 +2285,7 @@
    "entrar no decolar",
    "ir para o decolar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2062,6 +2304,7 @@
    "entrar no google voos",
    "ir para o google voos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2080,6 +2323,7 @@
    "entrar no skyscanner",
    "ir para o skyscanner"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2098,6 +2342,7 @@
    "entrar no latam",
    "ir para o latam"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2116,6 +2361,7 @@
    "entrar no gol",
    "ir para o gol"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2134,6 +2380,7 @@
    "entrar no azul",
    "ir para o azul"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2152,6 +2399,7 @@
    "entrar no trivago",
    "ir para o trivago"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2170,6 +2418,7 @@
    "entrar no github",
    "ir para o github"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2188,6 +2437,7 @@
    "entrar no gitlab",
    "ir para o gitlab"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2206,6 +2456,7 @@
    "entrar no stack overflow",
    "ir para o stack overflow"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2224,6 +2475,7 @@
    "entrar no mdn",
    "ir para o mdn"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2242,6 +2494,7 @@
    "entrar no w3schools",
    "ir para o w3schools"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2260,6 +2513,7 @@
    "entrar no python docs",
    "ir para o python docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2278,6 +2532,7 @@
    "entrar no pypi",
    "ir para o pypi"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2296,6 +2551,7 @@
    "entrar no npm",
    "ir para o npm"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2314,6 +2570,7 @@
    "entrar no react docs",
    "ir para o react docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2332,6 +2589,7 @@
    "entrar no vue docs",
    "ir para o vue docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2350,6 +2608,7 @@
    "entrar no angular docs",
    "ir para o angular docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2368,6 +2627,7 @@
    "entrar no svelte docs",
    "ir para o svelte docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2386,6 +2646,7 @@
    "entrar no next.js docs",
    "ir para o next.js docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2404,6 +2665,7 @@
    "entrar no node.js docs",
    "ir para o node.js docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2422,6 +2684,7 @@
    "entrar no deno",
    "ir para o deno"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2440,6 +2703,7 @@
    "entrar no typescript docs",
    "ir para o typescript docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2458,6 +2722,7 @@
    "entrar no rust docs",
    "ir para o rust docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2476,6 +2741,7 @@
    "entrar no go docs",
    "ir para o go docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2494,6 +2760,7 @@
    "entrar no kotlin docs",
    "ir para o kotlin docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2512,6 +2779,7 @@
    "entrar no java docs",
    "ir para o java docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2530,6 +2798,7 @@
    "entrar no c sharp docs",
    "ir para o c sharp docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2548,6 +2817,7 @@
    "entrar no microsoft learn",
    "ir para o microsoft learn"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2566,6 +2836,7 @@
    "entrar no docker hub",
    "ir para o docker hub"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2584,6 +2855,7 @@
    "entrar no kubernetes docs",
    "ir para o kubernetes docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2602,6 +2874,7 @@
    "entrar no terraform docs",
    "ir para o terraform docs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2620,6 +2893,7 @@
    "entrar no aws console",
    "ir para o aws console"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2638,6 +2912,7 @@
    "entrar no google cloud console",
    "ir para o google cloud console"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2656,6 +2931,7 @@
    "entrar no azure portal",
    "ir para o azure portal"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2674,6 +2950,7 @@
    "entrar no vercel",
    "ir para o vercel"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2692,6 +2969,7 @@
    "entrar no netlify",
    "ir para o netlify"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2710,6 +2988,7 @@
    "entrar no cloudflare",
    "ir para o cloudflare"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2728,6 +3007,7 @@
    "entrar no supabase",
    "ir para o supabase"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2746,6 +3026,7 @@
    "entrar no firebase",
    "ir para o firebase"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2764,6 +3045,7 @@
    "entrar no heroku",
    "ir para o heroku"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2782,6 +3064,7 @@
    "entrar no render",
    "ir para o render"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2800,6 +3083,7 @@
    "entrar no replit",
    "ir para o replit"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2818,6 +3102,7 @@
    "entrar no codepen",
    "ir para o codepen"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2836,6 +3121,7 @@
    "entrar no codesandbox",
    "ir para o codesandbox"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2854,6 +3140,7 @@
    "entrar no jsfiddle",
    "ir para o jsfiddle"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2872,6 +3159,7 @@
    "entrar no leetcode",
    "ir para o leetcode"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2890,6 +3178,7 @@
    "entrar no hackerrank",
    "ir para o hackerrank"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2908,6 +3197,7 @@
    "entrar no codewars",
    "ir para o codewars"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2926,6 +3216,7 @@
    "entrar no kaggle",
    "ir para o kaggle"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2944,6 +3235,7 @@
    "entrar no hugging face",
    "ir para o hugging face"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2962,6 +3254,7 @@
    "entrar no papers with code",
    "ir para o papers with code"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2980,6 +3273,7 @@
    "entrar no arxiv",
    "ir para o arxiv"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -2998,6 +3292,7 @@
    "entrar no google ai studio",
    "ir para o google ai studio"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3015,6 +3310,9 @@
    "abrir chatgpt web",
    "entrar no chatgpt web",
    "ir para o chatgpt web"
+  ],
+  "aliases": [
+   "chat gpt"
   ],
   "steps": [
    {
@@ -3034,6 +3332,7 @@
    "entrar no claude web",
    "ir para o claude web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3052,6 +3351,7 @@
    "entrar no perplexity web",
    "ir para o perplexity web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3070,6 +3370,7 @@
    "entrar no gemini web",
    "ir para o gemini web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3088,6 +3389,7 @@
    "entrar no copilot web",
    "ir para o copilot web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3106,6 +3408,7 @@
    "entrar no deepseek web",
    "ir para o deepseek web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3124,6 +3427,7 @@
    "entrar no poe web",
    "ir para o poe web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3142,6 +3446,7 @@
    "entrar no midjourney",
    "ir para o midjourney"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3160,6 +3465,7 @@
    "entrar no regex101",
    "ir para o regex101"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3178,6 +3484,7 @@
    "entrar no json formatter",
    "ir para o json formatter"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3196,6 +3503,7 @@
    "entrar no can i use",
    "ir para o can i use"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3214,6 +3522,7 @@
    "entrar no devdocs",
    "ir para o devdocs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3232,6 +3541,7 @@
    "entrar no excalidraw",
    "ir para o excalidraw"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3250,6 +3560,7 @@
    "entrar no draw.io",
    "ir para o draw.io"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3268,6 +3579,7 @@
    "entrar no miro",
    "ir para o miro"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3286,6 +3598,7 @@
    "entrar no figma web",
    "ir para o figma web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3304,6 +3617,7 @@
    "entrar no canva web",
    "ir para o canva web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3322,6 +3636,7 @@
    "entrar no photopea",
    "ir para o photopea"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3340,6 +3655,7 @@
    "entrar no remove.bg",
    "ir para o remove.bg"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3358,6 +3674,7 @@
    "entrar no tinypng",
    "ir para o tinypng"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3376,6 +3693,7 @@
    "entrar no unsplash",
    "ir para o unsplash"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3394,6 +3712,7 @@
    "entrar no pexels",
    "ir para o pexels"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3412,6 +3731,7 @@
    "entrar no freepik",
    "ir para o freepik"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3430,6 +3750,7 @@
    "entrar no flaticon",
    "ir para o flaticon"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3448,6 +3769,7 @@
    "entrar no google fonts",
    "ir para o google fonts"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3466,6 +3788,7 @@
    "entrar no coolors",
    "ir para o coolors"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3484,6 +3807,7 @@
    "entrar no dribbble",
    "ir para o dribbble"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3502,6 +3826,7 @@
    "entrar no behance",
    "ir para o behance"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3520,6 +3845,7 @@
    "entrar no sketchfab",
    "ir para o sketchfab"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3538,6 +3864,7 @@
    "entrar no poly haven",
    "ir para o poly haven"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3556,6 +3883,7 @@
    "entrar no thingiverse",
    "ir para o thingiverse"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3574,6 +3902,7 @@
    "entrar no printables",
    "ir para o printables"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3592,6 +3921,7 @@
    "entrar no mixamo",
    "ir para o mixamo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3610,6 +3940,7 @@
    "entrar no blender manual",
    "ir para o blender manual"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3628,6 +3959,7 @@
    "entrar no blender python api",
    "ir para o blender python api"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3646,6 +3978,7 @@
    "entrar no blenderkit",
    "ir para o blenderkit"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3664,6 +3997,7 @@
    "entrar no itch.io",
    "ir para o itch.io"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3682,6 +4016,7 @@
    "entrar no unity asset store",
    "ir para o unity asset store"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3700,6 +4035,7 @@
    "entrar no steam web",
    "ir para o steam web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3718,6 +4054,7 @@
    "entrar no epic games store",
    "ir para o epic games store"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3736,6 +4073,7 @@
    "entrar no gog",
    "ir para o gog"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3754,6 +4092,7 @@
    "entrar no humble bundle",
    "ir para o humble bundle"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3772,6 +4111,7 @@
    "entrar no isthereanydeal",
    "ir para o isthereanydeal"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3790,6 +4130,7 @@
    "entrar no steamdb",
    "ir para o steamdb"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3808,6 +4149,7 @@
    "entrar no howlongtobeat",
    "ir para o howlongtobeat"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3826,6 +4168,7 @@
    "entrar no nexus mods",
    "ir para o nexus mods"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3844,6 +4187,7 @@
    "entrar no protondb",
    "ir para o protondb"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3862,6 +4206,7 @@
    "entrar no metacritic",
    "ir para o metacritic"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3880,6 +4225,7 @@
    "entrar no wikipedia",
    "ir para o wikipedia"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3898,6 +4244,7 @@
    "entrar no wikipedia em inglês",
    "ir para o wikipedia em inglês"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3916,6 +4263,7 @@
    "entrar no dicionário michaelis",
    "ir para o dicionário michaelis"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3934,6 +4282,7 @@
    "entrar no dicio",
    "ir para o dicio"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3952,6 +4301,7 @@
    "entrar no sinônimos",
    "ir para o sinônimos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3970,6 +4320,7 @@
    "entrar no conjugação",
    "ir para o conjugação"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -3988,6 +4339,7 @@
    "entrar no linguee",
    "ir para o linguee"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4006,6 +4358,7 @@
    "entrar no deepl",
    "ir para o deepl"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4024,6 +4377,7 @@
    "entrar no reverso",
    "ir para o reverso"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4042,6 +4396,7 @@
    "entrar no duolingo",
    "ir para o duolingo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4060,6 +4415,7 @@
    "entrar no khan academy",
    "ir para o khan academy"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4078,6 +4434,7 @@
    "entrar no coursera",
    "ir para o coursera"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4096,6 +4453,7 @@
    "entrar no udemy",
    "ir para o udemy"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4114,6 +4472,7 @@
    "entrar no edx",
    "ir para o edx"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4132,6 +4491,7 @@
    "entrar no alura",
    "ir para o alura"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4150,6 +4510,7 @@
    "entrar no rocketseat",
    "ir para o rocketseat"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4168,6 +4529,7 @@
    "entrar no freecodecamp",
    "ir para o freecodecamp"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4186,6 +4548,7 @@
    "entrar no brilliant",
    "ir para o brilliant"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4204,6 +4567,7 @@
    "entrar no wolfram alpha",
    "ir para o wolfram alpha"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4222,6 +4586,7 @@
    "entrar no desmos",
    "ir para o desmos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4240,6 +4605,7 @@
    "entrar no geogebra",
    "ir para o geogebra"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4258,6 +4624,7 @@
    "entrar no symbolab",
    "ir para o symbolab"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4276,6 +4643,7 @@
    "entrar no brainly",
    "ir para o brainly"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4294,6 +4662,7 @@
    "entrar no toda matéria",
    "ir para o toda matéria"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4312,6 +4681,7 @@
    "entrar no brasil escola",
    "ir para o brasil escola"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4330,6 +4700,7 @@
    "entrar no gov.br",
    "ir para o gov.br"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4348,6 +4719,7 @@
    "entrar no receita federal",
    "ir para o receita federal"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4366,6 +4738,7 @@
    "entrar no inss meu",
    "ir para o inss meu"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4384,6 +4757,7 @@
    "entrar no detran sp",
    "ir para o detran sp"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4402,6 +4776,7 @@
    "entrar no enem",
    "ir para o enem"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4419,6 +4794,10 @@
    "abrir correios rastreio",
    "entrar no correios rastreio",
    "ir para o correios rastreio"
+  ],
+  "aliases": [
+   "rastreio",
+   "correios"
   ],
   "steps": [
    {
@@ -4438,6 +4817,7 @@
    "entrar no banco central",
    "ir para o banco central"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4456,6 +4836,7 @@
    "entrar no registrato",
    "ir para o registrato"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4474,6 +4855,7 @@
    "entrar no serasa",
    "ir para o serasa"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4492,6 +4874,7 @@
    "entrar no nubank",
    "ir para o nubank"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4510,6 +4893,7 @@
    "entrar no inter",
    "ir para o inter"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4528,6 +4912,7 @@
    "entrar no itaú",
    "ir para o itaú"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4546,6 +4931,7 @@
    "entrar no bradesco",
    "ir para o bradesco"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4564,6 +4950,7 @@
    "entrar no caixa",
    "ir para o caixa"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4582,6 +4969,7 @@
    "entrar no banco do brasil",
    "ir para o banco do brasil"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4600,6 +4988,7 @@
    "entrar no picpay",
    "ir para o picpay"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4618,6 +5007,7 @@
    "entrar no mercado pago",
    "ir para o mercado pago"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4636,6 +5026,7 @@
    "entrar no paypal",
    "ir para o paypal"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4654,6 +5045,7 @@
    "entrar no wise",
    "ir para o wise"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4672,6 +5064,7 @@
    "entrar no binance",
    "ir para o binance"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4690,6 +5083,7 @@
    "entrar no clima tempo",
    "ir para o clima tempo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4708,6 +5102,7 @@
    "entrar no windy",
    "ir para o windy"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4726,6 +5121,7 @@
    "entrar no previsão inmet",
    "ir para o previsão inmet"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4744,6 +5140,7 @@
    "entrar no speedtest",
    "ir para o speedtest"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4762,6 +5159,7 @@
    "entrar no fast",
    "ir para o fast"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4780,6 +5178,7 @@
    "entrar no down detector",
    "ir para o down detector"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4798,6 +5197,7 @@
    "entrar no have i been pwned",
    "ir para o have i been pwned"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4816,6 +5216,7 @@
    "entrar no virustotal",
    "ir para o virustotal"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4834,6 +5235,7 @@
    "entrar no meu ip",
    "ir para o meu ip"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4852,6 +5254,7 @@
    "entrar no time and date",
    "ir para o time and date"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4870,6 +5273,7 @@
    "entrar no letras",
    "ir para o letras"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4888,6 +5292,7 @@
    "entrar no cifra club",
    "ir para o cifra club"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4906,6 +5311,7 @@
    "entrar no genius",
    "ir para o genius"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4924,6 +5330,7 @@
    "entrar no shazam web",
    "ir para o shazam web"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4942,6 +5349,7 @@
    "entrar no last.fm",
    "ir para o last.fm"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4960,6 +5368,7 @@
    "entrar no tudogostoso",
    "ir para o tudogostoso"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4978,6 +5387,7 @@
    "entrar no panelinha",
    "ir para o panelinha"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -4996,6 +5406,7 @@
    "entrar no receitas nestlé",
    "ir para o receitas nestlé"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -5014,6 +5425,7 @@
    "entrar no tabela taco",
    "ir para o tabela taco"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -5032,6 +5444,7 @@
    "entrar no myfitnesspal",
    "ir para o myfitnesspal"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -5050,6 +5463,7 @@
    "entrar no strava",
    "ir para o strava"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -5068,6 +5482,7 @@
    "entrar no calculadora imc",
    "ir para o calculadora imc"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -5086,6 +5501,7 @@
    "entrar no hevy",
    "ir para o hevy"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -5104,6 +5520,7 @@
    "entrar no medium",
    "ir para o medium"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -5122,6 +5539,7 @@
    "entrar no substack",
    "ir para o substack"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -5140,6 +5558,7 @@
    "entrar no dev.to",
    "ir para o dev.to"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -5158,6 +5577,7 @@
    "entrar no product hunt",
    "ir para o product hunt"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -5176,6 +5596,7 @@
    "entrar no indie hackers",
    "ir para o indie hackers"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -5194,6 +5615,7 @@
    "entrar no quora",
    "ir para o quora"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -5212,6 +5634,7 @@
    "entrar no archive.org",
    "ir para o archive.org"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",

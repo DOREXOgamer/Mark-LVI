@@ -3,6 +3,7 @@ title: Python
 aliases: [py, python, python3]
 tags: [linguagem, scripts]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Python
 

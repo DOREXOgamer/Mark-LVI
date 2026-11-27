@@ -3,6 +3,7 @@ title: Tailwind CSS
 aliases: [tailwind, tw]
 tags: [css, frontend]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Tailwind CSS
 

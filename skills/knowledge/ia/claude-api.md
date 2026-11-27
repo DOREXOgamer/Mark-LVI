@@ -3,6 +3,7 @@ title: API do Claude
 aliases: [claude, anthropic, claude api]
 tags: [ia, api]
 category: ia
+generated: _build_knowledge.py
 ---
 # API do Claude
 

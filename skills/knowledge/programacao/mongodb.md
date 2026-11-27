@@ -3,6 +3,7 @@ title: MongoDB
 aliases: [mongo, mongodb]
 tags: [banco, nosql]
 category: programacao
+generated: _build_knowledge.py
 ---
 # MongoDB
 

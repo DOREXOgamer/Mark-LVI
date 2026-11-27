@@ -3,6 +3,7 @@ title: Testes de software
 aliases: [testes, testing, teste unitario, tdd]
 tags: [qualidade, codigo]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Testes de software
 

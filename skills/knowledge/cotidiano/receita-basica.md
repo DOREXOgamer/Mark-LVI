@@ -3,6 +3,7 @@ title: Cozinha: técnicas básicas
 aliases: [cozinhar, receita, cozinha]
 tags: [cozinha, cotidiano]
 category: cotidiano
+generated: _build_knowledge.py
 ---
 # Cozinha: técnicas básicas
 

@@ -3,6 +3,7 @@ title: React
 aliases: [rea, reactjs, react.js]
 tags: [frontend, javascript, ui]
 category: programacao
+generated: _build_knowledge.py
 ---
 # React
 

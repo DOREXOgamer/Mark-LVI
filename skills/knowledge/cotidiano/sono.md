@@ -3,6 +3,7 @@ title: Dormir melhor
 aliases: [sono, insonia, dormir]
 tags: [saude]
 category: cotidiano
+generated: _build_knowledge.py
 ---
 # Dormir melhor
 

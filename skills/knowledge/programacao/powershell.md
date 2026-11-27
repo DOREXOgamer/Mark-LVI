@@ -3,6 +3,7 @@ title: PowerShell
 aliases: [ps, powershell, pwsh]
 tags: [windows, terminal]
 category: programacao
+generated: _build_knowledge.py
 ---
 # PowerShell
 

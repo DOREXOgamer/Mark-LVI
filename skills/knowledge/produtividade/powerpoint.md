@@ -3,6 +3,7 @@ title: Apresentações
 aliases: [powerpoint, slides, apresentacao]
 tags: [office, comunicacao]
 category: produtividade
+generated: _build_knowledge.py
 ---
 # Apresentações
 

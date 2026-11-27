@@ -3,6 +3,7 @@ title: VPN
 aliases: [vpn]
 tags: [redes, privacidade]
 category: redes
+generated: _build_knowledge.py
 ---
 # VPN
 

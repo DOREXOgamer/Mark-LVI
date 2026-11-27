@@ -3,6 +3,7 @@ title: Golpes comuns
 aliases: [golpe, phishing, fraude, golpe pix]
 tags: [seguranca, cotidiano]
 category: redes
+generated: _build_knowledge.py
 ---
 # Golpes comuns
 

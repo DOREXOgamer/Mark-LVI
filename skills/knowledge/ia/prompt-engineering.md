@@ -3,6 +3,7 @@ title: Como escrever bons prompts
 aliases: [prompt, engenharia de prompt, prompt engineering]
 tags: [ia]
 category: ia
+generated: _build_knowledge.py
 ---
 # Como escrever bons prompts
 

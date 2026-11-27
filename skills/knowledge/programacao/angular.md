@@ -3,6 +3,7 @@ title: Angular
 aliases: [ang, angular]
 tags: [frontend, typescript]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Angular
 

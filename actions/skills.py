@@ -46,6 +46,7 @@ SKILLS_DIR = base_dir() / "skills"
 _KINDS = {"app", "close", "url", "uri", "keys", "press", "volume", "wait"}
 _lock = threading.Lock()
 _cache: dict | None = None
+RUN_THRESHOLD = 0.72      # below this a match is a suggestion, not a command
 
 
 def fold(text: str) -> str:
@@ -125,59 +126,302 @@ def count() -> dict:
 #  Matching
 # ─────────────────────────────────────────────────────────────────────────────
 
-def _template_match(trigger: str, said: str) -> str | None:
-    """'pesquisar no youtube {q}' vs 'pesquisar no youtube lofi' → 'lofi'."""
-    if "{q}" not in trigger:
-        return None
-    head = trigger.split("{q}")[0].strip()
-    if said.startswith(head + " ") and len(said) > len(head) + 1:
-        return said[len(head):].strip()
-    return None
+# HOW A SENTENCE BECOMES A SKILL
+#     Comparing the whole sentence with every trigger by letters picked
+#     "PyCharm" for "abre o chrome" and "Zoom" for "abre o jogo" — similar
+#     letters, nothing in common. So a sentence is read the way a person reads
+#     it instead: an INTENT (open, close, search, settings, folder) from its
+#     verb, and a NAME matched as whole words against skill names and aliases.
+#     Without a recognised name nothing runs. Shortcuts and media keys, which
+#     have no name, match when every word of one of their phrases is present
+#     and those words are most of the sentence.
+
+# Conjugations and synonyms → one lemma, applied to sentences and phrases alike.
+_LEMMA = {
+    **dict.fromkeys(("abre", "abra", "abri", "abrir", "abrindo", "liga", "ligue", "ligar", "bota", "bote",
+                     "botar", "inicia", "inicie", "iniciar", "executa", "execute", "executar", "roda",
+                     "rode", "rodar", "acessa", "acesse", "acessar", "entra", "entre", "entrar", "vai",
+                     "va", "ir", "mostra", "mostre", "mostrar", "ver", "assistir", "carrega", "carregar"),
+                    "abrir"),
+    **dict.fromkeys(("fecha", "feche", "fechar", "encerra", "encerre", "encerrar", "mata", "mate", "matar",
+                     "finaliza", "finalize", "finalizar", "sai", "sair", "desliga", "desligue", "desligar"),
+                    "fechar"),
+    **dict.fromkeys(("pesquisa", "pesquise", "pesquisar", "procura", "procure", "procurar", "busca",
+                     "busque", "buscar", "acha", "ache", "achar", "encontra", "encontre", "encontrar"),
+                    "pesquisar"),
+    **dict.fromkeys(("toca", "toque", "tocar", "coloca", "coloque", "colocar", "poe", "por"), "tocar"),
+    **dict.fromkeys(("configuracao", "configuracoes", "config", "ajuste", "ajustes", "opcoes",
+                     "preferencias"), "configuracoes"),
+    **dict.fromkeys(("pausa", "pause", "pausar"), "pausar"),
+    **dict.fromkeys(("muta", "mute", "mutar", "silencia", "silencie", "silenciar"), "mutar"),
+    **dict.fromkeys(("pula", "pule", "pular", "passa", "passe", "passar"), "pular"),
+    **dict.fromkeys(("tira", "tire", "tirar"), "tirar"),
+    **dict.fromkeys(("bloqueia", "bloqueie", "bloquear", "trava", "trave", "travar"), "bloquear"),
+    **dict.fromkeys(("muda", "mude", "mudar", "troca", "troque", "trocar", "altera", "altere", "alterar"),
+                    "mudar"),
+    **dict.fromkeys(("volta", "volte", "voltar"), "voltar"),
+    **dict.fromkeys(("aumenta", "aumente", "aumentar", "sobe", "suba", "subir"), "aumentar"),
+    **dict.fromkeys(("abaixa", "abaixe", "abaixar", "baixa", "baixe", "baixar", "diminui", "diminua",
+                     "diminuir"), "abaixar"),
+    **dict.fromkeys(("musica", "musicas", "cancao", "faixa"), "musica"),
+    **dict.fromkeys(("computador", "pc", "notebook", "maquina"), "computador"),
+    **dict.fromkeys(("pasta", "pastas", "diretorio"), "pasta"),
+}
+_STOP = set("o a os as um uma uns umas de do da dos das no na nos nas em pro pra para pelo pela ai "
+            "aqui la agora favor me mim meu minha meus minhas esse essa isso este esta isto aquele "
+            "e eu voce quero queria gostaria pode poderia consegue preciso vamos bem ja so ok la por"
+            .split())
+_INTENTS = {"abrir": "open", "fechar": "close", "pesquisar": "search", "tocar": "play",
+            "configuracoes": "settings", "pasta": "folder"}
+# Verbs that only say HOW something is asked; ignored when a phrase lacks them.
+_SOFT = set(_INTENTS) | {"mudar"}
+_OPEN_CATS = ("app", "site", "settings", "folder")           # preference order for "open"
+_PLAY_SITES = ("youtube", "spotify", "youtube music", "soundcloud", "deezer")
+_index_cache: dict | None = None
+
+
+def _words(text: str) -> list[str]:
+    return [_LEMMA.get(w, w) for w in fold(text).split()]
+
+
+def _content(words: list[str]) -> list[str]:
+    return [w for w in words if w not in _STOP]
+
+
+def _index() -> dict:
+    """Names and phrases, built once per load of the library."""
+    global _index_cache
+    commands = _load()["commands"]
+    if _index_cache is not None and _index_cache["n"] is commands:
+        return _index_cache
+    names: dict[tuple, list[dict]] = {}      # name words → skills (apps, sites, settings, folders…)
+    searches: dict[tuple, dict] = {}         # site name words → search skill
+    phrases: list[tuple[tuple, dict]] = []   # phrase words → shortcut/media/settings skill
+    for s in commands:
+        labels = [s["name"]] + list(s.get("aliases", []))
+        for label in labels:
+            key = tuple(_content(_words(label))) or tuple(_words(label))
+            # A label made only of intent verbs ("Executar" → "abrir") would
+            # match every "abre …" sentence; it stays reachable by exact trigger.
+            if not key or set(key) <= set(_INTENTS):
+                continue
+            if s["category"] == "search":
+                searches.setdefault(key, s)
+            else:
+                names.setdefault(key, []).append(s)
+            if s["category"] in ("keys", "media", "settings"):
+                phrases.append((key, s))
+    _index_cache = {"n": commands, "names": names, "searches": searches, "phrases": phrases}
+    return _index_cache
+
+
+def _find_span(words: list[str], keys) -> tuple[tuple, int]:
+    """Longest key that appears in `words` as consecutive whole words. (key, start)."""
+    best, at = (), -1
+    for key in keys:
+        n = len(key)
+        if n <= len(best) or n > len(words):
+            continue
+        for i in range(len(words) - n + 1):
+            if tuple(words[i:i + n]) == key:
+                best, at = key, i
+                break
+    return best, at
+
+
+def _match_search(words: list[str], intent: str) -> tuple[dict | None, str, float]:
+    idx = _index()
+    key, at = _find_span(words, idx["searches"])
+    if key:
+        rest = words[:at] + words[at + len(key):]
+        site = idx["searches"][key]
+    else:
+        rest = words
+        default = "youtube" if intent == "play" else "google"
+        site = idx["searches"].get((default,))
+    query = [w for w in rest if w not in _INTENTS]
+    while query and query[0] in _STOP:
+        query.pop(0)
+    while query and query[-1] in _STOP:
+        query.pop()
+    if not query or not site:
+        return None, "", 0.0
+    if intent == "play" and not _content(query):
+        return None, "", 0.0
+    if intent == "play" and key and " ".join(key) not in _PLAY_SITES:
+        return None, "", 0.0
+    raw = " ".join(query)
+    if intent == "play" and not key:
+        # "toca a campainha", "coloca o arroz no fogo": without a site named,
+        # "tocar/colocar" is too ambiguous to act on (youtube_video plays music).
+        return site, raw, 0.6
+    return site, raw, (0.97 if key else 0.8)
+
+
+def _match_name(words: list[str], intent: str | None) -> tuple[dict | None, float]:
+    idx = _index()
+    content = [w for w in _content(words) if w not in _INTENTS]
+    if not content:
+        return None, 0.0
+    key, _ = _find_span(content, idx["names"])
+    fuzzy = False
+    if not key:
+        # A misheard name ("spotfy"): compare only the leftover words, strictly.
+        spoken = " ".join(content)
+        # 0.9: "spotfy"→"spotify" passes (0.92), "jogo"→"jogos" does not (0.89).
+        cands = difflib.get_close_matches(spoken, [" ".join(k) for k in idx["names"]], n=1, cutoff=0.9)
+        if not cands:
+            return None, 0.0
+        key, fuzzy = tuple(cands[0].split()), True
+    skills = idx["names"][key]
+    if intent == "close":
+        pick = [s for s in skills if s["category"] == "close"]
+    elif intent == "settings":
+        pick = [s for s in skills if s["category"] == "settings"]
+    elif intent == "folder":
+        pick = [s for s in skills if s["category"] == "folder"]
+    elif intent == "open" or (intent is None and len(key) == len(content)):
+        pick = sorted((s for s in skills if s["category"] in _OPEN_CATS),
+                      key=lambda s: _OPEN_CATS.index(s["category"]))
+    else:
+        pick = []
+    if not pick:
+        return None, 0.0
+    coverage = len(key) / len(content)
+    conf = 0.82 + 0.16 * coverage if intent else 0.75
+    return pick[0], conf * (0.93 if fuzzy else 1.0)
+
+
+def _match_phrase(words: list[str]) -> tuple[dict | None, float]:
+    content = set(_content(words))
+    if not content:
+        return None, 0.0
+    best, best_score = None, 0.0
+    for key, s in _index()["phrases"]:
+        if not set(key) <= content:
+            continue
+        # An "abre"/"fecha" the phrase does not contain is just how the request
+        # was worded ("abre uma aba nova"); any other extra word is meaning the
+        # phrase does not cover ("feche a janela DA SALA"), so most must match.
+        rest = {w for w in content if not (w in _SOFT and w not in key)}
+        coverage = len(set(key)) / len(rest) if rest else 0.0
+        if coverage < 0.75:
+            continue                       # "pausar o download do steam" is not the media key
+        score = 0.8 + 0.18 * coverage + len(key) / 1000
+        if score > best_score:
+            best, best_score = s, score
+    return best, best_score
 
 
 def match(text: str) -> tuple[dict | None, str, float]:
-    """(skill, query, confidence 0..1)."""
+    """(skill, query, confidence 0..1). See HOW A SENTENCE BECOMES A SKILL."""
     said = fold(text)
     if not said:
         return None, "", 0.0
-    best, best_q, best_score = None, "", 0.0
-    for s in _load()["commands"]:
-        for t in s["_triggers"]:
-            if "{q}" in t:
-                q = _template_match(t, said)
-                if q is not None:
-                    score = 0.95 + min(len(t), 60) / 6000        # longer prefix wins
-                    if score > best_score:
-                        best, best_q, best_score = s, q, score
-                continue
-            if t == said:
-                return s, "", 1.0
-            score = difflib.SequenceMatcher(None, t, said).ratio()
-            if score > best_score:
-                best, best_q, best_score = s, "", score
-    return best, best_q, best_score
+    for s in _load()["commands"]:                       # an exact trigger always wins
+        if said in s["_triggers"]:
+            return s, "", 1.0
+    words = _words(text)
+    intents = [_INTENTS[w] for w in words if w in _INTENTS]
+    intent = next((i for i in ("search", "play", "close", "settings", "folder", "open") if i in intents), None)
+
+    candidates: list[tuple[float, dict, str]] = []
+    if intent in ("search", "play"):
+        s, q, c = _match_search(words, intent)
+        if s:
+            candidates.append((c, s, q))
+    if intent != "search":
+        s, c = _match_name(words, "open" if intent == "play" else intent)
+        if s:
+            candidates.append((c - (0.2 if intent == "play" else 0), s, ""))
+    s, c = _match_phrase(words)
+    if s:
+        candidates.append((c, s, ""))
+    if not candidates:
+        return None, "", 0.0
+    c, s, q = max(candidates, key=lambda x: x[0])
+    return s, q, c
+
+
+# Card search: words that only shape a question carry no topic.
+_QUESTION = _STOP | set("como que qual quais quando onde porque por quem o oque e sao faco faz "
+                        "fazer fazendo explica explique me sobre dica dicas ajuda tutorial jeito "
+                        "melhor deixar deixo deixa ficar fica consigo funciona usar uso criar sei "
+                        "saber aprender entender conhecer quero ter tenho"
+                        .split())
+
+
+def _stem(word: str) -> str:
+    """A crude Portuguese stem: enough for senha/senhas, imprimir/impressao."""
+    return word[:4] if len(word) >= 5 else word
+
+
+def _stems(text: str) -> set[str]:
+    """Whole words AND their stems ('=' marks a whole word), so an exact word
+    outranks a word that merely shares the first letters."""
+    out = set()
+    for w in fold(text).split():
+        if w in _QUESTION or len(w) < 2:
+            continue
+        out.add("=" + w)
+        out.add(_stem(w))
+    return out
+
+
+def _card_index() -> dict:
+    d = _load()
+    if "card_idx" in d:
+        return d["card_idx"]
+    import math
+    rows = []
+    df: dict[str, int] = {}
+    for c in d["cards"]:
+        head = _stems(" ".join(c["aliases"] + [c["title"]]))
+        tags = _stems(" ".join(c["tags"]))
+        body = _stems(c["body"])
+        rows.append((c, head, tags, body))
+        for s in head | tags | body:
+            df[s] = df.get(s, 0) + 1
+    n = max(1, len(rows))
+    idf = {s: math.log(1 + n / k) for s, k in df.items()}
+    d["card_idx"] = {"rows": rows, "idf": idf}
+    return d["card_idx"]
+
+
+def _rank_cards(text: str) -> list[tuple[float, dict]]:
+    """Cards by weighted overlap: rare words count more, and a word in the
+    title or an alias counts three times one in the body."""
+    q = _stems(text)
+    if not q:
+        return []
+    ci = _card_index()
+    out = []
+    for c, head, tags, body in ci["rows"]:
+        score = sum(ci["idf"].get(s, 0) * (3 if s in head else 2 if s in tags else 1 if s in body else 0)
+                    for s in q)
+        if score:
+            out.append((score, c))
+    out.sort(key=lambda x: -x[0])
+    return out
 
 
 def search(text: str, limit: int = 8) -> list[tuple[float, str, dict]]:
     """Commands and cards ranked for some keywords. (score, kind, item)."""
-    words = set(fold(text).split())
-    if not words:
-        return []
-    out = []
-    for s in _load()["commands"]:
-        hay = set(" ".join(s["_triggers"] + [fold(s.get("description", ""))]).split())
-        hit = len(words & hay)
-        if hit:
-            out.append((hit / len(words), "command", s))
-    for c in _load()["cards"]:
-        if fold(text) in c["aliases"]:
-            out.append((2.0, "card", c))
-            continue
-        hay = set(" ".join(c["aliases"] + c["tags"] + [fold(c["title"])]).split())
-        body = set(fold(c["body"][:1500]).split())
-        hit = 2 * len(words & hay) + 0.3 * len(words & body)
-        if hit:
-            out.append((hit / len(words), "card", c))
+    out: list[tuple[float, str, dict]] = []
+    s, q, conf = match(text)
+    if s and conf >= RUN_THRESHOLD:
+        out.append((conf * 10, "command", s))
+    words = set(_content(_words(text)))
+    if words:
+        for cmd in _load()["commands"]:
+            if cmd is s:
+                continue
+            hay = set(_words(" ".join([cmd["name"]] + cmd.get("aliases", []) + [cmd.get("description", "")])))
+            hit = len(words & hay)
+            if hit:
+                out.append((hit / len(words) * 3, "command", cmd))
+    for score, c in _rank_cards(text)[:limit]:
+        out.append((score, "card", c))
     out.sort(key=lambda x: -x[0])
     return out[:limit]
 
@@ -185,14 +429,15 @@ def search(text: str, limit: int = 8) -> list[tuple[float, str, dict]]:
 def find_card(ref: str) -> dict | None:
     r = fold(ref)
     cards = _load()["cards"]
-    for c in cards:
+    for c in cards:                                    # an alias said exactly
         if r in c["aliases"]:
             return c
-    starts = [c for c in cards if any(a.startswith(r) for a in c["aliases"])] if len(r) >= 2 else []
-    if starts:
-        return starts[0]
-    hits = search(ref, 3)
-    return next((item for _, kind, item in hits if kind == "card"), None)
+    if len(r) >= 2 and " " not in r:                   # the start of one ("uni" → unity)
+        starts = [c for c in cards if any(a.startswith(r) for a in c["aliases"])]
+        if starts:
+            return starts[0]
+    ranked = _rank_cards(ref)
+    return ranked[0][1] if ranked else None
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -289,7 +534,7 @@ def skills(parameters=None, player=None) -> str:
 
     # run
     skill, query, conf = match(text)
-    if not skill or conf < 0.72:
+    if not skill or conf < RUN_THRESHOLD:
         card = find_card(text)
         if card and fold(text) in card["aliases"]:
             return outcome.done("skills", card=card["id"], note="that is a knowledge card; "
@@ -300,6 +545,14 @@ def skills(parameters=None, player=None) -> str:
     if "{q}" in json.dumps(skill["steps"]) and not query:
         return outcome.failed("skills", f"'{skill['name']}' needs something to search for")
     problems = run_skill(skill, query, player)
+    if problems and skill["category"] == "app":
+        # Not installed? Many apps here are also websites (Netflix, WhatsApp,
+        # Spotify…): open the site with the same name instead of failing.
+        site = next((s for s in _load()["commands"] if s["category"] == "site"
+                     and fold(s["name"]) in (fold(skill["name"]), fold(skill["name"]) + " web")), None)
+        if site and not run_skill(site, "", player):
+            return outcome.unverified("skills", f"{skill['name']} is not installed, so its website was opened",
+                                      ran=site["name"], skill=site["id"])
     if problems:
         return outcome.failed("skills", "; ".join(problems), skill=skill["id"])
     return outcome.unverified("skills", "the steps were sent; the result on screen was not checked",

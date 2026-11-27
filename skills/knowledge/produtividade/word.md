@@ -3,6 +3,7 @@ title: Word: dicas
 aliases: [word, documento word]
 tags: [office, texto]
 category: produtividade
+generated: _build_knowledge.py
 ---
 # Word: dicas
 

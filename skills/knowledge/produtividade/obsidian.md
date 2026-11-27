@@ -3,6 +3,7 @@ title: Obsidian
 aliases: [obsidian]
 tags: [notas, conhecimento]
 category: produtividade
+generated: _build_knowledge.py
 ---
 # Obsidian
 

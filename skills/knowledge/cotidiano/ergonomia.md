@@ -3,6 +3,7 @@ title: Ergonomia no computador
 aliases: [postura, ergonomia, dor nas costas]
 tags: [saude, trabalho]
 category: cotidiano
+generated: _build_knowledge.py
 ---
 # Ergonomia no computador
 

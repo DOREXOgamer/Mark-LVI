@@ -3,6 +3,7 @@ title: Exercício físico
 aliases: [exercicio, treino, academia]
 tags: [saude]
 category: cotidiano
+generated: _build_knowledge.py
 ---
 # Exercício físico
 

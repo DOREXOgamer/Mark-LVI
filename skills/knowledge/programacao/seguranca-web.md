@@ -3,6 +3,7 @@ title: Segurança web
 aliases: [owasp, seguranca web, xss, sql injection]
 tags: [seguranca, web]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Segurança web
 

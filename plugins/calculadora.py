@@ -50,13 +50,40 @@ def _eval(node):
     raise ValueError("expressão não suportada")
 
 
-def calcular(expr: str) -> float:
-    e = (expr or "").lower().replace("^", "**").replace("×", "*").replace("÷", "/")
-    e = e.replace(",", ".").replace("π", "pi")
+# Spoken operators, longest first so "dividido por" wins over "por".
+_WORDS = [("elevado ao quadrado", "**2"), ("ao quadrado", "**2"), ("ao cubo", "**3"),
+          ("elevado a", "**"), ("elevado", "**"), ("dividido por", "/"), ("vezes", "*"),
+          ("multiplicado por", "*"), ("mais", "+"), ("menos", "-"), ("raiz quadrada de", "sqrt"),
+          ("raiz de", "sqrt"), ("x", "*")]
+
+
+def _normalise(expr: str) -> str:
     import re
-    e = re.sub(r"(\d+(?:\.\d+)?)\s*%\s*de\s*", r"\1/100*", e)     # 17% de 340
+    e = (expr or "").lower().replace("^", "**").replace("×", "*").replace("÷", "/").replace("π", "pi")
+    for word, op in _WORDS:
+        e = re.sub(rf"(?<![a-z]){word}(?![a-z])", f" {op} ", e)
+    e = re.sub(r"sqrt\s+(\d+(?:[.,]\d+)?)", r"sqrt(\1)", e)            # "raiz de 16"
+    # Brazilian numbers: 1.000,50 → 1000.50 (a dot followed by exactly three
+    # digits is a thousands separator), then the decimal comma becomes a dot.
+    e = re.sub(r"\d{1,3}(?:\.\d{3})+(?:,\d+)?(?![\d.])",
+               lambda m: m.group(0).replace(".", "").replace(",", "."), e)
+    e = re.sub(r"(\d),(\d)", r"\1.\2", e)
+    # "200 + 10%" is how people say "200 plus ten percent of it" → 220, not
+    # 200.1; and each further "- 10%" applies to the running total, so
+    # "100 - 10% - 10%" is 81. Everything left of the sign is the base.
+    pct = re.compile(r"([+-])\s*(\d+(?:\.\d+)?)\s*%(?!\s*de\b)")
+    while True:
+        m = pct.search(e)
+        if not m or not e[:m.start()].strip():
+            break
+        e = f"({e[:m.start()].strip()})*(1{m.group(1)}{m.group(2)}/100)" + e[m.end():]
+    e = re.sub(r"(\d+(?:\.\d+)?)\s*%\s*de\s*", r"\1/100*", e)          # 17% de 340
     e = re.sub(r"(\d+(?:\.\d+)?)\s*%", r"(\1/100)", e)
-    v = _eval(ast.parse(e, mode="eval"))
+    return e.strip()                    # a leading space is a syntax error to ast
+
+
+def calcular(expr: str) -> float:
+    v = _eval(ast.parse(_normalise(expr), mode="eval"))
     # 0.17*340 is 57.800000000000004 in binary floating point; 12 significant
     # digits is more than any spoken answer needs and hides that noise.
     return float(f"{v:.12g}") if isinstance(v, float) else v

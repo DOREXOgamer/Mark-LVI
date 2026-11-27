@@ -3,6 +3,7 @@ title: Flutter
 aliases: [flutter, dart]
 tags: [mobile, ui]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Flutter
 

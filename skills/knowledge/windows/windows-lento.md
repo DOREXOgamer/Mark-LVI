@@ -3,6 +3,7 @@ title: Windows lento: o que verificar
 aliases: [pc lento, computador lento, windows lento]
 tags: [windows, manutencao]
 category: windows
+generated: _build_knowledge.py
 ---
 # Windows lento: o que verificar
 

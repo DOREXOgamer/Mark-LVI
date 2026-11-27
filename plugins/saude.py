@@ -21,6 +21,11 @@ PLUGIN = {
     },
 }
 
+def _n(v: float, casas: int = 1) -> str:
+    """Spoken in Portuguese: 26,1 — not 26.1."""
+    return f"{v:.{casas}f}".replace(".", ",")
+
+
 _FATOR = {"sedentario": 1.2, "leve": 1.375, "moderado": 1.55, "intenso": 1.725}
 
 
@@ -36,9 +41,9 @@ def run(parameters: dict, player=None, session_memory=None) -> str:
             imc = peso / altura ** 2
             faixa = ("abaixo do peso" if imc < 18.5 else "peso normal" if imc < 25 else
                      "sobrepeso" if imc < 30 else "obesidade")
-            return f"IMC {imc:.1f} — {faixa} (estimativa; um médico avalia melhor)."
+            return f"IMC {_n(imc)} — {faixa} (estimativa; um médico avalia melhor)."
         if c == "agua":
-            return f"Cerca de {peso * 35 / 1000:.1f} litros por dia (35 ml por kg)."
+            return f"Cerca de {_n(peso * 35 / 1000)} litros por dia (35 ml por kg)."
         if c == "calorias":
             base = 10 * peso + 6.25 * altura * 100 - 5 * idade
             base += 5 if (p.get("sexo") or "m").lower().startswith("m") else -161

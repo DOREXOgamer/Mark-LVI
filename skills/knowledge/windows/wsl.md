@@ -3,6 +3,7 @@ title: WSL
 aliases: [wsl, linux no windows]
 tags: [windows, linux]
 category: windows
+generated: _build_knowledge.py
 ---
 # WSL
 

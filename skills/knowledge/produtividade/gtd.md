@@ -3,6 +3,7 @@ title: GTD: organizar tarefas
 aliases: [gtd, organizar tarefas, getting things done]
 tags: [produtividade]
 category: produtividade
+generated: _build_knowledge.py
 ---
 # GTD: organizar tarefas
 

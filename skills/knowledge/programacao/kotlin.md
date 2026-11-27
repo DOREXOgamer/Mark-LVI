@@ -3,6 +3,7 @@ title: Kotlin
 aliases: [kotlin, kt]
 tags: [android, linguagem]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Kotlin
 

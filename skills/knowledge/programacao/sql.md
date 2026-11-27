@@ -3,6 +3,7 @@ title: SQL
 aliases: [sql, banco de dados]
 tags: [dados, banco]
 category: programacao
+generated: _build_knowledge.py
 ---
 # SQL
 

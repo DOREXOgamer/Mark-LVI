@@ -10,6 +10,9 @@
    "abrir google chrome",
    "iniciar google chrome"
   ],
+  "aliases": [
+   "chrome"
+  ],
   "steps": [
    {
     "kind": "app",
@@ -28,6 +31,7 @@
    "abrir firefox",
    "iniciar firefox"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -45,6 +49,9 @@
    "abre o microsoft edge",
    "abrir microsoft edge",
    "iniciar microsoft edge"
+  ],
+  "aliases": [
+   "edge"
   ],
   "steps": [
    {
@@ -64,6 +71,7 @@
    "abrir opera",
    "iniciar opera"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -82,6 +90,7 @@
    "abrir opera gx",
    "iniciar opera gx"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -99,6 +108,9 @@
    "abre o brave",
    "abrir brave",
    "iniciar brave"
+  ],
+  "aliases": [
+   "brave browser"
   ],
   "steps": [
    {
@@ -118,6 +130,7 @@
    "abrir vivaldi",
    "iniciar vivaldi"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -136,6 +149,7 @@
    "abrir tor browser",
    "iniciar tor browser"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -154,6 +168,7 @@
    "abrir spotify",
    "iniciar spotify"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -172,6 +187,7 @@
    "abrir deezer",
    "iniciar deezer"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -190,6 +206,7 @@
    "abrir apple music",
    "iniciar apple music"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -208,6 +225,7 @@
    "abrir amazon music",
    "iniciar amazon music"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -226,6 +244,7 @@
    "abrir tidal",
    "iniciar tidal"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -244,6 +263,7 @@
    "abrir vlc",
    "iniciar vlc"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -262,6 +282,7 @@
    "abrir windows media player",
    "iniciar windows media player"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -280,6 +301,7 @@
    "abrir foobar2000",
    "iniciar foobar2000"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -298,6 +320,7 @@
    "abrir audacity",
    "iniciar audacity"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -316,6 +339,7 @@
    "abrir aimp",
    "iniciar aimp"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -334,6 +358,7 @@
    "abrir itunes",
    "iniciar itunes"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -352,6 +377,7 @@
    "abrir discord",
    "iniciar discord"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -370,6 +396,7 @@
    "abrir slack",
    "iniciar slack"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -387,6 +414,9 @@
    "abre o microsoft teams",
    "abrir microsoft teams",
    "iniciar microsoft teams"
+  ],
+  "aliases": [
+   "teams"
   ],
   "steps": [
    {
@@ -406,6 +436,7 @@
    "abrir zoom",
    "iniciar zoom"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -424,6 +455,7 @@
    "abrir skype",
    "iniciar skype"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -442,6 +474,7 @@
    "abrir telegram",
    "iniciar telegram"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -459,6 +492,11 @@
    "abre o whatsapp",
    "abrir whatsapp",
    "iniciar whatsapp"
+  ],
+  "aliases": [
+   "zap",
+   "whats",
+   "zapzap"
   ],
   "steps": [
    {
@@ -478,6 +516,7 @@
    "abrir signal",
    "iniciar signal"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -496,6 +535,7 @@
    "abrir messenger",
    "iniciar messenger"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -514,6 +554,7 @@
    "abrir element",
    "iniciar element"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -532,6 +573,7 @@
    "abrir word",
    "iniciar word"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -550,6 +592,7 @@
    "abrir excel",
    "iniciar excel"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -568,6 +611,7 @@
    "abrir powerpoint",
    "iniciar powerpoint"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -586,6 +630,7 @@
    "abrir outlook",
    "iniciar outlook"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -604,6 +649,7 @@
    "abrir onenote",
    "iniciar onenote"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -622,6 +668,7 @@
    "abrir access",
    "iniciar access"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -640,6 +687,7 @@
    "abrir publisher",
    "iniciar publisher"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -658,6 +706,7 @@
    "abrir onedrive",
    "iniciar onedrive"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -676,6 +725,7 @@
    "abrir libreoffice writer",
    "iniciar libreoffice writer"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -694,6 +744,7 @@
    "abrir libreoffice calc",
    "iniciar libreoffice calc"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -712,6 +763,7 @@
    "abrir libreoffice impress",
    "iniciar libreoffice impress"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -730,6 +782,7 @@
    "abrir notion",
    "iniciar notion"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -748,6 +801,7 @@
    "abrir obsidian",
    "iniciar obsidian"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -766,6 +820,7 @@
    "abrir evernote",
    "iniciar evernote"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -784,6 +839,7 @@
    "abrir todoist",
    "iniciar todoist"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -802,6 +858,7 @@
    "abrir trello",
    "iniciar trello"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -820,6 +877,7 @@
    "abrir microsoft to do",
    "iniciar microsoft to do"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -838,6 +896,7 @@
    "abrir joplin",
    "iniciar joplin"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -856,6 +915,7 @@
    "abrir logseq",
    "iniciar logseq"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -874,6 +934,7 @@
    "abrir anki",
    "iniciar anki"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -892,6 +953,7 @@
    "abrir xmind",
    "iniciar xmind"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -909,6 +971,11 @@
    "abre o visual studio code",
    "abrir visual studio code",
    "iniciar visual studio code"
+  ],
+  "aliases": [
+   "vscode",
+   "vs code",
+   "code"
   ],
   "steps": [
    {
@@ -928,6 +995,7 @@
    "abrir visual studio",
    "iniciar visual studio"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -946,6 +1014,7 @@
    "abrir pycharm",
    "iniciar pycharm"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -964,6 +1033,7 @@
    "abrir intellij idea",
    "iniciar intellij idea"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -982,6 +1052,7 @@
    "abrir webstorm",
    "iniciar webstorm"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1000,6 +1071,7 @@
    "abrir android studio",
    "iniciar android studio"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1018,6 +1090,7 @@
    "abrir sublime text",
    "iniciar sublime text"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1036,6 +1109,7 @@
    "abrir notepad++",
    "iniciar notepad++"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1054,6 +1128,7 @@
    "abrir atom",
    "iniciar atom"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1072,6 +1147,7 @@
    "abrir cursor",
    "iniciar cursor"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1090,6 +1166,7 @@
    "abrir git bash",
    "iniciar git bash"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1107,6 +1184,9 @@
    "abre o github desktop",
    "abrir github desktop",
    "iniciar github desktop"
+  ],
+  "aliases": [
+   "github desktop"
   ],
   "steps": [
    {
@@ -1126,6 +1206,9 @@
    "abrir docker desktop",
    "iniciar docker desktop"
   ],
+  "aliases": [
+   "docker"
+  ],
   "steps": [
    {
     "kind": "app",
@@ -1144,6 +1227,7 @@
    "abrir postman",
    "iniciar postman"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1162,6 +1246,7 @@
    "abrir insomnia",
    "iniciar insomnia"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1180,6 +1265,7 @@
    "abrir dbeaver",
    "iniciar dbeaver"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1198,6 +1284,7 @@
    "abrir mysql workbench",
    "iniciar mysql workbench"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1216,6 +1303,7 @@
    "abrir pgadmin",
    "iniciar pgadmin"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1234,6 +1322,7 @@
    "abrir mongodb compass",
    "iniciar mongodb compass"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1251,6 +1340,9 @@
    "abre o windows terminal",
    "abrir windows terminal",
    "iniciar windows terminal"
+  ],
+  "aliases": [
+   "terminal"
   ],
   "steps": [
    {
@@ -1270,6 +1362,7 @@
    "abrir powershell",
    "iniciar powershell"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1287,6 +1380,10 @@
    "abre o prompt de comando",
    "abrir prompt de comando",
    "iniciar prompt de comando"
+  ],
+  "aliases": [
+   "cmd",
+   "prompt"
   ],
   "steps": [
    {
@@ -1306,6 +1403,7 @@
    "abrir wsl",
    "iniciar wsl"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1324,6 +1422,7 @@
    "abrir ubuntu",
    "iniciar ubuntu"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1342,6 +1441,7 @@
    "abrir filezilla",
    "iniciar filezilla"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1360,6 +1460,7 @@
    "abrir putty",
    "iniciar putty"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1378,6 +1479,7 @@
    "abrir winscp",
    "iniciar winscp"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1396,6 +1498,7 @@
    "abrir virtualbox",
    "iniciar virtualbox"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1414,6 +1517,7 @@
    "abrir vmware workstation",
    "iniciar vmware workstation"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1432,6 +1536,7 @@
    "abrir hyper-v manager",
    "iniciar hyper-v manager"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1450,6 +1555,7 @@
    "abrir blender",
    "iniciar blender"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1467,6 +1573,9 @@
    "abre o unity hub",
    "abrir unity hub",
    "iniciar unity hub"
+  ],
+  "aliases": [
+   "unity"
   ],
   "steps": [
    {
@@ -1486,6 +1595,7 @@
    "abrir unreal engine",
    "iniciar unreal engine"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1504,6 +1614,7 @@
    "abrir godot",
    "iniciar godot"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1522,6 +1633,7 @@
    "abrir gimp",
    "iniciar gimp"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1540,6 +1652,7 @@
    "abrir inkscape",
    "iniciar inkscape"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1558,6 +1671,7 @@
    "abrir krita",
    "iniciar krita"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1576,6 +1690,7 @@
    "abrir paint.net",
    "iniciar paint.net"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1594,6 +1709,7 @@
    "abrir photoshop",
    "iniciar photoshop"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1612,6 +1728,7 @@
    "abrir illustrator",
    "iniciar illustrator"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1629,6 +1746,9 @@
    "abre o premiere pro",
    "abrir premiere pro",
    "iniciar premiere pro"
+  ],
+  "aliases": [
+   "premiere"
   ],
   "steps": [
    {
@@ -1648,6 +1768,9 @@
    "abrir after effects",
    "iniciar after effects"
   ],
+  "aliases": [
+   "after"
+  ],
   "steps": [
    {
     "kind": "app",
@@ -1666,6 +1789,7 @@
    "abrir lightroom",
    "iniciar lightroom"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1683,6 +1807,9 @@
    "abre o davinci resolve",
    "abrir davinci resolve",
    "iniciar davinci resolve"
+  ],
+  "aliases": [
+   "davinci"
   ],
   "steps": [
    {
@@ -1702,6 +1829,7 @@
    "abrir shotcut",
    "iniciar shotcut"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1720,6 +1848,7 @@
    "abrir kdenlive",
    "iniciar kdenlive"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1737,6 +1866,9 @@
    "abre o obs studio",
    "abrir obs studio",
    "iniciar obs studio"
+  ],
+  "aliases": [
+   "obs"
   ],
   "steps": [
    {
@@ -1756,6 +1888,7 @@
    "abrir streamlabs",
    "iniciar streamlabs"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1774,6 +1907,7 @@
    "abrir camtasia",
    "iniciar camtasia"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1792,6 +1926,7 @@
    "abrir capcut",
    "iniciar capcut"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1810,6 +1945,7 @@
    "abrir figma",
    "iniciar figma"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1828,6 +1964,7 @@
    "abrir canva",
    "iniciar canva"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1846,6 +1983,7 @@
    "abrir affinity photo",
    "iniciar affinity photo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1864,6 +2002,7 @@
    "abrir affinity designer",
    "iniciar affinity designer"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1882,6 +2021,7 @@
    "abrir sketchup",
    "iniciar sketchup"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1900,6 +2040,7 @@
    "abrir autocad",
    "iniciar autocad"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1918,6 +2059,7 @@
    "abrir fusion 360",
    "iniciar fusion 360"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1936,6 +2078,7 @@
    "abrir freecad",
    "iniciar freecad"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1954,6 +2097,7 @@
    "abrir cura",
    "iniciar cura"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1972,6 +2116,7 @@
    "abrir prusaslicer",
    "iniciar prusaslicer"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -1990,6 +2135,7 @@
    "abrir steam",
    "iniciar steam"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2007,6 +2153,10 @@
    "abre o epic games launcher",
    "abrir epic games launcher",
    "iniciar epic games launcher"
+  ],
+  "aliases": [
+   "epic",
+   "epic games"
   ],
   "steps": [
    {
@@ -2026,6 +2176,7 @@
    "abrir gog galaxy",
    "iniciar gog galaxy"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2043,6 +2194,10 @@
    "abre o battle.net",
    "abrir battle.net",
    "iniciar battle.net"
+  ],
+  "aliases": [
+   "battlenet",
+   "battle net"
   ],
   "steps": [
    {
@@ -2062,6 +2217,7 @@
    "abrir ea app",
    "iniciar ea app"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2080,6 +2236,7 @@
    "abrir ubisoft connect",
    "iniciar ubisoft connect"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2097,6 +2254,9 @@
    "abre o xbox",
    "abrir xbox",
    "iniciar xbox"
+  ],
+  "aliases": [
+   "app do xbox"
   ],
   "steps": [
    {
@@ -2116,6 +2276,12 @@
    "abrir riot client",
    "iniciar riot client"
   ],
+  "aliases": [
+   "riot",
+   "lol",
+   "league of legends",
+   "valorant"
+  ],
   "steps": [
    {
     "kind": "app",
@@ -2133,6 +2299,9 @@
    "abre o minecraft launcher",
    "abrir minecraft launcher",
    "iniciar minecraft launcher"
+  ],
+  "aliases": [
+   "minecraft"
   ],
   "steps": [
    {
@@ -2152,6 +2321,7 @@
    "abrir roblox",
    "iniciar roblox"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2169,6 +2339,10 @@
    "abre o bloco de notas",
    "abrir bloco de notas",
    "iniciar bloco de notas"
+  ],
+  "aliases": [
+   "notepad",
+   "bloco"
   ],
   "steps": [
    {
@@ -2188,6 +2362,9 @@
    "abrir calculadora",
    "iniciar calculadora"
   ],
+  "aliases": [
+   "calc"
+  ],
   "steps": [
    {
     "kind": "app",
@@ -2206,6 +2383,7 @@
    "abrir paint",
    "iniciar paint"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2224,6 +2402,7 @@
    "abrir paint 3d",
    "iniciar paint 3d"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2241,6 +2420,9 @@
    "abre o ferramenta de captura",
    "abrir ferramenta de captura",
    "iniciar ferramenta de captura"
+  ],
+  "aliases": [
+   "snipping tool"
   ],
   "steps": [
    {
@@ -2260,6 +2442,11 @@
    "abrir explorador de arquivos",
    "iniciar explorador de arquivos"
   ],
+  "aliases": [
+   "explorador",
+   "explorer",
+   "meus arquivos"
+  ],
   "steps": [
    {
     "kind": "app",
@@ -2278,6 +2465,7 @@
    "abrir painel de controle",
    "iniciar painel de controle"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2295,6 +2483,9 @@
    "abre o gerenciador de tarefas",
    "abrir gerenciador de tarefas",
    "iniciar gerenciador de tarefas"
+  ],
+  "aliases": [
+   "task manager"
   ],
   "steps": [
    {
@@ -2314,6 +2505,7 @@
    "abrir configurações",
    "iniciar configurações"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2331,6 +2523,10 @@
    "abre o microsoft store",
    "abrir microsoft store",
    "iniciar microsoft store"
+  ],
+  "aliases": [
+   "loja",
+   "loja do windows"
   ],
   "steps": [
    {
@@ -2350,6 +2546,7 @@
    "abrir relógio",
    "iniciar relógio"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2368,6 +2565,7 @@
    "abrir calendário",
    "iniciar calendário"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2386,6 +2584,7 @@
    "abrir mapas",
    "iniciar mapas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2404,6 +2603,7 @@
    "abrir fotos",
    "iniciar fotos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2422,6 +2622,7 @@
    "abrir câmera",
    "iniciar câmera"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2440,6 +2641,7 @@
    "abrir gravador de voz",
    "iniciar gravador de voz"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2458,6 +2660,7 @@
    "abrir clima",
    "iniciar clima"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2476,6 +2679,7 @@
    "abrir notícias",
    "iniciar notícias"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2494,6 +2698,7 @@
    "abrir dicas",
    "iniciar dicas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2512,6 +2717,7 @@
    "abrir xbox game bar",
    "iniciar xbox game bar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2530,6 +2736,7 @@
    "abrir editor do registro",
    "iniciar editor do registro"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2548,6 +2755,7 @@
    "abrir gerenciador de dispositivos",
    "iniciar gerenciador de dispositivos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2566,6 +2774,7 @@
    "abrir gerenciamento de disco",
    "iniciar gerenciamento de disco"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2584,6 +2793,7 @@
    "abrir visualizador de eventos",
    "iniciar visualizador de eventos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2602,6 +2812,7 @@
    "abrir monitor de recursos",
    "iniciar monitor de recursos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2620,6 +2831,7 @@
    "abrir informações do sistema",
    "iniciar informações do sistema"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2638,6 +2850,7 @@
    "abrir serviços",
    "iniciar serviços"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2656,6 +2869,7 @@
    "abrir agendador de tarefas",
    "iniciar agendador de tarefas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2674,6 +2888,7 @@
    "abrir limpeza de disco",
    "iniciar limpeza de disco"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2692,6 +2907,7 @@
    "abrir desfragmentador",
    "iniciar desfragmentador"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2710,6 +2926,7 @@
    "abrir lupa",
    "iniciar lupa"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2728,6 +2945,7 @@
    "abrir teclado virtual",
    "iniciar teclado virtual"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2746,6 +2964,7 @@
    "abrir narrador",
    "iniciar narrador"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2764,6 +2983,7 @@
    "abrir mapa de caracteres",
    "iniciar mapa de caracteres"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2782,6 +3002,7 @@
    "abrir conexão de área de trabalho remota",
    "iniciar conexão de área de trabalho remota"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2800,6 +3021,7 @@
    "abrir assistência rápida",
    "iniciar assistência rápida"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2818,6 +3040,7 @@
    "abrir windows security",
    "iniciar windows security"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2836,6 +3059,7 @@
    "abrir firewall do windows",
    "iniciar firewall do windows"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2854,6 +3078,7 @@
    "abrir backup",
    "iniciar backup"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2872,6 +3097,7 @@
    "abrir restauração do sistema",
    "iniciar restauração do sistema"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2890,6 +3116,7 @@
    "abrir 7-zip",
    "iniciar 7-zip"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2908,6 +3135,7 @@
    "abrir winrar",
    "iniciar winrar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2926,6 +3154,7 @@
    "abrir qbittorrent",
    "iniciar qbittorrent"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2944,6 +3173,7 @@
    "abrir utorrent",
    "iniciar utorrent"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2962,6 +3192,7 @@
    "abrir idm",
    "iniciar idm"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2980,6 +3211,7 @@
    "abrir free download manager",
    "iniciar free download manager"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -2998,6 +3230,7 @@
    "abrir bitwarden",
    "iniciar bitwarden"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3016,6 +3249,7 @@
    "abrir keepass",
    "iniciar keepass"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3034,6 +3268,7 @@
    "abrir 1password",
    "iniciar 1password"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3052,6 +3287,7 @@
    "abrir nordvpn",
    "iniciar nordvpn"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3070,6 +3306,7 @@
    "abrir protonvpn",
    "iniciar protonvpn"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3088,6 +3325,7 @@
    "abrir malwarebytes",
    "iniciar malwarebytes"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3106,6 +3344,7 @@
    "abrir ccleaner",
    "iniciar ccleaner"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3124,6 +3363,7 @@
    "abrir cpu-z",
    "iniciar cpu-z"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3142,6 +3382,7 @@
    "abrir gpu-z",
    "iniciar gpu-z"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3160,6 +3401,7 @@
    "abrir hwmonitor",
    "iniciar hwmonitor"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3178,6 +3420,7 @@
    "abrir msi afterburner",
    "iniciar msi afterburner"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3196,6 +3439,7 @@
    "abrir crystaldiskinfo",
    "iniciar crystaldiskinfo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3214,6 +3458,7 @@
    "abrir rufus",
    "iniciar rufus"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3232,6 +3477,7 @@
    "abrir ventoy",
    "iniciar ventoy"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3250,6 +3496,7 @@
    "abrir anydesk",
    "iniciar anydesk"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3268,6 +3515,7 @@
    "abrir teamviewer",
    "iniciar teamviewer"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3286,6 +3534,7 @@
    "abrir parsec",
    "iniciar parsec"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3304,6 +3553,7 @@
    "abrir moonlight",
    "iniciar moonlight"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3322,6 +3572,7 @@
    "abrir sunshine",
    "iniciar sunshine"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3340,6 +3591,7 @@
    "abrir sharex",
    "iniciar sharex"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3358,6 +3610,7 @@
    "abrir lightshot",
    "iniciar lightshot"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3376,6 +3629,7 @@
    "abrir greenshot",
    "iniciar greenshot"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3394,6 +3648,7 @@
    "abrir everything",
    "iniciar everything"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3412,6 +3667,7 @@
    "abrir powertoys",
    "iniciar powertoys"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3429,6 +3685,9 @@
    "abre o adobe acrobat",
    "abrir adobe acrobat",
    "iniciar adobe acrobat"
+  ],
+  "aliases": [
+   "acrobat"
   ],
   "steps": [
    {
@@ -3448,6 +3707,7 @@
    "abrir foxit reader",
    "iniciar foxit reader"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3466,6 +3726,7 @@
    "abrir sumatrapdf",
    "iniciar sumatrapdf"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3484,6 +3745,7 @@
    "abrir calibre",
    "iniciar calibre"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3502,6 +3764,7 @@
    "abrir kindle",
    "iniciar kindle"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3520,6 +3783,7 @@
    "abrir audible",
    "iniciar audible"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3538,6 +3802,7 @@
    "abrir netflix",
    "iniciar netflix"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3555,6 +3820,10 @@
    "abre o prime video",
    "abrir prime video",
    "iniciar prime video"
+  ],
+  "aliases": [
+   "amazon prime",
+   "prime"
   ],
   "steps": [
    {
@@ -3574,6 +3843,10 @@
    "abrir disney plus",
    "iniciar disney plus"
   ],
+  "aliases": [
+   "disney",
+   "disney+"
+  ],
   "steps": [
    {
     "kind": "app",
@@ -3592,6 +3865,7 @@
    "abrir plex",
    "iniciar plex"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3610,6 +3884,7 @@
    "abrir kodi",
    "iniciar kodi"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3628,6 +3903,7 @@
    "abrir stremio",
    "iniciar stremio"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3646,6 +3922,7 @@
    "abrir hbo max",
    "iniciar hbo max"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3664,6 +3941,7 @@
    "abrir globoplay",
    "iniciar globoplay"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3682,6 +3960,7 @@
    "abrir crunchyroll",
    "iniciar crunchyroll"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3700,6 +3979,7 @@
    "abrir twitch",
    "iniciar twitch"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3718,6 +3998,7 @@
    "abrir youtube music",
    "iniciar youtube music"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3736,6 +4017,7 @@
    "abrir spotify podcasts",
    "iniciar spotify podcasts"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3754,6 +4036,7 @@
    "abrir pocket casts",
    "iniciar pocket casts"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3772,6 +4055,7 @@
    "abrir deezer podcasts",
    "iniciar deezer podcasts"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3789,6 +4073,9 @@
    "abre o locally uncensored",
    "abrir locally uncensored",
    "iniciar locally uncensored"
+  ],
+  "aliases": [
+   "lu"
   ],
   "steps": [
    {
@@ -3808,6 +4095,7 @@
    "abrir lm studio",
    "iniciar lm studio"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3826,6 +4114,7 @@
    "abrir ollama",
    "iniciar ollama"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3844,6 +4133,7 @@
    "abrir jan",
    "iniciar jan"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3862,6 +4152,7 @@
    "abrir chatgpt",
    "iniciar chatgpt"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3880,6 +4171,7 @@
    "abrir claude",
    "iniciar claude"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3898,6 +4190,7 @@
    "abrir copilot",
    "iniciar copilot"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3916,6 +4209,7 @@
    "abrir perplexity",
    "iniciar perplexity"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3934,6 +4228,7 @@
    "abrir gemini",
    "iniciar gemini"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",
@@ -3952,6 +4247,7 @@
    "abrir poe",
    "iniciar poe"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "app",

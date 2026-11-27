@@ -3,6 +3,7 @@ title: Windows: segurança
 aliases: [antivirus, seguranca windows, virus]
 tags: [windows, seguranca]
 category: windows
+generated: _build_knowledge.py
 ---
 # Windows: segurança
 

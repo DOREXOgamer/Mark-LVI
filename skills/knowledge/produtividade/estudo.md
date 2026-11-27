@@ -3,6 +3,7 @@ title: Como estudar melhor
 aliases: [estudar, tecnicas de estudo, aprender]
 tags: [educacao]
 category: produtividade
+generated: _build_knowledge.py
 ---
 # Como estudar melhor
 

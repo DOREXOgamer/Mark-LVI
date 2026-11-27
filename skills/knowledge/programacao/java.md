@@ -3,6 +3,7 @@ title: Java
 aliases: [java, jvm]
 tags: [linguagem]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Java
 

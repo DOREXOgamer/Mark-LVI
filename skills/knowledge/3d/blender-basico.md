@@ -3,6 +3,7 @@ title: Blender: primeiros passos
 aliases: [blender, blender basico]
 tags: [3d, modelagem]
 category: 3d
+generated: _build_knowledge.py
 ---
 # Blender: primeiros passos
 

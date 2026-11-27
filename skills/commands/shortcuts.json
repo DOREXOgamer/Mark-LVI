@@ -1,5 +1,455 @@
 [
  {
+  "id": "keys.play_no_unity",
+  "name": "Play no Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+p.",
+  "triggers": [
+   "atalho play no unity",
+   "faça play no unity",
+   "play no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+p"
+   }
+  ]
+ },
+ {
+  "id": "keys.pausar_no_unity",
+  "name": "Pausar no Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+p.",
+  "triggers": [
+   "atalho pausar no unity",
+   "faça pausar no unity",
+   "pausar no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+p"
+   }
+  ]
+ },
+ {
+  "id": "keys.avancar_um_frame_no_unity",
+  "name": "Avançar um frame no Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+alt+p.",
+  "triggers": [
+   "atalho avançar um frame no unity",
+   "avançar um frame no unity",
+   "faça avançar um frame no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+alt+p"
+   }
+  ]
+ },
+ {
+  "id": "keys.ferramenta_mover_no_unity",
+  "name": "Ferramenta mover no Unity",
+  "category": "keys",
+  "description": "Aperta w.",
+  "triggers": [
+   "atalho ferramenta mover no unity",
+   "faça ferramenta mover no unity",
+   "ferramenta mover no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "w"
+   }
+  ]
+ },
+ {
+  "id": "keys.ferramenta_girar_no_unity",
+  "name": "Ferramenta girar no Unity",
+  "category": "keys",
+  "description": "Aperta e.",
+  "triggers": [
+   "atalho ferramenta girar no unity",
+   "faça ferramenta girar no unity",
+   "ferramenta girar no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "e"
+   }
+  ]
+ },
+ {
+  "id": "keys.ferramenta_escalar_no_unity",
+  "name": "Ferramenta escalar no Unity",
+  "category": "keys",
+  "description": "Aperta r.",
+  "triggers": [
+   "atalho ferramenta escalar no unity",
+   "faça ferramenta escalar no unity",
+   "ferramenta escalar no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "r"
+   }
+  ]
+ },
+ {
+  "id": "keys.ferramenta_retangulo_no_unity",
+  "name": "Ferramenta retângulo no Unity",
+  "category": "keys",
+  "description": "Aperta t.",
+  "triggers": [
+   "atalho ferramenta retângulo no unity",
+   "faça ferramenta retângulo no unity",
+   "ferramenta retângulo no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "t"
+   }
+  ]
+ },
+ {
+  "id": "keys.ferramenta_mao_no_unity",
+  "name": "Ferramenta mão no Unity",
+  "category": "keys",
+  "description": "Aperta q.",
+  "triggers": [
+   "atalho ferramenta mão no unity",
+   "faça ferramenta mão no unity",
+   "ferramenta mão no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "q"
+   }
+  ]
+ },
+ {
+  "id": "keys.focar_objeto_no_unity",
+  "name": "Focar objeto no Unity",
+  "category": "keys",
+  "description": "Aperta f.",
+  "triggers": [
+   "atalho focar objeto no unity",
+   "faça focar objeto no unity",
+   "focar objeto no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "f"
+   }
+  ]
+ },
+ {
+  "id": "keys.duplicar_no_unity",
+  "name": "Duplicar no Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+d.",
+  "triggers": [
+   "atalho duplicar no unity",
+   "duplicar no unity",
+   "faça duplicar no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+d"
+   }
+  ]
+ },
+ {
+  "id": "keys.alinhar_com_a_vista_no_unity",
+  "name": "Alinhar com a vista no Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+f.",
+  "triggers": [
+   "alinhar com a vista no unity",
+   "atalho alinhar com a vista no unity",
+   "faça alinhar com a vista no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+f"
+   }
+  ]
+ },
+ {
+  "id": "keys.build_profiles_do_unity",
+  "name": "Build Profiles do Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+b.",
+  "triggers": [
+   "atalho build profiles do unity",
+   "build profiles do unity",
+   "faça build profiles do unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+b"
+   }
+  ]
+ },
+ {
+  "id": "keys.salvar_cena_no_unity",
+  "name": "Salvar cena no Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+s.",
+  "triggers": [
+   "atalho salvar cena no unity",
+   "faça salvar cena no unity",
+   "salvar cena no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+s"
+   }
+  ]
+ },
+ {
+  "id": "keys.console_do_unity",
+  "name": "Console do Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+c.",
+  "triggers": [
+   "atalho console do unity",
+   "console do unity",
+   "faça console do unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+c"
+   }
+  ]
+ },
+ {
+  "id": "keys.novo_gameobject_vazio_no_unity",
+  "name": "Novo GameObject vazio no Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+shift+n.",
+  "triggers": [
+   "atalho novo gameobject vazio no unity",
+   "faça novo gameobject vazio no unity",
+   "novo gameobject vazio no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+shift+n"
+   }
+  ]
+ },
+ {
+  "id": "keys.renomear_no_unity",
+  "name": "Renomear no Unity",
+  "category": "keys",
+  "description": "Aperta f2.",
+  "triggers": [
+   "atalho renomear no unity",
+   "faça renomear no unity",
+   "renomear no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "f2"
+   }
+  ]
+ },
+ {
+  "id": "keys.ativar_ou_desativar_objeto_no_unity",
+  "name": "Ativar ou desativar objeto no Unity",
+  "category": "keys",
+  "description": "Aperta alt+shift+a.",
+  "triggers": [
+   "atalho ativar ou desativar objeto no unity",
+   "ativar ou desativar objeto no unity",
+   "faça ativar ou desativar objeto no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "alt+shift+a"
+   }
+  ]
+ },
+ {
+  "id": "keys.mover_para_a_vista_no_unity",
+  "name": "Mover para a vista no Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+alt+f.",
+  "triggers": [
+   "atalho mover para a vista no unity",
+   "faça mover para a vista no unity",
+   "mover para a vista no unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+alt+f"
+   }
+  ]
+ },
+ {
+  "id": "keys.janela_scene_do_unity",
+  "name": "Janela Scene do Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+1.",
+  "triggers": [
+   "atalho janela scene do unity",
+   "faça janela scene do unity",
+   "janela scene do unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+1"
+   }
+  ]
+ },
+ {
+  "id": "keys.janela_game_do_unity",
+  "name": "Janela Game do Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+2.",
+  "triggers": [
+   "atalho janela game do unity",
+   "faça janela game do unity",
+   "janela game do unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+2"
+   }
+  ]
+ },
+ {
+  "id": "keys.janela_inspector_do_unity",
+  "name": "Janela Inspector do Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+3.",
+  "triggers": [
+   "atalho janela inspector do unity",
+   "faça janela inspector do unity",
+   "janela inspector do unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+3"
+   }
+  ]
+ },
+ {
+  "id": "keys.janela_hierarchy_do_unity",
+  "name": "Janela Hierarchy do Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+4.",
+  "triggers": [
+   "atalho janela hierarchy do unity",
+   "faça janela hierarchy do unity",
+   "janela hierarchy do unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+4"
+   }
+  ]
+ },
+ {
+  "id": "keys.janela_project_do_unity",
+  "name": "Janela Project do Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+5.",
+  "triggers": [
+   "atalho janela project do unity",
+   "faça janela project do unity",
+   "janela project do unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+5"
+   }
+  ]
+ },
+ {
+  "id": "keys.janela_animation_do_unity",
+  "name": "Janela Animation do Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+6.",
+  "triggers": [
+   "atalho janela animation do unity",
+   "faça janela animation do unity",
+   "janela animation do unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+6"
+   }
+  ]
+ },
+ {
+  "id": "keys.profiler_do_unity",
+  "name": "Profiler do Unity",
+  "category": "keys",
+  "description": "Aperta ctrl+7.",
+  "triggers": [
+   "atalho profiler do unity",
+   "faça profiler do unity",
+   "profiler do unity"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "keys",
+    "value": "ctrl+7"
+   }
+  ]
+ },
+ {
   "id": "keys.copiar",
   "name": "Copiar",
   "category": "keys",
@@ -8,6 +458,9 @@
    "atalho copiar",
    "copiar",
    "faça copiar"
+  ],
+  "aliases": [
+   "copia isso"
   ],
   "steps": [
    {
@@ -26,6 +479,9 @@
    "colar",
    "faça colar"
   ],
+  "aliases": [
+   "cola aqui"
+  ],
   "steps": [
    {
     "kind": "keys",
@@ -43,6 +499,7 @@
    "faça recortar",
    "recortar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -59,6 +516,9 @@
    "atalho desfazer",
    "desfazer",
    "faça desfazer"
+  ],
+  "aliases": [
+   "desfaz"
   ],
   "steps": [
    {
@@ -77,6 +537,7 @@
    "faça refazer",
    "refazer"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -94,6 +555,7 @@
    "faça selecionar tudo",
    "selecionar tudo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -111,6 +573,7 @@
    "faça salvar",
    "salvar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -128,6 +591,7 @@
    "faça salvar como",
    "salvar como"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -145,6 +609,7 @@
    "faça imprimir",
    "imprimir"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -162,6 +627,7 @@
    "atalho abrir arquivo",
    "faça abrir arquivo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -179,6 +645,7 @@
    "faça novo arquivo",
    "novo arquivo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -196,6 +663,7 @@
    "faça localizar",
    "localizar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -213,6 +681,7 @@
    "faça substituir",
    "substituir"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -230,6 +699,7 @@
    "faça negrito",
    "negrito"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -247,6 +717,7 @@
    "faça itálico",
    "itálico"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -264,6 +735,7 @@
    "faça sublinhado",
    "sublinhado"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -281,6 +753,7 @@
    "aumentar fonte",
    "faça aumentar fonte"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -298,6 +771,7 @@
    "diminuir fonte",
    "faça diminuir fonte"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -315,6 +789,7 @@
    "centralizar texto",
    "faça centralizar texto"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -332,6 +807,7 @@
    "atalho alinhar à esquerda",
    "faça alinhar à esquerda"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -349,6 +825,7 @@
    "atalho alinhar à direita",
    "faça alinhar à direita"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -366,6 +843,7 @@
    "faça justificar",
    "justificar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -382,6 +860,10 @@
    "atalho nova aba",
    "faça nova aba",
    "nova aba"
+  ],
+  "aliases": [
+   "aba nova",
+   "abrir aba"
   ],
   "steps": [
    {
@@ -400,6 +882,9 @@
    "faça fechar aba",
    "fechar aba"
   ],
+  "aliases": [
+   "fechar essa aba"
+  ],
   "steps": [
    {
     "kind": "keys",
@@ -416,6 +901,9 @@
    "atalho reabrir aba fechada",
    "faça reabrir aba fechada",
    "reabrir aba fechada"
+  ],
+  "aliases": [
+   "voltar aba fechada"
   ],
   "steps": [
    {
@@ -434,6 +922,7 @@
    "faça próxima aba",
    "próxima aba"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -451,6 +940,7 @@
    "atalho aba anterior",
    "faça aba anterior"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -468,6 +958,7 @@
    "faça nova janela",
    "nova janela"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -485,6 +976,7 @@
    "faça janela anônima",
    "janela anônima"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -501,6 +993,11 @@
    "atalho atualizar página",
    "atualizar página",
    "faça atualizar página"
+  ],
+  "aliases": [
+   "recarregar pagina",
+   "recarrega a pagina",
+   "atualizar a pagina"
   ],
   "steps": [
    {
@@ -519,6 +1016,7 @@
    "faça forçar atualização",
    "forçar atualização"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -536,6 +1034,7 @@
    "barra de endereço",
    "faça barra de endereço"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -553,6 +1052,7 @@
    "favoritar página",
    "faça favoritar página"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -570,6 +1070,7 @@
    "faça histórico do navegador",
    "histórico do navegador"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -587,6 +1088,7 @@
    "downloads do navegador",
    "faça downloads do navegador"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -604,6 +1106,7 @@
    "faça ferramentas de desenvolvedor",
    "ferramentas de desenvolvedor"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -621,6 +1124,7 @@
    "faça zoom mais",
    "zoom mais"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -638,6 +1142,7 @@
    "faça zoom menos",
    "zoom menos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -655,6 +1160,7 @@
    "faça zoom normal",
    "zoom normal"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -672,6 +1178,7 @@
    "faça tela cheia",
    "tela cheia"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -689,6 +1196,7 @@
    "faça voltar página",
    "voltar página"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -706,6 +1214,7 @@
    "avançar página",
    "faça avançar página"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -723,6 +1232,7 @@
    "faça página inicial do navegador",
    "página inicial do navegador"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -740,6 +1250,7 @@
    "faça fechar janela",
    "fechar janela"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -757,6 +1268,7 @@
    "faça trocar de janela",
    "trocar de janela"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -773,6 +1285,10 @@
    "atalho minimizar tudo",
    "faça minimizar tudo",
    "minimizar tudo"
+  ],
+  "aliases": [
+   "minimizar janelas",
+   "minimizar todas as janelas"
   ],
   "steps": [
    {
@@ -791,6 +1307,10 @@
    "faça mostrar área de trabalho",
    "mostrar área de trabalho"
   ],
+  "aliases": [
+   "mostrar desktop",
+   "ir para area de trabalho"
+  ],
   "steps": [
    {
     "kind": "keys",
@@ -807,6 +1327,11 @@
    "atalho bloquear computador",
    "bloquear computador",
    "faça bloquear computador"
+  ],
+  "aliases": [
+   "bloquear pc",
+   "bloquear tela",
+   "bloquear o computador"
   ],
   "steps": [
    {
@@ -825,6 +1350,7 @@
    "explorador",
    "faça explorador"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -842,6 +1368,7 @@
    "executar",
    "faça executar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -859,6 +1386,7 @@
    "configurações do windows",
    "faça configurações do windows"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -876,6 +1404,7 @@
    "central de ações",
    "faça central de ações"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -893,6 +1422,7 @@
    "faça notificações do windows",
    "notificações do windows"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -910,6 +1440,7 @@
    "faça pesquisa do windows",
    "pesquisa do windows"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -926,6 +1457,13 @@
    "atalho captura de tela recortada",
    "captura de tela recortada",
    "faça captura de tela recortada"
+  ],
+  "aliases": [
+   "tirar print",
+   "print",
+   "printar",
+   "captura de tela",
+   "tirar uma foto da tela"
   ],
   "steps": [
    {
@@ -944,6 +1482,9 @@
    "faça print da tela inteira",
    "print da tela inteira"
   ],
+  "aliases": [
+   "print da tela toda"
+  ],
   "steps": [
    {
     "kind": "keys",
@@ -961,6 +1502,7 @@
    "faça gravação de tela",
    "gravação de tela"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -978,6 +1520,7 @@
    "faça game bar",
    "game bar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -995,6 +1538,7 @@
    "emojis",
    "faça emojis"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1012,6 +1556,7 @@
    "faça histórico da área de transferência",
    "histórico da área de transferência"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1029,6 +1574,7 @@
    "ditado do windows",
    "faça ditado do windows"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1046,6 +1592,7 @@
    "faça projetar tela",
    "projetar tela"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1063,6 +1610,7 @@
    "conectar dispositivos",
    "faça conectar dispositivos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1080,6 +1628,7 @@
    "faça menu de link rápido",
    "menu de link rápido"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1097,6 +1646,7 @@
    "faça visão de tarefas",
    "visão de tarefas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1114,6 +1664,7 @@
    "faça nova área de trabalho virtual",
    "nova área de trabalho virtual"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1131,6 +1682,7 @@
    "faça fechar área de trabalho virtual",
    "fechar área de trabalho virtual"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1148,6 +1700,7 @@
    "faça próxima área de trabalho",
    "próxima área de trabalho"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1165,6 +1718,7 @@
    "faça área de trabalho anterior",
    "área de trabalho anterior"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1182,6 +1736,7 @@
    "faça lupa ligar",
    "lupa ligar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1199,6 +1754,7 @@
    "faça lupa desligar",
    "lupa desligar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1216,6 +1772,7 @@
    "faça narrador ligar",
    "narrador ligar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1233,6 +1790,7 @@
    "faça teclado virtual atalho",
    "teclado virtual atalho"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1250,6 +1808,7 @@
    "faça janela à esquerda",
    "janela à esquerda"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1267,6 +1826,7 @@
    "faça janela à direita",
    "janela à direita"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1284,6 +1844,7 @@
    "faça maximizar janela",
    "maximizar janela"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1301,6 +1862,7 @@
    "faça minimizar janela",
    "minimizar janela"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1318,6 +1880,7 @@
    "faça mover janela para outro monitor",
    "mover janela para outro monitor"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1335,6 +1898,7 @@
    "faça layouts de janela",
    "layouts de janela"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1352,6 +1916,7 @@
    "faça widgets",
    "widgets"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1369,6 +1934,7 @@
    "faça gerenciador de tarefas atalho",
    "gerenciador de tarefas atalho"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1386,6 +1952,7 @@
    "faça renomear",
    "renomear"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1403,6 +1970,7 @@
    "faça propriedades do arquivo",
    "propriedades do arquivo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1420,6 +1988,7 @@
    "faça nova pasta",
    "nova pasta"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1437,6 +2006,7 @@
    "excluir",
    "faça excluir"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1454,6 +2024,7 @@
    "excluir permanentemente",
    "faça excluir permanentemente"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1471,6 +2042,7 @@
    "faça pasta acima",
    "pasta acima"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1488,6 +2060,7 @@
    "faça mostrar menu",
    "mostrar menu"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1505,6 +2078,7 @@
    "faça menu de contexto",
    "menu de contexto"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1522,6 +2096,7 @@
    "atalho ajuda",
    "faça ajuda"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1539,6 +2114,7 @@
    "comentar linha no código",
    "faça comentar linha no código"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1556,6 +2132,7 @@
    "faça paleta de comandos",
    "paleta de comandos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1573,6 +2150,7 @@
    "atalho abrir arquivo rápido",
    "faça abrir arquivo rápido"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1590,6 +2168,7 @@
    "faça terminal do vs code",
    "terminal do vs code"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1607,6 +2186,7 @@
    "faça formatar documento",
    "formatar documento"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1624,6 +2204,7 @@
    "duplicar linha",
    "faça duplicar linha"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1641,6 +2222,7 @@
    "faça mover linha para cima",
    "mover linha para cima"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1658,6 +2240,7 @@
    "faça mover linha para baixo",
    "mover linha para baixo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1675,6 +2258,7 @@
    "faça ir para linha",
    "ir para linha"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1692,6 +2276,7 @@
    "faça multicursor",
    "multicursor"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1709,6 +2294,7 @@
    "faça pausar vídeo do youtube",
    "pausar vídeo do youtube"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1726,6 +2312,7 @@
    "avançar 10 segundos",
    "faça avançar 10 segundos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1743,6 +2330,7 @@
    "faça voltar 10 segundos",
    "voltar 10 segundos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1760,6 +2348,7 @@
    "faça mudo no youtube",
    "mudo no youtube"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1777,6 +2366,7 @@
    "faça legendas do youtube",
    "legendas do youtube"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1794,6 +2384,7 @@
    "faça tela cheia do youtube",
    "tela cheia do youtube"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1811,6 +2402,7 @@
    "faça modo cinema",
    "modo cinema"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1828,6 +2420,7 @@
    "faça próximo vídeo",
    "próximo vídeo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1845,6 +2438,7 @@
    "faça vídeo mais rápido",
    "vídeo mais rápido"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1862,6 +2456,7 @@
    "faça vídeo mais lento",
    "vídeo mais lento"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1879,6 +2474,7 @@
    "faça mudo no meet",
    "mudo no meet"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1896,6 +2492,7 @@
    "câmera no meet",
    "faça câmera no meet"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1913,6 +2510,7 @@
    "faça mudo no zoom",
    "mudo no zoom"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1930,6 +2528,7 @@
    "câmera no zoom",
    "faça câmera no zoom"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1947,6 +2546,7 @@
    "compartilhar tela no zoom",
    "faça compartilhar tela no zoom"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1964,6 +2564,7 @@
    "faça mudo no teams",
    "mudo no teams"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1981,6 +2582,7 @@
    "câmera no teams",
    "faça câmera no teams"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -1998,6 +2600,7 @@
    "faça mudo no discord",
    "mudo no discord"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -2015,6 +2618,7 @@
    "ensurdecer no discord",
    "faça ensurdecer no discord"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",
@@ -2032,6 +2636,7 @@
    "faça levantar a mão no teams",
    "levantar a mão no teams"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "keys",

@@ -3,6 +3,7 @@ title: Node.js
 aliases: [node, nodejs]
 tags: [backend, javascript]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Node.js
 

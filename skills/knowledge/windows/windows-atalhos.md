@@ -3,6 +3,7 @@ title: Windows: atalhos essenciais
 aliases: [atalhos windows, windows atalhos]
 tags: [windows, produtividade]
 category: windows
+generated: _build_knowledge.py
 ---
 # Windows: atalhos essenciais
 

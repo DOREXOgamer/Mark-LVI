@@ -3,6 +3,7 @@ title: Markdown
 aliases: [md, markdown]
 tags: [texto, documentacao]
 category: produtividade
+generated: _build_knowledge.py
 ---
 # Markdown
 

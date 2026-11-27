@@ -1,5 +1,4 @@
 #computer_control.py
-import io
 import json
 import platform
 import re
@@ -457,49 +456,18 @@ def _close_app(app_name: str, confirmed_index: int | None = None) -> str:
 
 
 def _screen_find(description: str) -> tuple[int, int] | None:
-    api_key = _get_api_key()
-    if not api_key:
-        print("[ComputerControl] ⚠️ No API key for screen_find")
-        return None
+    """Pixel centre of a described element, or None.
 
+    Asked for raw pixels, the vision model guessed; it answers spatial
+    questions on a 0-1000 grid, which core/screen_locate.py converts to the
+    real screen — the same path mouse_control uses."""
     try:
-        from google import genai
-        from google.genai import types as gtypes
-
-        _require_pyautogui()
-        w, h  = pyautogui.size()
-        img   = pyautogui.screenshot()
-        buf   = io.BytesIO()
-        img.save(buf, format="PNG")
-        image_bytes = buf.getvalue()
-
-        prompt = (
-            f"This is a screenshot of a {w}×{h} pixel screen. "
-            f"Locate the UI element described as: '{description}'. "
-            f"Reply with ONLY the center coordinates as: x,y "
-            f"If the element is not visible, reply: NOT_FOUND"
-        )
-
-        from core import gemini
-        response = gemini.call(
-            [gtypes.Part.from_bytes(data=image_bytes, mime_type="image/png"), prompt],
-            tier=gemini.FAST, timeout_ms=20_000,
-        )
-        if response is None:
-            return None
-
-        text = (response.text or "").strip()
-        if "NOT_FOUND" in text.upper():
-            return None
-
-        match = re.search(r"(\d+)\s*,\s*(\d+)", text)
-        if match:
-            return int(match.group(1)), int(match.group(2))
-
+        from core import screen_locate
+        hit = screen_locate.locate(description)
+        return (hit["x"], hit["y"]) if hit else None
     except Exception as e:
         print(f"[ComputerControl] ⚠️ screen_find failed: {e}")
-
-    return None
+        return None
 
 def computer_control(
     parameters: dict,

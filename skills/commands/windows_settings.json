@@ -9,6 +9,7 @@
    "abrir configurações de configurações",
    "configurações de configurações"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -25,6 +26,10 @@
    "abra tela nas configurações",
    "abrir configurações de tela",
    "configurações de tela"
+  ],
+  "aliases": [
+   "monitor",
+   "resolucao da tela"
   ],
   "steps": [
    {
@@ -43,6 +48,9 @@
    "abrir configurações de som",
    "configurações de som"
   ],
+  "aliases": [
+   "audio"
+  ],
   "steps": [
    {
     "kind": "uri",
@@ -60,6 +68,7 @@
    "abrir configurações de dispositivos de som",
    "configurações de dispositivos de som"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -77,6 +86,7 @@
    "abrir configurações de volume por aplicativo",
    "configurações de volume por aplicativo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -94,6 +104,7 @@
    "abrir configurações de notificações",
    "configurações de notificações"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -111,6 +122,7 @@
    "abrir configurações de foco",
    "configurações de foco"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -127,6 +139,9 @@
    "abra energia e bateria nas configurações",
    "abrir configurações de energia e bateria",
    "configurações de energia e bateria"
+  ],
+  "aliases": [
+   "energia"
   ],
   "steps": [
    {
@@ -145,6 +160,7 @@
    "abrir configurações de bateria",
    "configurações de bateria"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -162,6 +178,7 @@
    "abrir configurações de armazenamento",
    "configurações de armazenamento"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -179,6 +196,7 @@
    "abrir configurações de multitarefa",
    "configurações de multitarefa"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -196,6 +214,7 @@
    "abrir configurações de área de transferência",
    "configurações de área de transferência"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -213,6 +232,7 @@
    "abrir configurações de área de trabalho remota",
    "configurações de área de trabalho remota"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -230,6 +250,7 @@
    "abrir configurações de sobre o computador",
    "configurações de sobre o computador"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -247,6 +268,7 @@
    "abrir configurações de ativação do windows",
    "configurações de ativação do windows"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -264,6 +286,7 @@
    "abrir configurações de solução de problemas",
    "configurações de solução de problemas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -281,6 +304,7 @@
    "abrir configurações de recuperação",
    "configurações de recuperação"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -298,6 +322,7 @@
    "abrir configurações de projetar nesta tela",
    "configurações de projetar nesta tela"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -315,6 +340,7 @@
    "abrir configurações de bluetooth",
    "configurações de bluetooth"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -332,6 +358,7 @@
    "abrir configurações de impressoras",
    "configurações de impressoras"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -349,6 +376,7 @@
    "abrir configurações de mouse",
    "configurações de mouse"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -366,6 +394,7 @@
    "abrir configurações de touchpad",
    "configurações de touchpad"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -383,6 +412,7 @@
    "abrir configurações de caneta e windows ink",
    "configurações de caneta e windows ink"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -400,6 +430,7 @@
    "abrir configurações de reprodução automática",
    "configurações de reprodução automática"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -417,6 +448,7 @@
    "abrir configurações de usb",
    "configurações de usb"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -434,6 +466,7 @@
    "abrir configurações de câmeras",
    "configurações de câmeras"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -450,6 +483,10 @@
    "abra wi-fi nas configurações",
    "abrir configurações de wi-fi",
    "configurações de wi-fi"
+  ],
+  "aliases": [
+   "wifi",
+   "rede sem fio"
   ],
   "steps": [
    {
@@ -468,6 +505,7 @@
    "abrir configurações de ethernet",
    "configurações de ethernet"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -485,6 +523,7 @@
    "abrir configurações de status da rede",
    "configurações de status da rede"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -502,6 +541,7 @@
    "abrir configurações de vpn",
    "configurações de vpn"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -519,6 +559,7 @@
    "abrir configurações de modo avião",
    "configurações de modo avião"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -536,6 +577,7 @@
    "abrir configurações de hotspot móvel",
    "configurações de hotspot móvel"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -553,6 +595,7 @@
    "abrir configurações de proxy",
    "configurações de proxy"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -570,6 +613,7 @@
    "abrir configurações de uso de dados",
    "configurações de uso de dados"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -587,6 +631,7 @@
    "abrir configurações de configurações avançadas de rede",
    "configurações de configurações avançadas de rede"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -604,6 +649,7 @@
    "abrir configurações de personalização",
    "configurações de personalização"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -620,6 +666,10 @@
    "abra plano de fundo nas configurações",
    "abrir configurações de plano de fundo",
    "configurações de plano de fundo"
+  ],
+  "aliases": [
+   "papel de parede",
+   "wallpaper"
   ],
   "steps": [
    {
@@ -638,6 +688,7 @@
    "abrir configurações de cores",
    "configurações de cores"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -655,6 +706,7 @@
    "abrir configurações de temas",
    "configurações de temas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -672,6 +724,7 @@
    "abrir configurações de tela de bloqueio",
    "configurações de tela de bloqueio"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -689,6 +742,7 @@
    "abrir configurações de iniciar",
    "configurações de iniciar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -706,6 +760,7 @@
    "abrir configurações de barra de tarefas",
    "configurações de barra de tarefas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -723,6 +778,7 @@
    "abrir configurações de fontes",
    "configurações de fontes"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -740,6 +796,7 @@
    "abrir configurações de teclado virtual",
    "configurações de teclado virtual"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -757,6 +814,7 @@
    "abrir configurações de aplicativos instalados",
    "configurações de aplicativos instalados"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -774,6 +832,7 @@
    "abrir configurações de aplicativos padrão",
    "configurações de aplicativos padrão"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -791,6 +850,7 @@
    "abrir configurações de aplicativos de inicialização",
    "configurações de aplicativos de inicialização"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -808,6 +868,7 @@
    "abrir configurações de recursos opcionais",
    "configurações de recursos opcionais"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -825,6 +886,7 @@
    "abrir configurações de mapas offline",
    "configurações de mapas offline"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -842,6 +904,7 @@
    "abrir configurações de reprodução de vídeo",
    "configurações de reprodução de vídeo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -859,6 +922,7 @@
    "abrir configurações de contas",
    "configurações de contas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -876,6 +940,7 @@
    "abrir configurações de suas informações",
    "configurações de suas informações"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -893,6 +958,7 @@
    "abrir configurações de email e contas",
    "configurações de email e contas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -910,6 +976,7 @@
    "abrir configurações de opções de entrada",
    "configurações de opções de entrada"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -927,6 +994,7 @@
    "abrir configurações de windows hello",
    "configurações de windows hello"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -944,6 +1012,7 @@
    "abrir configurações de família e outros usuários",
    "configurações de família e outros usuários"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -961,6 +1030,7 @@
    "abrir configurações de backup do windows",
    "configurações de backup do windows"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -978,6 +1048,7 @@
    "abrir configurações de data e hora",
    "configurações de data e hora"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -995,6 +1066,7 @@
    "abrir configurações de região",
    "configurações de região"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1012,6 +1084,7 @@
    "abrir configurações de idioma",
    "configurações de idioma"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1029,6 +1102,7 @@
    "abrir configurações de digitação",
    "configurações de digitação"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1046,6 +1120,7 @@
    "abrir configurações de fala",
    "configurações de fala"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1063,6 +1138,7 @@
    "abrir configurações de jogos",
    "configurações de jogos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1080,6 +1156,7 @@
    "abrir configurações de capturas de jogos",
    "configurações de capturas de jogos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1097,6 +1174,7 @@
    "abrir configurações de modo de jogo",
    "configurações de modo de jogo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1114,6 +1192,7 @@
    "abrir configurações de acessibilidade",
    "configurações de acessibilidade"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1131,6 +1210,7 @@
    "abrir configurações de tamanho do texto",
    "configurações de tamanho do texto"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1148,6 +1228,7 @@
    "abrir configurações de ponteiro do mouse",
    "configurações de ponteiro do mouse"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1165,6 +1246,7 @@
    "abrir configurações de lupa nas configurações",
    "configurações de lupa nas configurações"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1182,6 +1264,7 @@
    "abrir configurações de alto contraste",
    "configurações de alto contraste"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1199,6 +1282,7 @@
    "abrir configurações de narrador nas configurações",
    "configurações de narrador nas configurações"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1216,6 +1300,7 @@
    "abrir configurações de legendas",
    "configurações de legendas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1233,6 +1318,7 @@
    "abrir configurações de filtros de cor",
    "configurações de filtros de cor"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1250,6 +1336,7 @@
    "abrir configurações de teclado acessível",
    "configurações de teclado acessível"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1267,6 +1354,7 @@
    "abrir configurações de controle por voz",
    "configurações de controle por voz"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1284,6 +1372,7 @@
    "abrir configurações de privacidade",
    "configurações de privacidade"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1301,6 +1390,7 @@
    "abrir configurações de permissão de localização",
    "configurações de permissão de localização"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1318,6 +1408,7 @@
    "abrir configurações de permissão de câmera",
    "configurações de permissão de câmera"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1335,6 +1426,7 @@
    "abrir configurações de permissão de microfone",
    "configurações de permissão de microfone"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1352,6 +1444,7 @@
    "abrir configurações de permissão de notificações",
    "configurações de permissão de notificações"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1369,6 +1462,7 @@
    "abrir configurações de histórico de atividades",
    "configurações de histórico de atividades"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1386,6 +1480,7 @@
    "abrir configurações de diagnóstico e comentários",
    "configurações de diagnóstico e comentários"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1403,6 +1498,7 @@
    "abrir configurações de permissão de contatos",
    "configurações de permissão de contatos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1420,6 +1516,7 @@
    "abrir configurações de permissão de calendário",
    "configurações de permissão de calendário"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1437,6 +1534,7 @@
    "abrir configurações de permissão de arquivos",
    "configurações de permissão de arquivos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1453,6 +1551,10 @@
    "abra windows update nas configurações",
    "abrir configurações de windows update",
    "configurações de windows update"
+  ],
+  "aliases": [
+   "atualizacoes do windows",
+   "atualizar o windows"
   ],
   "steps": [
    {
@@ -1471,6 +1573,7 @@
    "abrir configurações de histórico de atualizações",
    "configurações de histórico de atualizações"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1488,6 +1591,7 @@
    "abrir configurações de opções avançadas de atualização",
    "configurações de opções avançadas de atualização"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1505,6 +1609,7 @@
    "abrir configurações de windows insider",
    "configurações de windows insider"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1522,6 +1627,7 @@
    "abrir configurações de segurança do windows",
    "configurações de segurança do windows"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1539,6 +1645,7 @@
    "abrir configurações de para desenvolvedores",
    "configurações de para desenvolvedores"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1556,6 +1663,7 @@
    "abrir configurações de localizar meu dispositivo",
    "configurações de localizar meu dispositivo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1573,6 +1681,7 @@
    "abrir configurações de luz noturna",
    "configurações de luz noturna"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1590,6 +1699,7 @@
    "abrir configurações de gráficos",
    "configurações de gráficos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -1607,6 +1717,7 @@
    "abrir configurações de hdr",
    "configurações de hdr"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",

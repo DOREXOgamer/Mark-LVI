@@ -187,6 +187,39 @@ SKILLS = {
 3. Valide dados externos com zod.
 4. `npx tsc --noEmit` deve passar.
 """),
+
+# ── Unity ───────────────────────────────────────────────────────────────────
+"unity-script": ("Escreve scripts C# para Unity (MonoBehaviour, ScriptableObject) corretos e performáticos. Use para jogabilidade, personagem, inimigos, UI e sistemas de jogo.", """
+1. Confirme a versão da Unity (`ProjectSettings/ProjectVersion.txt`) e o pipeline (URP/HDRP/Built-in) antes de escrever.
+2. Uma classe por arquivo, nome do arquivo = nome da classe; `namespace` do projeto se houver.
+3. Campos com `[SerializeField] private`; `[Header]`, `[Tooltip]`, `[Range]` para o Inspector; `[RequireComponent]` quando depender de outro componente.
+4. Referências em `Awake` (GetComponent uma vez); nada de `Find`/`GetComponent`/alocações dentro de `Update`.
+5. Física no `FixedUpdate` via Rigidbody (`linearVelocity`, `AddForce`); movimento com `Time.deltaTime`.
+6. Entrada pelo Input System novo (`InputSystem.actions.FindAction`), a menos que o projeto use o antigo.
+7. Dados de configuração em `ScriptableObject`; eventos com `UnityEvent` ou `event Action`.
+8. Diga onde anexar o script e o que preencher no Inspector.
+"""),
+"unity-editor": ("Cria ferramentas de Editor da Unity (menus, janelas, inspectors personalizados) para automatizar tarefas no projeto.", """
+1. Código de editor em uma pasta `Editor/` (ou assembly só de editor); `using UnityEditor;`.
+2. Menu: `[MenuItem("Ferramentas/Minha Ação")] static void Rodar()`.
+3. Janela: classe que herda `EditorWindow`, aberta com `GetWindow<T>()`; UI com UI Toolkit (`CreateGUI`).
+4. Mudanças em objetos: `Undo.RecordObject` antes e `EditorUtility.SetDirty` depois, para o Ctrl+Z funcionar.
+5. Assets: `AssetDatabase.CreateAsset`, `AssetDatabase.SaveAssets`, `AssetDatabase.Refresh`.
+6. Nunca deixe código `UnityEditor` em scripts de runtime sem `#if UNITY_EDITOR`.
+"""),
+"unity-debug": ("Depura erros e problemas de desempenho em projetos Unity a partir do Console, logs e Profiler.", """
+1. Leia o erro completo do Console (ou `%LOCALAPPDATA%\\Unity\\Editor\\Editor.log` no Windows); o primeiro erro de compilação é o que importa.
+2. NullReferenceException: ache o campo nulo (Inspector vazio, GetComponent sem achar, objeto destruído).
+3. Colisões que não disparam: Rigidbody ausente, Is Trigger, Layer Collision Matrix.
+4. Desempenho: Profiler (CPU, GC Alloc), Frame Debugger para draw calls; corrija o maior custo primeiro.
+5. Build que falha: leia o log do build; erros comuns são código de editor fora de `#if UNITY_EDITOR` e plataforma sem módulo instalado.
+"""),
+"unity-shader": ("Cria shaders e materiais para Unity URP (Shader Graph ou HLSL).", """
+1. Prefira Shader Graph para efeitos visuais; HLSL só quando precisar de controle fino.
+2. Em URP use os includes do pacote (`Core.hlsl`, `Lighting.hlsl`) e as tags `"RenderPipeline"="UniversalPipeline"`.
+3. Exponha propriedades (cor, textura, intensidade) no Blackboard/Properties.
+4. Teste em Play e em build; cuidado com custo de fragment shader em celulares.
+"""),
 }
 
 

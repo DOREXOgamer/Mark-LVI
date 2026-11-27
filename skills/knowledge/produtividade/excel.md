@@ -3,6 +3,7 @@ title: Excel: fórmulas essenciais
 aliases: [excel, planilha, formulas excel]
 tags: [office, dados]
 category: produtividade
+generated: _build_knowledge.py
 ---
 # Excel: fórmulas essenciais
 

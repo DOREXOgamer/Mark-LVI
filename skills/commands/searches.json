@@ -1,5 +1,95 @@
 [
  {
+  "id": "search.unity_docs",
+  "name": "Unity Docs",
+  "category": "search",
+  "description": "Pesquisa no Unity Docs.",
+  "triggers": [
+   "buscar no unity docs {q}",
+   "pesquisar no unity docs {q}",
+   "procure no unity docs {q}"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://docs.unity3d.com/ScriptReference/30_search.html?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.unity_manual",
+  "name": "Unity Manual",
+  "category": "search",
+  "description": "Pesquisa no Unity Manual.",
+  "triggers": [
+   "buscar no unity manual {q}",
+   "pesquisar no unity manual {q}",
+   "procure no unity manual {q}"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://docs.unity3d.com/Manual/30_search.html?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.unity_asset_store",
+  "name": "Unity Asset Store",
+  "category": "search",
+  "description": "Pesquisa no Unity Asset Store.",
+  "triggers": [
+   "buscar no unity asset store {q}",
+   "pesquisar no unity asset store {q}",
+   "procure no unity asset store {q}"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://assetstore.unity.com/?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.unity_discussions",
+  "name": "Unity Discussions",
+  "category": "search",
+  "description": "Pesquisa no Unity Discussions.",
+  "triggers": [
+   "buscar no unity discussions {q}",
+   "pesquisar no unity discussions {q}",
+   "procure no unity discussions {q}"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://discussions.unity.com/search?q={q}"
+   }
+  ]
+ },
+ {
+  "id": "search.unity_learn",
+  "name": "Unity Learn",
+  "category": "search",
+  "description": "Pesquisa no Unity Learn.",
+  "triggers": [
+   "buscar no unity learn {q}",
+   "pesquisar no unity learn {q}",
+   "procure no unity learn {q}"
+  ],
+  "aliases": [],
+  "steps": [
+   {
+    "kind": "url",
+    "value": "https://learn.unity.com/search?k=[%22q:{q}%22]"
+   }
+  ]
+ },
+ {
   "id": "search.google",
   "name": "Google",
   "category": "search",
@@ -9,6 +99,7 @@
    "pesquisar no google {q}",
    "procure no google {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -25,6 +116,9 @@
    "buscar no youtube {q}",
    "pesquisar no youtube {q}",
    "procure no youtube {q}"
+  ],
+  "aliases": [
+   "yt"
   ],
   "steps": [
    {
@@ -43,6 +137,7 @@
    "pesquisar no wikipedia {q}",
    "procure no wikipedia {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -60,6 +155,7 @@
    "pesquisar no google imagens {q}",
    "procure no google imagens {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -77,6 +173,7 @@
    "pesquisar no google notícias {q}",
    "procure no google notícias {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -93,6 +190,9 @@
    "buscar no google maps {q}",
    "pesquisar no google maps {q}",
    "procure no google maps {q}"
+  ],
+  "aliases": [
+   "maps"
   ],
   "steps": [
    {
@@ -111,6 +211,7 @@
    "pesquisar no bing {q}",
    "procure no bing {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -128,6 +229,7 @@
    "pesquisar no duckduckgo {q}",
    "procure no duckduckgo {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -145,6 +247,7 @@
    "pesquisar no amazon {q}",
    "procure no amazon {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -161,6 +264,9 @@
    "buscar no mercado livre {q}",
    "pesquisar no mercado livre {q}",
    "procure no mercado livre {q}"
+  ],
+  "aliases": [
+   "mercadolivre"
   ],
   "steps": [
    {
@@ -179,6 +285,7 @@
    "pesquisar no shopee {q}",
    "procure no shopee {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -196,6 +303,7 @@
    "pesquisar no aliexpress {q}",
    "procure no aliexpress {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -213,6 +321,7 @@
    "pesquisar no kabum {q}",
    "procure no kabum {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -229,6 +338,9 @@
    "buscar no magazine luiza {q}",
    "pesquisar no magazine luiza {q}",
    "procure no magazine luiza {q}"
+  ],
+  "aliases": [
+   "magalu"
   ],
   "steps": [
    {
@@ -247,6 +359,7 @@
    "pesquisar no zoom {q}",
    "procure no zoom {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -264,6 +377,7 @@
    "pesquisar no buscapé {q}",
    "procure no buscapé {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -281,6 +395,7 @@
    "pesquisar no olx {q}",
    "procure no olx {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -298,6 +413,7 @@
    "pesquisar no github {q}",
    "procure no github {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -315,6 +431,7 @@
    "pesquisar no stack overflow {q}",
    "procure no stack overflow {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -332,6 +449,7 @@
    "pesquisar no mdn {q}",
    "procure no mdn {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -349,6 +467,7 @@
    "pesquisar no pypi {q}",
    "procure no pypi {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -366,6 +485,7 @@
    "pesquisar no npm {q}",
    "procure no npm {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -383,6 +503,7 @@
    "pesquisar no docker hub {q}",
    "procure no docker hub {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -400,6 +521,7 @@
    "pesquisar no hugging face {q}",
    "procure no hugging face {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -417,6 +539,7 @@
    "pesquisar no arxiv {q}",
    "procure no arxiv {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -434,6 +557,7 @@
    "pesquisar no google scholar {q}",
    "procure no google scholar {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -451,6 +575,7 @@
    "pesquisar no reddit {q}",
    "procure no reddit {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -467,6 +592,9 @@
    "buscar no x twitter {q}",
    "pesquisar no x twitter {q}",
    "procure no x twitter {q}"
+  ],
+  "aliases": [
+   "twitter"
   ],
   "steps": [
    {
@@ -485,6 +613,7 @@
    "pesquisar no tiktok {q}",
    "procure no tiktok {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -501,6 +630,9 @@
    "buscar no instagram {q}",
    "pesquisar no instagram {q}",
    "procure no instagram {q}"
+  ],
+  "aliases": [
+   "insta"
   ],
   "steps": [
    {
@@ -519,6 +651,7 @@
    "pesquisar no linkedin {q}",
    "procure no linkedin {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -536,6 +669,7 @@
    "pesquisar no pinterest {q}",
    "procure no pinterest {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -553,6 +687,7 @@
    "pesquisar no spotify {q}",
    "procure no spotify {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -570,6 +705,7 @@
    "pesquisar no youtube music {q}",
    "procure no youtube music {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -587,6 +723,7 @@
    "pesquisar no soundcloud {q}",
    "procure no soundcloud {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -604,6 +741,7 @@
    "pesquisar no letras {q}",
    "procure no letras {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -621,6 +759,7 @@
    "pesquisar no cifra club {q}",
    "procure no cifra club {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -638,6 +777,7 @@
    "pesquisar no genius {q}",
    "procure no genius {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -655,6 +795,7 @@
    "pesquisar no imdb {q}",
    "procure no imdb {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -672,6 +813,7 @@
    "pesquisar no justwatch {q}",
    "procure no justwatch {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -689,6 +831,7 @@
    "pesquisar no netflix {q}",
    "procure no netflix {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -706,6 +849,7 @@
    "pesquisar no twitch {q}",
    "procure no twitch {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -723,6 +867,7 @@
    "pesquisar no steam {q}",
    "procure no steam {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -740,6 +885,7 @@
    "pesquisar no steamdb {q}",
    "procure no steamdb {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -757,6 +903,7 @@
    "pesquisar no nexus mods {q}",
    "procure no nexus mods {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -774,6 +921,7 @@
    "pesquisar no sketchfab {q}",
    "procure no sketchfab {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -791,6 +939,7 @@
    "pesquisar no thingiverse {q}",
    "procure no thingiverse {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -808,6 +957,7 @@
    "pesquisar no printables {q}",
    "procure no printables {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -825,6 +975,7 @@
    "pesquisar no unsplash {q}",
    "procure no unsplash {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -842,6 +993,7 @@
    "pesquisar no pexels {q}",
    "procure no pexels {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -859,6 +1011,7 @@
    "pesquisar no freepik {q}",
    "procure no freepik {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -876,6 +1029,7 @@
    "pesquisar no flaticon {q}",
    "procure no flaticon {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -893,6 +1047,7 @@
    "pesquisar no google fonts {q}",
    "procure no google fonts {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -910,6 +1065,7 @@
    "pesquisar no dicio {q}",
    "procure no dicio {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -927,6 +1083,7 @@
    "pesquisar no sinônimos {q}",
    "procure no sinônimos {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -943,6 +1100,9 @@
    "buscar no google tradutor {q}",
    "pesquisar no google tradutor {q}",
    "procure no google tradutor {q}"
+  ],
+  "aliases": [
+   "tradutor"
   ],
   "steps": [
    {
@@ -961,6 +1121,7 @@
    "pesquisar no deepl {q}",
    "procure no deepl {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -978,6 +1139,7 @@
    "pesquisar no linguee {q}",
    "procure no linguee {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -995,6 +1157,7 @@
    "pesquisar no wolfram alpha {q}",
    "procure no wolfram alpha {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1012,6 +1175,7 @@
    "pesquisar no tudogostoso {q}",
    "procure no tudogostoso {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1029,6 +1193,7 @@
    "pesquisar no correios {q}",
    "procure no correios {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1046,6 +1211,7 @@
    "pesquisar no booking {q}",
    "procure no booking {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1063,6 +1229,7 @@
    "pesquisar no airbnb {q}",
    "procure no airbnb {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1080,6 +1247,7 @@
    "pesquisar no google voos {q}",
    "procure no google voos {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1097,6 +1265,7 @@
    "pesquisar no archive.org {q}",
    "procure no archive.org {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1114,6 +1283,7 @@
    "pesquisar no perplexity {q}",
    "procure no perplexity {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1131,6 +1301,7 @@
    "pesquisar no chatgpt {q}",
    "procure no chatgpt {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1148,6 +1319,7 @@
    "pesquisar no blender manual {q}",
    "procure no blender manual {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1165,6 +1337,7 @@
    "pesquisar no python docs {q}",
    "procure no python docs {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",
@@ -1182,6 +1355,7 @@
    "pesquisar no microsoft learn {q}",
    "procure no microsoft learn {q}"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "url",

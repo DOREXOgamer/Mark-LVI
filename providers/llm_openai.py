@@ -30,6 +30,8 @@ WHAT IS DELIBERATELY NOT HERE
 from __future__ import annotations
 
 import json
+import re
+import time
 from importlib.util import find_spec
 from typing import Any, AsyncIterator, Optional
 
@@ -54,6 +56,7 @@ PRESETS: dict[str, str] = {
     # Its bundled llama.cpp server (lu-llama-server.exe). It asks for the API
     # key shown in the app's own settings; /v1/models answers without one.
     "Locally Uncensored":   "http://127.0.0.1:8127/v1",
+    "ANA (servidor próprio)": "http://127.0.0.1:8130/v1",
     "OpenAI":              "https://api.openai.com/v1",
     "Groq":                 "https://api.groq.com/openai/v1",
     "DeepSeek":             "https://api.deepseek.com/v1",
@@ -118,6 +121,9 @@ CATALOG = (
     {"id": "jan",        "label": "Jan",
      "note": "on this computer · free", "local": True,
      "values": {"base_url": PRESETS["Jan"], **_LOCAL_BUDGET}},
+    {"id": "anaserver",  "label": "ANA (servidor próprio)",
+     "note": "on this computer · free · ANA starts llama.cpp herself, no key", "local": True,
+     "values": {"base_url": PRESETS["ANA (servidor próprio)"], **_LOCAL_BUDGET}},
     {"id": "locallyuncensored", "label": "Locally Uncensored",
      "note": "on this computer · free · needs its API key", "local": True,
      "values": {"base_url": PRESETS["Locally Uncensored"], **_LOCAL_BUDGET}},
@@ -363,6 +369,17 @@ class OpenAICompatLLM:
             max_tools = int(_LOCAL_BUDGET["max_tools"])
             max_chars = int(_LOCAL_BUDGET["max_tool_chars"])
 
+        # Thinking off on your own hardware unless asked for. Measured with
+        # Qwen3.5-9B on an RTX 3050: "oi, tudo bem?" took 70 s with thinking
+        # (3,178 hidden characters before the first word) and 0.7 s without,
+        # and its tool calls were equally right. A voice that waits a minute
+        # is a voice nobody uses. `chat_template_kwargs` is read by llama.cpp,
+        # vLLM and LM Studio; a server that rejects the field is asked again
+        # without it, once, and never sent it after that.
+        think = str(cfg.get("thinking", "")).strip().lower()
+        self._no_think = (think in ("0", "false", "off", "no", "nao", "não")
+                          or (not think and _is_own_hardware(self.base)))
+
         self.caps = dict(DEFAULT_CAPS)
         self.caps.update({
             "tools": bool(cfg.get("tools", True)),
@@ -403,7 +420,41 @@ class OpenAICompatLLM:
             body["tool_choice"] = "auto"
         if temperature is not None:
             body["temperature"] = temperature
+        if self._no_think:
+            body["chat_template_kwargs"] = {"enable_thinking": False}
         return body
+
+    def _rejects_extras(self, status: int, detail: str) -> bool:
+        """A 400 about the thinking switch: drop it for good and retry."""
+        if self._no_think and status in (400, 422) and re.search(
+                r"chat_template_kwargs|unrecognized|unknown|extra", detail, re.I):
+            self._no_think = False
+            return True
+        return False
+
+    async def prime(self, messages: list[dict], tools: list[dict] | None = None) -> float:
+        """Read the prompt once, before anyone speaks, and keep it in the
+        server's cache. Returns the seconds it took.
+
+        A local server reads ANA's 5-10 thousand token prompt at a few hundred
+        tokens a second, so the FIRST sentence of a session waited 18-23 s on an
+        RTX 3050, and every later one 0.4-3 s because the prefix was cached.
+        Asking for one token here moves that cost to startup.
+        """
+        body = self._body(messages, tools, False, 0.0)
+        body["max_tokens"] = 1
+        t0 = time.monotonic()
+        async with self._httpx.AsyncClient(timeout=max(self.timeout, 180.0),
+                                           trust_env=self._trust_env) as cl:
+            r = await cl.post(f"{self.base}/chat/completions",
+                              headers=self._headers(), json=body)
+            if r.status_code >= 400 and self._rejects_extras(r.status_code, r.text):
+                body.pop("chat_template_kwargs", None)
+                r = await cl.post(f"{self.base}/chat/completions",
+                                  headers=self._headers(), json=body)
+            if r.status_code >= 400:
+                raise RuntimeError(f"{r.status_code} {_terse(r.text)}")
+        return time.monotonic() - t0
 
     # -- one-shot, synchronous: this is what core/gemini.py's ladder uses ----
     def complete(self, messages: list[dict], tools: list[dict] | None = None,
@@ -417,6 +468,10 @@ class OpenAICompatLLM:
                 r = cl.post(f"{self.base}/chat/completions",
                             headers=self._headers(),
                             json=self._body(messages, tools, False, temperature))
+                if r.status_code >= 400 and self._rejects_extras(r.status_code, r.text):
+                    r = cl.post(f"{self.base}/chat/completions",
+                                headers=self._headers(),
+                                json=self._body(messages, tools, False, temperature))
                 if r.status_code >= 400:
                     raise RuntimeError(f"{r.status_code} {_terse(r.text)}")
                 data = r.json()
@@ -467,6 +522,12 @@ class OpenAICompatLLM:
                                  headers=self._headers(), json=body) as r:
                 if r.status_code >= 400:
                     detail = _terse((await r.aread()).decode("utf-8", "replace"))
+                    if self._rejects_extras(r.status_code, detail):
+                        # Asked again without the thinking switch, once.
+                        async for ev in self.chat(messages, tools, stream=stream,
+                                                  temperature=temperature):
+                            yield ev
+                        return
                     raise RuntimeError(f"{r.status_code} {detail}")
                 async for line in r.aiter_lines():
                     if not line or not line.startswith("data:"):

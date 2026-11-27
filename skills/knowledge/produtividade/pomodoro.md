@@ -3,6 +3,7 @@ title: Técnica Pomodoro
 aliases: [pomodoro, foco, concentracao]
 tags: [produtividade, foco]
 category: produtividade
+generated: _build_knowledge.py
 ---
 # Técnica Pomodoro
 

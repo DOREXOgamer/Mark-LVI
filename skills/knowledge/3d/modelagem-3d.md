@@ -3,6 +3,7 @@ title: Modelagem 3D: fundamentos
 aliases: [modelagem, modelar 3d, 3d modeling]
 tags: [3d]
 category: 3d
+generated: _build_knowledge.py
 ---
 # Modelagem 3D: fundamentos
 

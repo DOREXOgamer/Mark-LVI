@@ -3,6 +3,7 @@ title: FastAPI
 aliases: [fastapi]
 tags: [python, api]
 category: programacao
+generated: _build_knowledge.py
 ---
 # FastAPI
 

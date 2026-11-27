@@ -3,6 +3,7 @@ title: Blender: modificadores
 aliases: [modificadores, modifiers blender]
 tags: [3d, blender]
 category: 3d
+generated: _build_knowledge.py
 ---
 # Blender: modificadores
 

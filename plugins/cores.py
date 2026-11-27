@@ -21,8 +21,20 @@ PLUGIN = {
 }
 
 
+_NOMES = {"preto": "000000", "branco": "ffffff", "vermelho": "ff0000", "verde": "00a000",
+          "azul": "0066ff", "amarelo": "ffd700", "laranja": "ff8c00", "roxo": "800080",
+          "rosa": "ff69b4", "cinza": "808080", "marrom": "8b4513", "bege": "f5f5dc",
+          "ciano": "00ffff", "magenta": "ff00ff", "vinho": "722f37", "dourado": "d4af37",
+          "prata": "c0c0c0", "azul marinho": "000080", "verde limao": "32cd32", "lilas": "c8a2c8",
+          "turquesa": "40e0d0", "salmao": "fa8072", "creme": "fffdd0"}
+
+
 def parse(c: str) -> tuple[int, int, int]:
+    import unicodedata
     c = (c or "").strip().lower()
+    name = unicodedata.normalize("NFKD", c).encode("ascii", "ignore").decode()
+    if name in _NOMES:
+        c = "#" + _NOMES[name]
     m = re.fullmatch(r"#?([0-9a-f]{6}|[0-9a-f]{3})", c)
     if m:
         h = m.group(1)

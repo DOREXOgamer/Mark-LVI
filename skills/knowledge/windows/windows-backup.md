@@ -3,6 +3,7 @@ title: Backup
 aliases: [backup, copia de seguranca]
 tags: [windows, dados]
 category: windows
+generated: _build_knowledge.py
 ---
 # Backup
 

@@ -54,6 +54,7 @@ Locally Uncensored;LM Studio;Ollama;Jan;ChatGPT;Claude;Copilot;Perplexity;Gemini
 
 # ── sites: name | url ────────────────────────────────────────────────────────
 SITES = """
+Unity Manual|https://docs.unity3d.com/Manual/index.html;Unity Scripting API|https://docs.unity3d.com/ScriptReference/index.html;Unity Learn|https://learn.unity.com;Unity Discussions|https://discussions.unity.com;Unity Dashboard|https://cloud.unity.com
 YouTube|https://www.youtube.com;Gmail|https://mail.google.com;Google|https://www.google.com;Google Drive|https://drive.google.com;Google Docs|https://docs.google.com
 Google Planilhas|https://sheets.google.com;Google Slides|https://slides.google.com;Google Agenda|https://calendar.google.com;Google Maps|https://maps.google.com;Google Fotos|https://photos.google.com
 Google Tradutor|https://translate.google.com;Google Keep|https://keep.google.com;Google Meet|https://meet.google.com;Google Notícias|https://news.google.com;Google Earth|https://earth.google.com/web
@@ -75,7 +76,7 @@ Ars Technica|https://arstechnica.com;Hacker News|https://news.ycombinator.com;Te
 Amazon|https://www.amazon.com.br;Mercado Livre|https://www.mercadolivre.com.br;Shopee|https://shopee.com.br;AliExpress|https://pt.aliexpress.com;Magazine Luiza|https://www.magazineluiza.com.br
 Americanas|https://www.americanas.com.br;Casas Bahia|https://www.casasbahia.com.br;Kabum|https://www.kabum.com.br;Pichau|https://www.pichau.com.br;Terabyte|https://www.terabyteshop.com.br
 OLX|https://www.olx.com.br;Enjoei|https://www.enjoei.com.br;Shein|https://br.shein.com;Netshoes|https://www.netshoes.com.br;Zoom Comparador|https://www.zoom.com.br
-Buscapé|https://www.buscape.com.br;Pelando|https://www.pelando.com.br;iFood|https://www.ifood.com.br;Rappi|https://www.rappi.com.br;Uber|https://m.uber.com
+Buscapé|https://www.buscape.com.br;Pelando|https://www.pelando.com.br;iFood|https://www.ifood.com.br;Rappi|https://www.rappi.com.br;Uber|https://www.uber.com/br/pt-br/
 99|https://99app.com;Booking|https://www.booking.com;Airbnb|https://www.airbnb.com.br;Decolar|https://www.decolar.com;Google Voos|https://www.google.com/travel/flights
 Skyscanner|https://www.skyscanner.com.br;LATAM|https://www.latamairlines.com/br/pt;GOL|https://www.voegol.com.br;Azul|https://www.voeazul.com.br;Trivago|https://www.trivago.com.br
 GitHub|https://github.com;GitLab|https://gitlab.com;Stack Overflow|https://stackoverflow.com;MDN|https://developer.mozilla.org;W3Schools|https://www.w3schools.com
@@ -116,6 +117,7 @@ Dev.to|https://dev.to;Product Hunt|https://www.producthunt.com;Indie Hackers|htt
 
 # ── searches: name | url template with {q} | trigger verbs ────────────────────
 SEARCHES = """
+Unity Docs|https://docs.unity3d.com/ScriptReference/30_search.html?q={q};Unity Manual|https://docs.unity3d.com/Manual/30_search.html?q={q};Unity Asset Store|https://assetstore.unity.com/?q={q};Unity Discussions|https://discussions.unity.com/search?q={q};Unity Learn|https://learn.unity.com/search?k=[%22q:{q}%22]
 Google|https://www.google.com/search?q={q};YouTube|https://www.youtube.com/results?search_query={q};Wikipedia|https://pt.wikipedia.org/w/index.php?search={q};Google Imagens|https://www.google.com/search?tbm=isch&q={q};Google Notícias|https://news.google.com/search?q={q}&hl=pt-BR
 Google Maps|https://www.google.com/maps/search/{q};Bing|https://www.bing.com/search?q={q};DuckDuckGo|https://duckduckgo.com/?q={q};Amazon|https://www.amazon.com.br/s?k={q};Mercado Livre|https://lista.mercadolivre.com.br/{q}
 Shopee|https://shopee.com.br/search?keyword={q};AliExpress|https://pt.aliexpress.com/w/wholesale-{q}.html;Kabum|https://www.kabum.com.br/busca/{q};Magazine Luiza|https://www.magazineluiza.com.br/busca/{q};Zoom|https://www.zoom.com.br/search?q={q}
@@ -157,6 +159,9 @@ Para desenvolvedores|ms-settings:developers;Localizar meu dispositivo|ms-setting
 
 # ── keyboard shortcuts: name | keys | extra trigger ──────────────────────────
 SHORTCUTS = """
+Play no Unity|ctrl+p;Pausar no Unity|ctrl+shift+p;Avançar um frame no Unity|ctrl+alt+p;Ferramenta mover no Unity|w;Ferramenta girar no Unity|e;Ferramenta escalar no Unity|r;Ferramenta retângulo no Unity|t;Ferramenta mão no Unity|q;Focar objeto no Unity|f;Duplicar no Unity|ctrl+d
+Alinhar com a vista no Unity|ctrl+shift+f;Build Profiles do Unity|ctrl+shift+b;Salvar cena no Unity|ctrl+s;Console do Unity|ctrl+shift+c;Novo GameObject vazio no Unity|ctrl+shift+n;Renomear no Unity|f2;Ativar ou desativar objeto no Unity|alt+shift+a;Mover para a vista no Unity|ctrl+alt+f;Janela Scene do Unity|ctrl+1;Janela Game do Unity|ctrl+2
+Janela Inspector do Unity|ctrl+3;Janela Hierarchy do Unity|ctrl+4;Janela Project do Unity|ctrl+5;Janela Animation do Unity|ctrl+6;Profiler do Unity|ctrl+7
 Copiar|ctrl+c;Colar|ctrl+v;Recortar|ctrl+x;Desfazer|ctrl+z;Refazer|ctrl+y;Selecionar tudo|ctrl+a;Salvar|ctrl+s;Salvar como|ctrl+shift+s;Imprimir|ctrl+p;Abrir arquivo|ctrl+o
 Novo arquivo|ctrl+n;Localizar|ctrl+f;Substituir|ctrl+h;Negrito|ctrl+b;Itálico|ctrl+i;Sublinhado|ctrl+u;Aumentar fonte|ctrl+shift+.;Diminuir fonte|ctrl+shift+,;Centralizar texto|ctrl+e;Alinhar à esquerda|ctrl+l
 Alinhar à direita|ctrl+r;Justificar|ctrl+j;Nova aba|ctrl+t;Fechar aba|ctrl+w;Reabrir aba fechada|ctrl+shift+t;Próxima aba|ctrl+tab;Aba anterior|ctrl+shift+tab;Nova janela|ctrl+n;Janela anônima|ctrl+shift+n;Atualizar página|f5
@@ -205,11 +210,58 @@ def rows(table: str) -> list[list[str]]:
     return out
 
 
+# ── aliases: what people actually call things (skill name → extra names) ─────
+# For apps, sites, settings and folders an alias is another NAME ("zap" for
+# WhatsApp); for shortcuts and media keys it is a whole PHRASE ("tirar print").
+# Single letters and everyday words are left out on purpose: an alias is
+# matched as whole words, and "x" or "google" would catch too much.
+ALIASES = {
+    "Google Chrome": ["chrome"], "Microsoft Edge": ["edge"], "Brave": ["brave browser"],
+    "Visual Studio Code": ["vscode", "vs code", "code"], "Prompt de Comando": ["cmd", "prompt"],
+    "Explorador de Arquivos": ["explorador", "explorer", "meus arquivos"],
+    "Gerenciador de Tarefas": ["task manager"], "Microsoft Teams": ["teams"],
+    "Bloco de Notas": ["notepad", "bloco"], "Calculadora": ["calc"],
+    "Ferramenta de Captura": ["snipping tool"], "Epic Games Launcher": ["epic", "epic games"],
+    "Battle.net": ["battlenet", "battle net"], "Windows Terminal": ["terminal"], "OBS Studio": ["obs"],
+    "Adobe Acrobat": ["acrobat"], "Minecraft Launcher": ["minecraft"], "Unity Hub": ["unity"],
+    "WhatsApp": ["zap", "whats", "zapzap"], "Microsoft Store": ["loja", "loja do windows"],
+    "Locally Uncensored": ["lu"], "DaVinci Resolve": ["davinci"], "Premiere Pro": ["premiere"],
+    "After Effects": ["after"], "Riot Client": ["riot", "lol", "league of legends", "valorant"],
+    "Xbox": ["app do xbox"], "Docker Desktop": ["docker"], "GitHub Desktop": ["github desktop"],
+    "Facebook": ["face", "fb"], "Instagram": ["insta"], "X Twitter": ["twitter"],
+    "YouTube": ["yt"], "WhatsApp Web": ["zap web", "whats web"], "Gmail": ["email", "meu email"],
+    "Google Drive": ["drive"], "Google Maps": ["maps"], "Google Tradutor": ["tradutor"],
+    "Google Agenda": ["agenda"], "Mercado Livre": ["mercadolivre"], "Magazine Luiza": ["magalu"],
+    "Prime Video": ["amazon prime", "prime"], "Disney Plus": ["disney", "disney+"],
+    "ChatGPT Web": ["chat gpt"], "Correios Rastreio": ["rastreio", "correios"],
+    "Wi-Fi": ["wifi", "rede sem fio"], "Plano de fundo": ["papel de parede", "wallpaper"],
+    "Som": ["audio"], "Windows Update": ["atualizacoes do windows", "atualizar o windows"],
+    "Tela": ["monitor", "resolucao da tela"], "Energia e bateria": ["energia"],
+    "Captura de tela recortada": ["tirar print", "print", "printar", "captura de tela", "tirar uma foto da tela"],
+    "Print da tela inteira": ["print da tela toda"], "Nova aba": ["aba nova", "abrir aba"],
+    "Fechar aba": ["fechar essa aba"], "Reabrir aba fechada": ["voltar aba fechada"],
+    "Bloquear computador": ["bloquear pc", "bloquear tela", "bloquear o computador"],
+    "Mostrar área de trabalho": ["mostrar desktop", "ir para area de trabalho"],
+    "Minimizar tudo": ["minimizar janelas", "minimizar todas as janelas"],
+    "Tocar ou pausar": ["pausar", "pausar musica", "tocar musica", "continuar musica",
+                        "despausar", "pausar video", "dar play", "dar pause"],
+    "Próxima música": ["pular musica", "pular", "proxima", "avancar musica", "pular faixa"],
+    "Música anterior": ["voltar musica", "musica anterior", "faixa anterior"],
+    "Silenciar": ["mutar", "mutar o som", "tirar o som", "mudo"],
+    "Aumentar volume": ["mais alto", "aumentar o som", "aumentar o volume"],
+    "Diminuir volume": ["mais baixo", "abaixar o volume", "abaixar o som", "baixar o volume"],
+    "Downloads": ["meus downloads"], "Documentos": ["meus documentos"], "Lixeira": ["lixo"],
+    "Copiar": ["copia isso"], "Colar": ["cola aqui"], "Desfazer": ["desfaz"],
+    "Atualizar página": ["recarregar pagina", "recarrega a pagina", "atualizar a pagina"],
+}
+
+
 def make(cat: str, name: str, verbs, steps, description: str) -> dict:
     n = name.lower()
     return {"id": f"{cat}.{slug(name)}", "name": name, "category": cat,
             "description": description,
             "triggers": sorted({v.format(n=n) for v in verbs}),
+            "aliases": ALIASES.get(name, []),
             "steps": steps}
 
 

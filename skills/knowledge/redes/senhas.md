@@ -3,6 +3,7 @@ title: Senhas seguras
 aliases: [senha, senhas, gerenciador de senhas]
 tags: [seguranca]
 category: redes
+generated: _build_knowledge.py
 ---
 # Senhas seguras
 

@@ -3,6 +3,7 @@ title: Flask
 aliases: [flask]
 tags: [python, web]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Flask
 

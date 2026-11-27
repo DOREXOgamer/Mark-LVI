@@ -3,6 +3,7 @@ title: Go
 aliases: [go, golang]
 tags: [linguagem, backend]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Go
 

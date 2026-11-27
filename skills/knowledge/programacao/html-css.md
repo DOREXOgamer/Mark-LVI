@@ -3,6 +3,7 @@ title: HTML e CSS
 aliases: [html, css, html5, css3]
 tags: [web, frontend]
 category: programacao
+generated: _build_knowledge.py
 ---
 # HTML e CSS
 

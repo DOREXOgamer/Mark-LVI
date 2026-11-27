@@ -10,6 +10,8 @@
 
 # Your Gemini API key, plus per-plugin credentials
 config/api_keys.json
+# Engine profiles (ANA Local.bat): may hold a local server's API key
+config/profile_*.json
 # The dashboard's TLS private key and certificate
 config/certs/
 # A LINKED WhatsApp session — committing it hands somebody your WhatsApp
@@ -86,3 +88,8 @@ desktop.ini
 logs/
 downloads/
 screenshots/
+
+# ── Build output (pyinstaller MarkLVI.spec) — 127 MB, over GitHub's 100 MB limit ──
+MarkLVI.exe
+build/
+dist/

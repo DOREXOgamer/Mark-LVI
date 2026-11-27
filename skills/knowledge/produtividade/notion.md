@@ -3,6 +3,7 @@ title: Notion
 aliases: [notion]
 tags: [produtividade, notas]
 category: produtividade
+generated: _build_knowledge.py
 ---
 # Notion
 

@@ -135,6 +135,8 @@ class PipelineEngine:
         # main.py already built for the Live session — same prompt, same tools,
         # same identity, same memory. Nothing is composed twice.
         self._system = ""
+        self._bridge = None
+        self._bridge_originals: dict[str, Any] = {}   # real call id → the usar_ferramenta call
         self._tools: Optional[list] = None
         self._declarations: list = []
         if config is not None:
@@ -189,6 +191,20 @@ class PipelineEngine:
             max_chars=self.caps.get("max_tool_chars"),
         )
         fmt = self.caps.get("tool_format")
+        # The tool bridge (providers/tool_router.py): with a budget, a FIXED list —
+        # core tools plus `usar_ferramenta`, which reaches every other tool. Fixed
+        # on purpose: the list is part of the prompt prefix, and changing it per
+        # request cost the server's prompt cache (measured: 48 s vs 9 s a turn).
+        # Not for the "prompt" format, whose tools are baked into the system text.
+        self._bridge = None
+        self._all_declarations = list(decls)
+        budgeted = self.caps.get("max_tools") or self.caps.get("max_tool_chars")
+        if (budgeted and self.caps.get("tools") and fmt != "prompt"
+                and len(self._declarations) < len(decls) and self.caps.get("route_tools", True)):
+            from .tool_router import ToolBridge
+            self._bridge = ToolBridge(decls, self.caps.get("max_tools"),
+                                      self.caps.get("max_tool_chars"))
+            self._declarations = self._bridge.declarations
         if not self.caps.get("tools") or not self._declarations:
             self._tools = None
         elif fmt == "prompt":
@@ -203,7 +219,11 @@ class PipelineEngine:
             self._tools = schema.convert(self._declarations, fmt)
 
         kept, total = len(self._declarations), len(decls)
-        if kept < total:
+        if self._bridge is not None:
+            self._log(f"SYS: all {total} tools reachable — {kept - 1} of their own, the rest "
+                      f"through usar_ferramenta ({schema.payload_size(self._declarations):,} "
+                      f"chars, the same every turn so the prompt cache holds).")
+        elif kept < total:
             self._log(f"SYS: {kept} of {total} tools declared "
                       f"({schema.payload_size(self._declarations):,} chars) — "
                       f"this model's budget.")
@@ -212,13 +232,18 @@ class PipelineEngine:
         """What the model was actually offered. main.py uses this to decide what
         the assistant should be told it cannot do."""
         out = []
-        for d in self._declarations:
+        # With the bridge, every declaration is reachable through usar_ferramenta.
+        for d in (self._all_declarations if getattr(self, "_bridge", None) else self._declarations):
             n = d.get("name") if isinstance(d, dict) else getattr(d, "name", "")
             if n:
                 out.append(n)
         return out
 
     # ── history ──────────────────────────────────────────────────────────────
+    def _turn_tools(self):
+        """The tools for this generation — always the same list (see _bridge)."""
+        return self._tools
+
     def _messages(self) -> list[dict]:
         msgs = [{"role": "system", "content": self._system}] if self._system else []
         return msgs + self._trimmed()
@@ -399,8 +424,28 @@ class PipelineEngine:
             warm = getattr(part, "warmup", None)
             if warm is not None:
                 jobs.append(warm(self._log))
+        if getattr(self._llm, "prime", None) is not None and self._system:
+            jobs.append(self._prime_llm())
         if jobs:
             await asyncio.gather(*jobs, return_exceptions=True)
+
+    async def _prime_llm(self) -> None:
+        """Have a local server read the system prompt and the fixed tools now.
+
+        Measured on an RTX 3050: the first sentence of a session waited 18-23 s
+        while the server read ~6,000 tokens of instructions; with them cached
+        the next ones answered in 0.4-3 s. Paid here, before the user speaks.
+        """
+        try:
+            seconds = await self._llm.prime(
+                [{"role": "system", "content": self._system},
+                 {"role": "user", "content": "."}],
+                self._turn_tools())
+            if seconds > 2:
+                self._log(f"SYS: modelo local aquecido em {seconds:.0f}s — "
+                          f"as próximas respostas saem do cache.")
+        except Exception as e:
+            print(f"[Pipeline] prompt warm-up skipped: {e}")
 
     # ── interruption ─────────────────────────────────────────────────────────
     def interrupt(self) -> None:
@@ -447,7 +492,7 @@ class PipelineEngine:
         thinking = _ReasoningFilter()
         pending = ""            # visible text not yet a whole sentence
         try:
-            async for ev in self._llm.chat(self._messages(), self._tools):
+            async for ev in self._llm.chat(self._messages(), self._turn_tools()):
                 if ev.get("text"):
                     visible = thinking.feed(ev["text"])
                     if visible and first_word is None:
@@ -487,6 +532,32 @@ class PipelineEngine:
                 parsed = _parse_prompt_call(text, set(self.tool_names()))
                 if parsed:
                     calls, text = [parsed], ""
+
+            # usar_ferramenta → the real tool (providers/tool_router.py). A call it
+            # cannot translate is answered here, and the model asked again.
+            if calls and getattr(self, "_bridge", None) is not None:
+                calls, answered, originals = self._bridge.resolve(calls)
+                self._bridge_originals.update(originals)
+                for c, reply in answered:
+                    self._log(f"SYS: usar_ferramenta({c.args.get('nome', '?')}) → "
+                              f"{reply.splitlines()[0][:90]}")
+                    self._history.append({
+                        "role": "assistant", "content": None,
+                        "tool_calls": [{"id": c.id, "type": "function",
+                                        "function": {"name": c.name,
+                                                     "arguments": json.dumps(c.args)}}]})
+                    self._history.append({"role": "tool", "tool_call_id": c.id,
+                                          "name": c.name, "content": reply})
+                if answered and not calls:
+                    self._rounds += 1
+                    if self._rounds > _MAX_TOOL_ROUNDS:
+                        self._history.append({"role": "user", "content": (
+                            "Do not call any more tools. Answer now, briefly.")})
+                    self._start_generation()
+                    return
+                for c in calls:
+                    if c.id in originals:
+                        self._log(f"SYS: usar_ferramenta → {c.name}")
 
             if calls:
                 self._rounds += 1
@@ -539,12 +610,15 @@ class PipelineEngine:
                 for c in calls:
                     self._done_calls.setdefault(_signature(c), "")
 
+                # The history keeps the call AS THE MODEL MADE IT (a bridge
+                # call stays a bridge call): the model only knows those names.
+                shown = [self._bridge_originals.get(c.id, c) for c in calls]
                 entry: dict[str, Any] = {"role": "assistant", "content": text or None,
                                          "tool_calls": [
                                              {"id": c.id, "type": "function",
                                               "function": {"name": c.name,
                                                            "arguments": json.dumps(c.args)}}
-                                             for c in calls]}
+                                             for c in shown]}
                 self._history.append(entry)
                 self._awaiting = {c.id: c.name for c in calls}
                 self._pending_sigs = {c.id: _signature(c) for c in calls}

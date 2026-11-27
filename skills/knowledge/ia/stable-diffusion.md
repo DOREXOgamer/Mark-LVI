@@ -3,6 +3,7 @@ title: Geração de imagens
 aliases: [stable diffusion, gerar imagem, comfyui]
 tags: [ia, imagem]
 category: ia
+generated: _build_knowledge.py
 ---
 # Geração de imagens
 

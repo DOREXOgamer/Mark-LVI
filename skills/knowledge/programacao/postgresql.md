@@ -3,6 +3,7 @@ title: PostgreSQL
 aliases: [postgres, postgresql, psql]
 tags: [banco, sql]
 category: programacao
+generated: _build_knowledge.py
 ---
 # PostgreSQL
 

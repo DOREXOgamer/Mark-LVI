@@ -3,6 +3,7 @@ title: JavaScript
 aliases: [js, javascript, ecmascript]
 tags: [web, linguagem]
 category: programacao
+generated: _build_knowledge.py
 ---
 # JavaScript
 

@@ -3,6 +3,7 @@ title: APIs REST
 aliases: [rest, api, http api]
 tags: [web, backend]
 category: programacao
+generated: _build_knowledge.py
 ---
 # APIs REST
 

@@ -3,6 +3,7 @@ title: RAG: IA com seus documentos
 aliases: [rag, retrieval, busca em documentos]
 tags: [ia, dados]
 category: ia
+generated: _build_knowledge.py
 ---
 # RAG: IA com seus documentos
 

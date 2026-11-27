@@ -3,6 +3,7 @@ title: Linux (terminal)
 aliases: [linux, bash, terminal linux]
 tags: [sistema, terminal]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Linux (terminal)
 

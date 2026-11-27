@@ -9,6 +9,9 @@
    "abrir pasta downloads",
    "mostrar downloads"
   ],
+  "aliases": [
+   "meus downloads"
+  ],
   "steps": [
    {
     "kind": "uri",
@@ -25,6 +28,9 @@
    "abra a pasta documentos",
    "abrir pasta documentos",
    "mostrar documentos"
+  ],
+  "aliases": [
+   "meus documentos"
   ],
   "steps": [
    {
@@ -43,6 +49,7 @@
    "abrir pasta imagens",
    "mostrar imagens"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -60,6 +67,7 @@
    "abrir pasta músicas",
    "mostrar músicas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -77,6 +85,7 @@
    "abrir pasta vídeos",
    "mostrar vídeos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -94,6 +103,7 @@
    "abrir pasta área de trabalho",
    "mostrar área de trabalho"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -111,6 +121,7 @@
    "abrir pasta pasta do usuário",
    "mostrar pasta do usuário"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -127,6 +138,9 @@
    "abra a pasta lixeira",
    "abrir pasta lixeira",
    "mostrar lixeira"
+  ],
+  "aliases": [
+   "lixo"
   ],
   "steps": [
    {
@@ -145,6 +159,7 @@
    "abrir pasta este computador",
    "mostrar este computador"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -162,6 +177,7 @@
    "abrir pasta rede",
    "mostrar rede"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -179,6 +195,7 @@
    "abrir pasta capturas de tela",
    "mostrar capturas de tela"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -196,6 +213,7 @@
    "abrir pasta rolo da câmera",
    "mostrar rolo da câmera"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -213,6 +231,7 @@
    "abrir pasta favoritos",
    "mostrar favoritos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -230,6 +249,7 @@
    "abrir pasta fontes instaladas",
    "mostrar fontes instaladas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -247,6 +267,7 @@
    "abrir pasta inicialização",
    "mostrar inicialização"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -264,6 +285,7 @@
    "abrir pasta menu iniciar",
    "mostrar menu iniciar"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -281,6 +303,7 @@
    "abrir pasta programas",
    "mostrar programas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -298,6 +321,7 @@
    "abrir pasta appdata",
    "mostrar appdata"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -315,6 +339,7 @@
    "abrir pasta appdata local",
    "mostrar appdata local"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -332,6 +357,7 @@
    "abrir pasta arquivos temporários",
    "mostrar arquivos temporários"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -349,6 +375,7 @@
    "abrir pasta arquivos de programas",
    "mostrar arquivos de programas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -366,6 +393,7 @@
    "abrir pasta windows",
    "mostrar windows"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -383,6 +411,7 @@
    "abrir pasta system32",
    "mostrar system32"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -400,6 +429,7 @@
    "abrir pasta recentes",
    "mostrar recentes"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -417,6 +447,7 @@
    "abrir pasta enviar para",
    "mostrar enviar para"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -434,6 +465,7 @@
    "abrir pasta modelos",
    "mostrar modelos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -451,6 +483,7 @@
    "abrir pasta jogos salvos",
    "mostrar jogos salvos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -468,6 +501,7 @@
    "abrir pasta contatos",
    "mostrar contatos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -485,6 +519,7 @@
    "abrir pasta links",
    "mostrar links"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -502,6 +537,7 @@
    "abrir pasta onedrive",
    "mostrar onedrive"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -519,6 +555,7 @@
    "abrir pasta painel de controle clássico",
    "mostrar painel de controle clássico"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -536,6 +573,7 @@
    "abrir pasta programas e recursos",
    "mostrar programas e recursos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -553,6 +591,7 @@
    "abrir pasta conexões de rede",
    "mostrar conexões de rede"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -570,6 +609,7 @@
    "abrir pasta impressoras clássico",
    "mostrar impressoras clássico"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -587,6 +627,7 @@
    "abrir pasta ferramentas administrativas",
    "mostrar ferramentas administrativas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -604,6 +645,7 @@
    "abrir pasta bibliotecas",
    "mostrar bibliotecas"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -621,6 +663,7 @@
    "abrir pasta pasta pública",
    "mostrar pasta pública"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -638,6 +681,7 @@
    "abrir pasta downloads públicos",
    "mostrar downloads públicos"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -655,6 +699,7 @@
    "abrir pasta música pública",
    "mostrar música pública"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",
@@ -672,6 +717,7 @@
    "abrir pasta gravações de voz",
    "mostrar gravações de voz"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "uri",

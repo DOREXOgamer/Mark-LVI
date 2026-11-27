@@ -3,6 +3,7 @@ title: NumPy
 aliases: [numpy, np]
 tags: [python, matematica]
 category: programacao
+generated: _build_knowledge.py
 ---
 # NumPy
 

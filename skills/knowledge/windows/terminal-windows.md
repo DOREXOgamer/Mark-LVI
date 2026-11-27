@@ -3,6 +3,7 @@ title: Prompt e terminal do Windows
 aliases: [cmd, prompt de comando, terminal windows]
 tags: [windows, terminal]
 category: windows
+generated: _build_knowledge.py
 ---
 # Prompt e terminal do Windows
 

@@ -3,6 +3,7 @@ title: Escrever e-mails profissionais
 aliases: [email, e-mail profissional]
 tags: [comunicacao]
 category: produtividade
+generated: _build_knowledge.py
 ---
 # Escrever e-mails profissionais
 

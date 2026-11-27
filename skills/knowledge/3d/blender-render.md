@@ -3,6 +3,7 @@ title: Blender: renderização
 aliases: [render blender, cycles, eevee]
 tags: [3d, blender]
 category: 3d
+generated: _build_knowledge.py
 ---
 # Blender: renderização
 

@@ -3,6 +3,7 @@ title: Kubernetes
 aliases: [k8s, kubernetes, kubectl]
 tags: [devops, nuvem]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Kubernetes
 

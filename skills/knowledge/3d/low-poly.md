@@ -3,6 +3,7 @@ title: Estilo low-poly
 aliases: [low poly, lowpoly]
 tags: [3d, estilo]
 category: 3d
+generated: _build_knowledge.py
 ---
 # Estilo low-poly
 

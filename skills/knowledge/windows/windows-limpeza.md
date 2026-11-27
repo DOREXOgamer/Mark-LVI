@@ -3,6 +3,7 @@ title: Windows: liberar espaço
 aliases: [liberar espaco, disco cheio]
 tags: [windows, manutencao]
 category: windows
+generated: _build_knowledge.py
 ---
 # Windows: liberar espaço
 

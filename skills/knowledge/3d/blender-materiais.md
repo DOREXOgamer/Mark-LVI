@@ -3,6 +3,7 @@ title: Blender: materiais e texturas
 aliases: [materiais blender, shader, texturas]
 tags: [3d, blender]
 category: 3d
+generated: _build_knowledge.py
 ---
 # Blender: materiais e texturas
 

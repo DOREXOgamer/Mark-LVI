@@ -3,6 +3,7 @@ title: Escultura digital
 aliases: [sculpt, escultura, zbrush]
 tags: [3d, organico]
 category: 3d
+generated: _build_knowledge.py
 ---
 # Escultura digital
 

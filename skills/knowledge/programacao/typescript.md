@@ -3,6 +3,7 @@ title: TypeScript
 aliases: [ts, typescript]
 tags: [javascript, tipos]
 category: programacao
+generated: _build_knowledge.py
 ---
 # TypeScript
 

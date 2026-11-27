@@ -3,6 +3,7 @@ title: GitHub
 aliases: [github, gh]
 tags: [git, colaboracao]
 category: programacao
+generated: _build_knowledge.py
 ---
 # GitHub
 

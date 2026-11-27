@@ -3,6 +3,7 @@ title: Rust
 aliases: [rust, cargo]
 tags: [linguagem, sistemas]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Rust
 

@@ -3,6 +3,7 @@ title: Vue.js
 aliases: [vue, vuejs, vue3]
 tags: [frontend, javascript]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Vue.js
 

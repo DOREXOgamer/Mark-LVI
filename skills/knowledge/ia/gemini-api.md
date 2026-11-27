@@ -3,6 +3,7 @@ title: API do Gemini
 aliases: [gemini, gemini api, google ai]
 tags: [ia, api]
 category: ia
+generated: _build_knowledge.py
 ---
 # API do Gemini
 

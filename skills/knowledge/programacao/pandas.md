@@ -3,6 +3,7 @@ title: pandas
 aliases: [pandas, pd]
 tags: [python, dados]
 category: programacao
+generated: _build_knowledge.py
 ---
 # pandas
 

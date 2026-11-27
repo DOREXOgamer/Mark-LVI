@@ -3,6 +3,7 @@ title: Planejar uma viagem
 aliases: [viagem, viajar, ferias]
 tags: [cotidiano]
 category: cotidiano
+generated: _build_knowledge.py
 ---
 # Planejar uma viagem
 

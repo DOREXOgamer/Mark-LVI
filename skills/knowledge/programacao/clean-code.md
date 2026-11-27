@@ -3,6 +3,7 @@ title: Código limpo
 aliases: [clean code, codigo limpo, boas praticas]
 tags: [qualidade, codigo]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Código limpo
 

@@ -397,10 +397,75 @@ PROVIDER_MODE_GEMINI = "gemini"      # the conversation runs on the Live API
 PROVIDER_MODE_PIPELINE = "pipeline"  # STT -> LLM -> TTS, assembled from providers
 
 
+# ── Profiles: a second engine setup next to the Gemini one ─────────────────────
+# ANA_PROFILE=local (set by "ANA Local.bat") makes the providers block — and
+# ONLY that block — live in config/profile_local.json. The Gemini setup in
+# api_keys.json is never read or written for engines while a profile is on, so
+# switching between "ANA" and "ANA Local" is just which launcher was clicked.
+# Names, voices, devices and plugins stay shared in api_keys.json.
+import os as _os
+import re as _re
+
+# The LOCAL profile is the default: a plain start (desktop shortcut, python
+# main.py) runs on this computer. ANA_PROFILE=gemini — "ANA Gemini.bat" —
+# picks the Gemini setup in api_keys.json instead. If the local engine is not
+# ready (no key for the local server, Whisper not installed), main.py falls
+# back to Gemini for that session and says what is missing.
+DEFAULT_PROFILE = "local"
+_GEMINI_NAMES = {"gemini", "padrao", "default", "none", "nuvem", "cloud"}
+_raw_profile = (_os.environ.get("ANA_PROFILE") or DEFAULT_PROFILE).strip().lower()
+PROFILE = "" if _raw_profile in _GEMINI_NAMES else _re.sub(r"[^a-z0-9_-]", "", _raw_profile)
+PROFILE_FILE = (CONFIG_DIR / f"profile_{PROFILE}.json") if PROFILE else None
+
+# Everything on this computer: Whisper hears, the Locally Uncensored model
+# thinks, Windows' own voices speak, and one-shot calls (document reading,
+# summaries…) go to the same local model before Gemini. The budget holds the
+# core tools; providers/tool_router.py's usar_ferramenta reaches all the others.
+LOCAL_PROFILE_DEFAULTS = {
+    "mode": "pipeline",
+    "pipeline": {"stt": "whisper", "llm": "openai_compat", "tts": "system_tts"},
+    "creds": {
+        # ANA's own llama.cpp (providers/local_server.py), started on demand.
+        "openai_compat": {"base_url": "http://127.0.0.1:8130/v1", "model": "",
+                          "max_tools": "14", "max_tool_chars": "12000"},
+        "whisper": {"backend": "local", "model": "base", "device": "cpu", "language": "pt",
+                    "vocabulary": "Ana, Spotify, WhatsApp, YouTube, Discord, Visual Studio Code, "
+                                  "VS Code, Chrome, Steam, Blender, Unity, Netflix, Instagram, "
+                                  "Gmail, Google, Mercado Livre, Telegram, OBS, Bluetooth, Wi-Fi, "
+                                  "Twitch, GitHub, Excel, Word, PowerPoint"},
+        "system_tts": {},
+    },
+    "sidecar": "openai_compat",
+    "sidecar_first": True,
+}
+
+
+def _read_providers_block() -> dict:
+    if PROFILE_FILE is not None:
+        if not PROFILE_FILE.exists() and PROFILE == "local":
+            _write_providers_block(json.loads(json.dumps(LOCAL_PROFILE_DEFAULTS)))
+        try:
+            val = json.loads(PROFILE_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            val = {}
+    else:
+        val = load_api_keys().get("providers")
+    return dict(val) if isinstance(val, dict) else {}
+
+
+def _write_providers_block(block: dict) -> None:
+    if PROFILE_FILE is not None:
+        ensure_config_dir()
+        tmp = PROFILE_FILE.with_name(PROFILE_FILE.name + ".tmp")
+        tmp.write_text(json.dumps(block, indent=4), encoding="utf-8")
+        tmp.replace(PROFILE_FILE)
+    else:
+        _patch_config(providers=block)
+
+
 def get_providers() -> dict:
     """The whole providers block, or an empty dict."""
-    val = load_api_keys().get("providers")
-    return dict(val) if isinstance(val, dict) else {}
+    return _read_providers_block()
 
 
 def get_provider_mode() -> str:
@@ -441,7 +506,7 @@ def get_sidecar_provider() -> str:
 def _patch_providers(**fields) -> None:
     p = get_providers()
     p.update(fields)
-    _patch_config(providers=p)
+    _write_providers_block(p)
 
 
 def save_provider_mode(mode: str) -> None:
@@ -463,7 +528,7 @@ def save_provider_config(provider_id: str, values: dict) -> None:
     cur.update(values or {})
     creds[provider_id] = cur
     p["creds"] = creds
-    _patch_config(providers=p)
+    _write_providers_block(p)
 
 
 def save_pipeline(stt: str = None, llm: str = None, tts: str = None) -> None:
@@ -475,7 +540,7 @@ def save_pipeline(stt: str = None, llm: str = None, tts: str = None) -> None:
         if value is not None:
             pipe[slot] = str(value).strip()
     p["pipeline"] = pipe
-    _patch_config(providers=p)
+    _write_providers_block(p)
 
 
 def save_sidecar_provider(provider_id: str) -> None:
@@ -516,14 +581,16 @@ def save_providers(mode: str = None, pipeline: dict = None, creds: dict = None,
     """
     ensure_config_dir()
     data: dict = {}
-    if CONFIG_FILE.exists():
-        try:
-            data = json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
-        except Exception:
-            data = {}
-
-    block = data.get("providers")
-    block = dict(block) if isinstance(block, dict) else {}
+    if PROFILE_FILE is not None:
+        block = _read_providers_block()           # a profile keeps its own block
+    else:
+        if CONFIG_FILE.exists():
+            try:
+                data = json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
+            except Exception:
+                data = {}
+        block = data.get("providers")
+        block = dict(block) if isinstance(block, dict) else {}
 
     if mode is not None:
         m = str(mode).strip().lower()
@@ -548,5 +615,8 @@ def save_providers(mode: str = None, pipeline: dict = None, creds: dict = None,
     if sidecar_first is not None:
         block["sidecar_first"] = bool(sidecar_first)
 
+    if PROFILE_FILE is not None:
+        _write_providers_block(block)
+        return
     data["providers"] = block
     CONFIG_FILE.write_text(json.dumps(data, indent=4), encoding="utf-8")

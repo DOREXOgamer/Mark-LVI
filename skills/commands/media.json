@@ -8,6 +8,16 @@
    "ana tocar ou pausar",
    "tocar ou pausar"
   ],
+  "aliases": [
+   "pausar",
+   "pausar musica",
+   "tocar musica",
+   "continuar musica",
+   "despausar",
+   "pausar video",
+   "dar play",
+   "dar pause"
+  ],
   "steps": [
    {
     "kind": "press",
@@ -23,6 +33,13 @@
   "triggers": [
    "ana próxima música",
    "próxima música"
+  ],
+  "aliases": [
+   "pular musica",
+   "pular",
+   "proxima",
+   "avancar musica",
+   "pular faixa"
   ],
   "steps": [
    {
@@ -40,6 +57,11 @@
    "ana música anterior",
    "música anterior"
   ],
+  "aliases": [
+   "voltar musica",
+   "musica anterior",
+   "faixa anterior"
+  ],
   "steps": [
    {
     "kind": "press",
@@ -56,6 +78,7 @@
    "ana parar música",
    "parar música"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "press",
@@ -71,6 +94,11 @@
   "triggers": [
    "ana aumentar volume",
    "aumentar volume"
+  ],
+  "aliases": [
+   "mais alto",
+   "aumentar o som",
+   "aumentar o volume"
   ],
   "steps": [
    {
@@ -88,6 +116,12 @@
    "ana diminuir volume",
    "diminuir volume"
   ],
+  "aliases": [
+   "mais baixo",
+   "abaixar o volume",
+   "abaixar o som",
+   "baixar o volume"
+  ],
   "steps": [
    {
     "kind": "press",
@@ -103,6 +137,12 @@
   "triggers": [
    "ana silenciar",
    "silenciar"
+  ],
+  "aliases": [
+   "mutar",
+   "mutar o som",
+   "tirar o som",
+   "mudo"
   ],
   "steps": [
    {
@@ -120,6 +160,7 @@
    "ana volume no máximo",
    "volume no máximo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "volume",
@@ -136,6 +177,7 @@
    "ana volume alto",
    "volume alto"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "volume",
@@ -152,6 +194,7 @@
    "ana volume médio",
    "volume médio"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "volume",
@@ -168,6 +211,7 @@
    "ana volume baixo",
    "volume baixo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "volume",
@@ -184,6 +228,7 @@
    "ana volume mínimo",
    "volume mínimo"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "volume",
@@ -200,6 +245,7 @@
    "ana volume zero",
    "volume zero"
   ],
+  "aliases": [],
   "steps": [
    {
     "kind": "volume",

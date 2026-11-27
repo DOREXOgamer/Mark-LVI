@@ -3,6 +3,7 @@ title: Godot
 aliases: [godot]
 tags: [jogos, motor]
 category: 3d
+generated: _build_knowledge.py
 ---
 # Godot
 

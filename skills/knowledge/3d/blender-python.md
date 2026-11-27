@@ -3,6 +3,7 @@ title: Blender: scripts Python
 aliases: [bpy, blender python, script blender]
 tags: [3d, python]
 category: 3d
+generated: _build_knowledge.py
 ---
 # Blender: scripts Python
 

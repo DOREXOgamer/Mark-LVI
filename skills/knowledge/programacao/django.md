@@ -3,6 +3,7 @@ title: Django
 aliases: [django]
 tags: [python, backend, web]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Django
 

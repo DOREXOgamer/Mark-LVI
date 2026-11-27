@@ -3,6 +3,7 @@ title: Git
 aliases: [git, versionamento]
 tags: [ferramentas, codigo]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Git
 

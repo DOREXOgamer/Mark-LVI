@@ -3,6 +3,7 @@ title: Finanças pessoais
 aliases: [financas, orcamento, dinheiro]
 tags: [dinheiro, cotidiano]
 category: produtividade
+generated: _build_knowledge.py
 ---
 # Finanças pessoais
 

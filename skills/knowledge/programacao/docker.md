@@ -3,6 +3,7 @@ title: Docker
 aliases: [docker, container, conteiner]
 tags: [devops]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Docker
 

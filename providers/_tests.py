@@ -981,9 +981,13 @@ def test_panel_settings_survive():
                                        save_provider_mode,
                                        save_sidecar_provider)
 
-    restore = json.loads(
-        (Path(__file__).resolve().parent.parent /
-         "config" / "api_keys.json").read_text(encoding="utf-8")).get("providers")
+    # The providers block lives in api_keys.json, or in config/profile_<name>.json
+    # when a profile is active (the local profile is the default). Save and
+    # restore whichever is live — restoring only api_keys.json once left the
+    # user's real local profile rewritten with this test's ElevenLabs settings.
+    from memory import config_manager as _CM
+    active_file = _CM.PROFILE_FILE or _CM.CONFIG_FILE
+    restore = _CM.get_providers()
 
     try:
         save_provider_mode("gemini")
@@ -1031,7 +1035,7 @@ def test_panel_settings_survive():
         real = pathlib.Path.write_text
 
         def counted(self, *a, **k):
-            if self.name == "api_keys.json":
+            if self.name in (active_file.name, active_file.name + ".tmp"):
                 writes[0] += 1
             return real(self, *a, **k)
 
@@ -1063,8 +1067,7 @@ def test_panel_settings_survive():
         check(f"all {len(combos)} boxes ignore the wheel unless focused",
               combos and all(isinstance(c, UI._ScrollSafeCombo) for c in combos))
     finally:
-        from memory.config_manager import _patch_config
-        _patch_config(providers=restore or {})
+        _CM._write_providers_block(restore or {})
 
 
 # ─────────────────────────────────────────────────────────────────────────────

@@ -3,6 +3,7 @@ title: winget
 aliases: [winget, instalar programa terminal]
 tags: [windows, terminal]
 category: windows
+generated: _build_knowledge.py
 ---
 # winget
 

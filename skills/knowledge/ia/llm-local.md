@@ -3,6 +3,7 @@ title: Modelos de IA locais
 aliases: [llm local, ollama, lm studio, modelo local]
 tags: [ia, local]
 category: ia
+generated: _build_knowledge.py
 ---
 # Modelos de IA locais
 

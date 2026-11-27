@@ -3,6 +3,7 @@ title: Redes: o básico
 aliases: [rede, ip, dns, roteador]
 tags: [redes]
 category: redes
+generated: _build_knowledge.py
 ---
 # Redes: o básico
 

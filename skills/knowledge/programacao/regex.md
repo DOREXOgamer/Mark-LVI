@@ -3,6 +3,7 @@ title: Expressões regulares
 aliases: [regex, regexp, expressao regular]
 tags: [texto]
 category: programacao
+generated: _build_knowledge.py
 ---
 # Expressões regulares
 

@@ -3,6 +3,7 @@ title: Impressão 3D
 aliases: [impressao 3d, 3d print, stl]
 tags: [3d, maker]
 category: 3d
+generated: _build_knowledge.py
 ---
 # Impressão 3D
 

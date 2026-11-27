@@ -21,7 +21,7 @@ react | React | rea, reactjs, react.js | frontend, javascript, ui | Biblioteca d
 nextjs | Next.js | next, nextjs, next.js | react, fullstack, ssr | Framework React com rotas por pastas em app/. / Server Components por padrão; 'use client' só onde há estado ou eventos. / Busca de dados direto no componente de servidor com fetch e cache. / Rotas de API em app/api/<nome>/route.ts. / Criar: npx create-next-app@latest. Deploy natural na Vercel.
 vue | Vue.js | vue, vuejs, vue3 | frontend, javascript | Framework progressivo com Single File Components (.vue). / Composition API: ref() e reactive() para estado, computed() para derivados, watch() para efeitos. / Diretivas: v-if, v-for (com :key), v-model, @click. / Criar: npm create vue@latest. Estado global: Pinia. Rotas: Vue Router.
 angular | Angular | ang, angular | frontend, typescript | Framework completo em TypeScript do Google. / Componentes standalone, signals para estado reativo, injeção de dependência com inject(). / CLI: ng new, ng generate component, ng serve. / RxJS para fluxos assíncronos; HttpClient para requisições.
-svelte | Svelte | svelte, sveltekit | frontend, javascript | Compilador: o código vira JS sem runtime pesado. / Svelte 5: runes $state, $derived, $effect. / SvelteKit para rotas, SSR e endpoints. Criar: npx sv create.
+svelte | Svelte | svelte, sveltekit | frontend, javascript | Compilador: o componente vira JavaScript enxuto, sem runtime pesado no navegador. / Svelte 5: estado com $state, valores derivados com $derived, efeitos com $effect, props com $props. / Eventos: onclick={funcao}; listas com {#each itens as item (item.id)}. / SvelteKit dá rotas por pastas (src/routes), SSR e endpoints (+server.js). / Criar projeto: npx sv create app.
 javascript | JavaScript | js, javascript, ecmascript | web, linguagem | Linguagem da web; roda no navegador e no Node. / Use const/let, nunca var; === em vez de ==. / Assíncrono: async/await sobre Promises; trate erros com try/catch. / Arrays: map, filter, reduce, find, some. / Módulos ES: import/export.
 typescript | TypeScript | ts, typescript | javascript, tipos | JavaScript com tipos estáticos. / type e interface descrevem formas; união com |, genéricos com <T>. / Ative "strict": true no tsconfig. / Evite any; prefira unknown e estreitamento com typeof/in. / Rodar direto: npx tsx arquivo.ts.
 nodejs | Node.js | node, nodejs | backend, javascript | JavaScript no servidor. / npm init -y, npm install pacote, scripts em package.json. / HTTP: Express, Fastify ou Hono. / Variáveis de ambiente com process.env (arquivo .env com --env-file). / Use a versão LTS; gerencie versões com nvm ou fnm.
@@ -49,7 +49,7 @@ api-rest | APIs REST | rest, api, http api | web, backend | Recursos em URLs (/u
 rust | Rust | rust, cargo | linguagem, sistemas | Linguagem segura e rápida sem coletor de lixo. / Ownership e borrowing garantem memória segura em tempo de compilação. / cargo new app, cargo run, cargo add crate. / Erros com Result e o operador ?.
 go | Go | go, golang | linguagem, backend | Linguagem simples e concorrente do Google. / go mod init, go run ., go build. / Concorrência com goroutines (go f()) e channels. / Erros retornados como valor: if err != nil { return err }.
 java | Java | java, jvm | linguagem | Linguagem orientada a objetos na JVM. / Build com Maven ou Gradle; web com Spring Boot. / Records para dados imutáveis; streams para coleções. / Use a versão LTS (21+).
-csharp | C# e .NET | c#, csharp, dotnet, .net | linguagem, microsoft | Linguagem da Microsoft para apps, web (ASP.NET) e jogos (Unity). / dotnet new console, dotnet run. / LINQ para consultas em coleções; async/await.
+csharp | C# e .NET | c#, csharp, dotnet, .net, c sharp | linguagem, microsoft | Linguagem da Microsoft para apps, web (ASP.NET Core), desktop e jogos (Unity). / Criar e rodar: dotnet new console -n App; cd App; dotnet run. / Tipos: class (referência), struct e record (dados imutáveis); propriedades com get/set. / LINQ para consultar coleções: lista.Where(x => x.Ativo).Select(x => x.Nome). / Assíncrono com async/await e Task; nunca .Result em código de interface. / Pacotes pelo NuGet: dotnet add package Nome.
 cpp | C++ | c++, cpp | linguagem, sistemas | Linguagem de alto desempenho. / Prefira smart pointers (unique_ptr, shared_ptr) a new/delete. / Contêineres da STL: vector, map, unordered_map. / Build com CMake.
 kotlin | Kotlin | kotlin, kt | android, linguagem | Linguagem oficial para Android. / val imutável, var mutável; null safety com ? e ?:. / Android moderno: Jetpack Compose. / Coroutines para assíncrono.
 flutter | Flutter | flutter, dart | mobile, ui | Apps multiplataforma com Dart. / Tudo é widget: StatelessWidget e StatefulWidget. / flutter create app; flutter run. / Hot reload para ver mudanças na hora.
@@ -70,8 +70,7 @@ low-poly | Estilo low-poly | low poly, lowpoly | 3d, estilo | Poucas faces, form
 escultura-3d | Escultura digital | sculpt, escultura, zbrush | 3d, organico | Blender Sculpt Mode ou ZBrush para formas orgânicas. / Pincéis base: Draw, Clay Strips, Grab, Smooth, Crease. / Dynamic topology ou Remesh para manter a malha uniforme. / Depois: retopologia para uso em jogos.
 impressao-3d | Impressão 3D | impressao 3d, 3d print, stl | 3d, maker | Exporte STL ou 3MF com a malha fechada (manifold). / Paredes com pelo menos 1-2 mm; evite balanços acima de 45° sem suporte. / Fatiador: Cura ou PrusaSlicer — camada 0,2 mm, preenchimento 15-20%. / PLA é o mais fácil; PETG é mais resistente.
 game-assets | Assets 3D para jogos | game assets, modelo para jogo | 3d, jogos | Orçamento de polígonos conforme a plataforma. / UV sem sobreposição e textura em atlas. / Exporte GLB/FBX com escala aplicada e eixo correto. / LODs para objetos distantes; pivô na base.
-unity | Unity | unity, unity3d | jogos, motor | Motor de jogos com C#. / GameObject + componentes; scripts herdam MonoBehaviour (Start, Update). / Física: Rigidbody e Collider. / Importe modelos FBX/GLB arrastando para Assets.
-unreal | Unreal Engine | unreal, ue5 | jogos, motor | Motor da Epic com Blueprints (visual) e C++. / Nanite para malhas de alto detalhe, Lumen para luz global. / Importe FBX; materiais no editor de nós.
+unreal | Unreal Engine | unreal, ue5, unreal engine 5 | jogos, motor | Motor da Epic com Blueprints (programação visual) e C++; instale pelo Epic Games Launcher. / Nanite permite malhas de altíssimo detalhe e Lumen calcula luz global em tempo real. / Comece por um template (Third Person, First Person) e vá alterando. / Importe FBX ou GLB; materiais são montados no editor de nós. / Gameplay básico: Actor, Pawn/Character, GameMode e PlayerController. / Exige PC forte: placa de vídeo dedicada e SSD com bastante espaço livre.
 godot | Godot | godot | jogos, motor | Motor livre e leve. / Cenas feitas de nós; scripts em GDScript. / _ready() e _process(delta). / Importa GLB direto.
 """,
 
@@ -83,7 +82,7 @@ windows-rede | Windows: problemas de internet | sem internet, wifi nao conecta, 
 windows-seguranca | Windows: segurança | antivirus, seguranca windows, virus | windows, seguranca | O Windows Security (Defender) já é um bom antivírus: mantenha-o ativo. / Atualizações em dia. / Não instale programas de sites duvidosos. / Ative a autenticação em dois fatores na conta Microsoft. / Backup regular dos arquivos importantes.
 windows-backup | Backup | backup, copia de seguranca | windows, dados | Regra 3-2-1: 3 cópias, 2 mídias, 1 fora de casa. / OneDrive sincroniza Documentos, Imagens e Área de trabalho. / Histórico de Arquivos ou um HD externo para cópias locais. / Teste restaurar um arquivo de vez em quando.
 windows-formatar | Formatar o Windows | formatar, reinstalar windows | windows | Faça backup antes. / Configurações > Sistema > Recuperação > Restaurar o PC (mantendo ou não arquivos). / Instalação limpa: pendrive com a Ferramenta de Criação de Mídia da Microsoft. / Depois: drivers, atualizações e seus programas.
-windows-drivers | Drivers | driver, drivers, placa de video driver | windows, hardware | Placa de vídeo: baixe do site da NVIDIA, AMD ou Intel. / Outros: Windows Update > Atualizações opcionais. / Gerenciador de Dispositivos mostra aparelhos com problema (ícone amarelo).
+windows-drivers | Drivers | driver, drivers, placa de video driver | windows, hardware | Placa de vídeo: baixe do site da NVIDIA (app NVIDIA), AMD (Adrenalin) ou Intel — não use sites de terceiros. / Outros drivers: Windows Update > Opções avançadas > Atualizações opcionais. / Gerenciador de Dispositivos (Win+X) mostra aparelhos com problema com um ícone amarelo. / Driver novo deu problema: Gerenciador de Dispositivos > Propriedades > Driver > Reverter driver. / Notebook: prefira os drivers do site do fabricante (Dell, Lenovo, Acer…). / Evite 'atualizadores de driver' automáticos de terceiros.
 terminal-windows | Prompt e terminal do Windows | cmd, prompt de comando, terminal windows | windows, terminal | Windows Terminal reúne PowerShell, CMD e WSL em abas. / cd, dir, cls, ipconfig, ping, tracert. / sfc /scannow corrige arquivos do sistema (como administrador). / winget install programa instala apps pela linha de comando.
 winget | winget | winget, instalar programa terminal | windows, terminal | Gerenciador de pacotes do Windows. / winget search nome; winget install --id Pacote.Id. / winget upgrade --all atualiza tudo. / winget uninstall nome.
 wsl | WSL | wsl, linux no windows | windows, linux | Linux dentro do Windows. / wsl --install instala o Ubuntu. / Arquivos do Windows em /mnt/c. / VS Code com a extensão WSL edita dentro do Linux.
@@ -101,6 +100,23 @@ notion | Notion | notion | produtividade, notas | Páginas e bancos de dados (ta
 obsidian | Obsidian | obsidian | notas, conhecimento | Notas em Markdown guardadas no seu computador. / [[link]] conecta notas; o grafo mostra as conexões. / Plugins: Dataview, Templater, Calendar. / Sincronize por Obsidian Sync, Git ou nuvem.
 markdown | Markdown | md, markdown | texto, documentacao | # título, ## subtítulo. / **negrito**, *itálico*, `código`. / Listas com - ou 1.; links [texto](url); imagens ![alt](url). / Blocos de código com ``` e o nome da linguagem.
 financas-pessoais | Finanças pessoais | financas, orcamento, dinheiro | dinheiro, cotidiano | Anote gastos por um mês para saber para onde vai o dinheiro. / Regra 50-30-20: necessidades, desejos, poupança. / Reserva de emergência de 3 a 6 meses de gastos. / Quite primeiro as dívidas com juros mais altos (cartão, cheque especial).
+""",
+
+"unity": """
+unity | Unity: primeiros passos | unity, unity3d, unity6, uni | jogos, motor | Instale pelo Unity Hub e prefira uma versão LTS (Unity 6). / Projeto novo: escolha o template (3D URP para a maioria dos jogos 3D, 2D URP para 2D). / Tudo na cena é um GameObject; o comportamento vem dos componentes (Transform, Renderer, Collider, scripts). / Janelas principais: Hierarchy (objetos da cena), Scene, Game, Inspector (componentes), Project (arquivos), Console (erros). / Play (Ctrl+P) testa; mudanças feitas em Play Mode são perdidas ao sair. / Prefab = modelo reutilizável de GameObject: arraste da Hierarchy para Project.
+unity-scripts | Unity: scripts em C# | unity c#, script unity, monobehaviour, unity script | unity, c#, programacao | Script de comportamento herda MonoBehaviour; o nome da classe deve ser igual ao do arquivo. / Ciclo: Awake (referências) → OnEnable → Start (inicialização) → Update (todo frame) → FixedUpdate (física) → LateUpdate (câmera). / Exponha campos no Inspector com [SerializeField] private em vez de public. / Pegue componentes uma vez em Awake com GetComponent<T>() e guarde; evite Find e GetComponent dentro do Update. / Movimento independente de FPS: multiplique por Time.deltaTime. / Corrotinas: IEnumerator com yield return new WaitForSeconds(1f), iniciadas com StartCoroutine.
+unity-fisica | Unity: física e colisões | unity fisica, rigidbody, collider, colisao unity | unity, fisica | Rigidbody faz o objeto obedecer à física; Collider dá a forma da colisão. / Mova Rigidbody no FixedUpdate com rb.linearVelocity (Unity 6) ou AddForce, não pelo Transform. / OnCollisionEnter para batidas; marque Is Trigger e use OnTriggerEnter para áreas que só detectam. / Para um evento disparar, pelo menos um dos objetos precisa de Rigidbody. / Raycast: Physics.Raycast(origem, direção, out RaycastHit hit, distância) para tiros, chão e mira. / Layers e a Layer Collision Matrix (Project Settings > Physics) definem quem colide com quem.
+unity-input | Unity: controles (Input System) | input system, controles unity, teclado unity, unity input | unity, controles | Use o Input System novo (pacote padrão no Unity 6). / Crie um Input Actions asset com ações (Move, Jump) e ligações para teclado e controle. / Leia no código: InputAction move = InputSystem.actions.FindAction("Move"); Vector2 v = move.ReadValue<Vector2>(); / Pulo: jump.WasPressedThisFrame(). / O componente Player Input chama métodos como OnMove(InputValue v) automaticamente.
+unity-personagem | Unity: personagem em terceira/primeira pessoa | controle de personagem, character controller, fps unity, player unity | unity, jogabilidade | CharacterController é o jeito simples de andar sem empurrões da física: controller.Move(direção * velocidade * Time.deltaTime). / Gravidade manual: acumule velocidade.y -= 9.81f * Time.deltaTime e aplique no Move. / Chão: controller.isGrounded antes de permitir pulo. / Câmera: pacote Cinemachine (CinemachineCamera + Orbital Follow) para terceira pessoa sem escrever código de câmera. / Os Starter Assets da Unity trazem personagens prontos em primeira e terceira pessoa.
+unity-ui | Unity: interface (UI) | ui unity, canvas, botao unity, hud unity, ui toolkit | unity, interface | Duas opções: uGUI (Canvas, mais tutoriais) e UI Toolkit (UXML/USS, recomendado para menus novos). / uGUI: Canvas com Canvas Scaler em Scale With Screen Size para funcionar em qualquer resolução. / Textos com TextMeshPro. / Botão: no Inspector, On Click () chama um método público do seu script. / Âncoras definem como o elemento acompanha os cantos da tela.
+unity-animacao | Unity: animação | animacao unity, animator, mecanim | unity, animacao | Animator Controller é a máquina de estados (Idle, Walk, Run, Jump). / Transições usam parâmetros: animator.SetFloat("Speed", v); animator.SetTrigger("Jump"). / Desmarque Has Exit Time em transições que devem responder na hora. / Blend Tree mistura Walk/Run pela velocidade. / Personagens humanoides: Rig = Humanoid permite reaproveitar animações do Mixamo.
+unity-importar-3d | Unity: importar modelos 3D | importar modelo unity, fbx unity, glb unity, blender para unity | unity, 3d, blender | Formatos: FBX (padrão) ou GLB/glTF (instale o pacote glTFast). / No Blender: aplique escala e rotação (Ctrl+A), Z para cima no Blender vira Y para cima na Unity — no export FBX use Apply Transform. / Escala: 1 unidade Unity = 1 metro. / Materiais: extraia em Materials > Extract Materials e troque para o shader do pipeline (URP/Lit). / Os .glb que a ANA gera em Documentos/ANA 3D entram direto com glTFast.
+unity-iluminacao | Unity: luz e visual (URP) | iluminacao unity, urp, luz unity, pos processamento | unity, grafico | URP é o pipeline indicado para a maioria dos jogos (PC, celular, web). / Directional Light = sol; Point/Spot para lâmpadas. / Luz assada (Baked) é leve e bonita para cenários parados; Realtime para o que se move. / Pós-processamento: Global Volume com Bloom, Color Adjustments, Vignette, Tonemapping (ACES). / Skybox e Environment Lighting em Window > Rendering > Lighting.
+unity-desempenho | Unity: desempenho | otimizar unity, fps baixo unity, profiler, lag unity | unity, otimizacao | Meça com o Profiler (Window > Analysis > Profiler) antes de mudar algo. / Evite alocar no Update (new, LINQ, concatenar strings) — gera coleta de lixo e travadas. / Object pooling para tiros e inimigos em vez de Instantiate/Destroy toda hora. / Reduza draw calls: materiais compartilhados, Static Batching, GPU Instancing, SRP Batcher. / LOD Group e Occlusion Culling para cenas grandes; texturas comprimidas e no tamanho certo.
+unity-salvar | Unity: salvar o jogo | salvar jogo unity, save unity, playerprefs | unity, dados | PlayerPrefs só para configurações simples (volume, idioma). / Progresso: serialize uma classe [System.Serializable] com JsonUtility.ToJson e grave em Application.persistentDataPath. / Leia com File.ReadAllText e JsonUtility.FromJson<T>. / Versione o formato do save para não quebrar saves antigos.
+unity-build | Unity: gerar o jogo (build) | build unity, exportar jogo unity, publicar jogo unity | unity, publicacao | File > Build Profiles (Unity 6): escolha a plataforma e adicione as cenas na ordem. / Windows: gera .exe com a pasta _Data — distribua a pasta inteira. / Android: instale o módulo Android pelo Hub; IL2CPP e ARM64 para a Play Store. / WebGL: comprima com Brotli e hospede no itch.io. / Teste a build de verdade, fora do editor, antes de publicar.
+unity-audio | Unity: áudio | audio unity, som unity, musica unity | unity, audio | AudioSource toca; AudioListener (na câmera) ouve. / Efeito curto: audioSource.PlayOneShot(clip). / Música: AudioSource com Loop e Play On Awake. / Audio Mixer com grupos (Música, Efeitos) para controlar volumes no menu. / Spatial Blend = 1 para som 3D que diminui com a distância.
+unity-erros | Unity: erros comuns | erro unity, nullreferenceexception, bug unity | unity, depuracao | NullReferenceException: um campo não foi preenchido no Inspector ou o GetComponent não achou o componente. / "The type or namespace could not be found": falta um using ou o pacote. / Script não aparece para arrastar: nome da classe diferente do nome do arquivo, ou erro de compilação no Console. / Colisão não dispara: falta Rigidbody, Is Trigger errado ou layers que não colidem. / Debug.Log e breakpoints (anexe o Visual Studio/Rider) para investigar.
 """,
 
 "ia": """
@@ -129,8 +145,11 @@ viagem | Planejar uma viagem | viagem, viajar, ferias | cotidiano | Compare pass
 }
 
 
+MARK = "generated: _build_knowledge.py"
+
+
 def main() -> None:
-    total = 0
+    total, written = 0, set()
     for category, block in CARDS.items():
         folder = OUT / category
         folder.mkdir(parents=True, exist_ok=True)
@@ -140,11 +159,22 @@ def main() -> None:
             cid, title, aliases, tags, body = (p.strip() for p in line.split(" | ", 4))
             bullets = "\n".join(f"- {b.strip()}" for b in body.split(" / ") if b.strip())
             text = (f"---\ntitle: {title}\naliases: [{aliases}]\ntags: [{tags}]\n"
-                    f"category: {category}\n---\n# {title}\n\n{bullets}\n")
-            (folder / f"{cid}.md").write_text(text, encoding="utf-8")
+                    f"category: {category}\n{MARK}\n---\n# {title}\n\n{bullets}\n")
+            path = folder / f"{cid}.md"
+            path.write_text(text, encoding="utf-8")
+            written.add(path.resolve())
             total += 1
         print(f"{category:14s} {len(block.strip().splitlines()):3d}")
-    print(f"{'total':14s} {total:3d}")
+    # A card removed or moved in CARDS leaves its old file behind, still found
+    # by its aliases (a second "unity" card did exactly that). Delete files this
+    # script wrote earlier — they carry MARK — that it did not write now.
+    # Hand-written cards have no MARK and are never touched.
+    removed = []
+    for path in OUT.rglob("*.md"):
+        if path.resolve() not in written and MARK in path.read_text(encoding="utf-8")[:400]:
+            path.unlink()
+            removed.append(f"{path.parent.name}/{path.name}")
+    print(f"{'total':14s} {total:3d}" + (f"  (removidas: {', '.join(removed)})" if removed else ""))
 
 
 if __name__ == "__main__":

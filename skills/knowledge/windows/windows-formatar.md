@@ -3,6 +3,7 @@ title: Formatar o Windows
 aliases: [formatar, reinstalar windows]
 tags: [windows]
 category: windows
+generated: _build_knowledge.py
 ---
 # Formatar o Windows
 
